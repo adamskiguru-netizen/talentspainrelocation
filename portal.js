@@ -64,7 +64,7 @@
     if (client) return Promise.resolve(client);
     return new Promise(function (res, rej) {
       var s = document.createElement("script");
-      s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2";
+      s.src = "vendor/supabase.js";
       s.onload = function () { client = window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseKey, { auth: { persistSession: true, autoRefreshToken: true } }); res(client); };
       s.onerror = rej;
       document.head.appendChild(s);

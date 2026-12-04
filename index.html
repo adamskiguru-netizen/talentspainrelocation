@@ -6,9 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>{brand} | Concept mock-up</title>
 <meta name="description" content="Concept mock-up of a Spain relocation service for employers and the people they hire.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght,wdth@12..96,400..800,75..100&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -184,6 +182,7 @@
         <div class="field"><label for="f-phone">Phone number</label><input class="field-in" id="f-phone" type="tel" autocomplete="tel"></div>
         <div class="field"><label for="f-time">Best time (Spain time)</label><select class="field-in" id="f-time"><option>Morning</option><option>Afternoon</option><option>Any time</option></select></div>
       </div>
+      <p class="form-fine">We use these details only to reply to you. <a href="privacy.html">Privacy policy</a>.</p>
       <button class="btn" type="submit">Request my plan</button>
       <p class="form-msg" id="form-msg" role="status"></p>
       <p class="form-fine">We use your details only to reply to this request. This is a concept mock-up, so nothing is sent.</p>
@@ -222,10 +221,10 @@
     <div class="foot-col">
       <h3 class="foot-h">Legal</h3>
       <ul>
-        <li class="foot-muted">Privacy policy</li>
-        <li class="foot-muted">Legal notice</li>
-        <li class="foot-muted">Cookie policy</li>
-        <li class="foot-muted">Published before launch</li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="legal-notice.html">Legal notice</a></li>
+        <li><a href="cookies.html">Cookie policy</a></li>
+        <li class="foot-muted">Drafts, pending legal review</li>
       </ul>
     </div>
   </div>

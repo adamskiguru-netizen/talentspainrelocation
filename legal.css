@@ -1,0 +1,16 @@
+.legal{padding:48px 0 96px}
+.legal .wrap{max-width:760px}
+.legal h1{font-size:clamp(2rem,4.4vw,3rem);margin-bottom:8px}
+.legal .upd{color:var(--apagado,#55607d);margin:0 0 28px;font-size:.95rem}
+.legal h2{font-size:1.35rem;margin:40px 0 10px;font-stretch:90%}
+.legal p,.legal li{line-height:1.65}
+.legal ul{padding-left:1.2em}
+.legal li{margin:6px 0}
+.legal table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.96rem}
+.legal th,.legal td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--azulejo)}
+.legal th{border-bottom:2px solid var(--noche);font-weight:600}
+.draft{background:var(--sol);color:var(--noche);padding:14px 18px;margin:0 0 28px;font-weight:500;border-left:6px solid var(--noche)}
+mark.ph{background:#FFF1B8;color:var(--noche);padding:0 3px;border-bottom:2px dotted var(--sello)}
+.legal .legal-nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 28px;padding:0;list-style:none}
+.legal .legal-nav a{font-weight:600}
+@media (max-width:640px){.legal table,.legal tbody,.legal tr,.legal td,.legal th{display:block}.legal thead{display:none}.legal tr{padding:8px 0;border-bottom:1px solid var(--azulejo)}.legal td{border:0;padding:3px 0}.legal td:first-child{font-weight:600}}
