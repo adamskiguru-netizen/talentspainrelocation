@@ -3,7 +3,7 @@
   var LIMIT = 90, WARN = 70, TICK = 83;
   var DEFAULT_MSGS = {
     ok: "Everyone is on track. Next step: collect each person's civil documents with apostilles.",
-    okWait: "On track. {waiting} lands {date}, so her employer documents need to be ready before then.",
+    okWait: "On track. The family lands {date}, so their civil documents and the household paperwork need to be ready before then.",
     warn: "{who} has {left} days left. Book the foreigner-office appointment now; slots can be weeks out.",
     urgent: "{who} has {left} days left. The application has to be lodged this week.",
     late: "{who} is past 90 days. Talk to our lawyer today before anyone travels.",
@@ -13,38 +13,38 @@
     {
       id: "uk", label: "UK",
       intro: "Each person's 90 days start on the day they land, and families rarely land together. Move the slider to see who runs out first.",
-      people: [{ name: "Priya, the hire", arrive: 45 }, { name: "Marco, partner", arrive: 0 }, { name: "Leo, age 7", arrive: 0 }],
+      people: [{ name: "Priya, the hire", arrive: 0 }, { name: "Marco, partner", arrive: 30 }, { name: "Leo, age 7", arrive: 30 }],
       chips: NON_EU_CHIPS, msgs: DEFAULT_MSGS, lastLabel: "Last day", leftLabel: "days left",
-      legend: "UK citizens can stay 90 days in any 180 without a visa. Red tick marks day 83. Example family only: Marco and Leo land first, Priya joins after her notice period.",
+      legend: "UK citizens can stay 90 days in any 180 without a visa. Red tick marks day 83. Example family only: Priya lands first for the job, Marco and Leo follow a month later.",
     },
     {
       id: "us", label: "US",
       intro: "Each person's 90 days start on the day they land, and families rarely land together. Move the slider to see who runs out first.",
-      people: [{ name: "Jordan, the hire", arrive: 45 }, { name: "Sam, partner", arrive: 0 }, { name: "Ava, age 9", arrive: 0 }],
+      people: [{ name: "Jordan, the hire", arrive: 0 }, { name: "Sam, partner", arrive: 30 }, { name: "Ava, age 9", arrive: 30 }],
       chips: NON_EU_CHIPS, msgs: DEFAULT_MSGS, lastLabel: "Last day", leftLabel: "days left",
-      legend: "US citizens can stay 90 days in any 180 without a visa. Red tick marks day 83. Longer stays need a permit such as highly qualified professional, intra-company transfer or international teleworker.",
+      legend: "US citizens can stay 90 days in any 180 without a visa. Red tick marks day 83. Longer stays need a permit such as highly qualified professional, intra-company transfer or international teleworker. Example family only: Jordan lands first for the job, Sam and Ava follow a month later.",
     },
     {
       id: "anz", label: "AU / NZ / CA",
       intro: "Australian, New Zealand and Canadian citizens each get 90 days visa-free, counted from the day each person lands.",
-      people: [{ name: "Mia, the hire", arrive: 45 }, { name: "Tom, partner", arrive: 0 }, { name: "Noah, age 6", arrive: 0 }],
+      people: [{ name: "Mia, the hire", arrive: 0 }, { name: "Tom, partner", arrive: 30 }, { name: "Noah, age 6", arrive: 30 }],
       chips: NON_EU_CHIPS, msgs: DEFAULT_MSGS, lastLabel: "Last day", leftLabel: "days left",
-      legend: "Red tick marks day 83. Working holiday visas (ages 18 to 30) are a separate route for individuals, not an employer relocation.",
+      legend: "Red tick marks day 83. Working holiday visas (ages 18 to 30) are a separate route for individuals, not an employer relocation. Example family only: Mia lands first for the job, Tom and Noah follow a month later.",
     },
     {
       id: "fr", label: "France",
       intro: "EU citizens have no visa-free limit, but everyone has to register as a resident after three months. Each person's three months start on the day they land.",
-      people: [{ name: "Claire, the hire", arrive: 45 }, { name: "Julien, partner", arrive: 0 }, { name: "Léo, age 7", arrive: 0 }],
+      people: [{ name: "Claire, the hire", arrive: 0 }, { name: "Julien, partner", arrive: 30 }, { name: "Léo, age 7", arrive: 30 }],
       chips: { ok: "On track", warn: "Book registration", urgent: "Register this week", late: "Past 3 months" },
       msgs: {
         ok: "Everyone is on track. Next step: collect each person's civil documents and the employer's posting paperwork.",
-        okWait: "On track. {waiting} lands {date}, so her posting and employer documents need to be ready before then.",
+        okWait: "On track. The family lands {date}, so their civil documents and registration paperwork need to be ready before then.",
         warn: "{who} has {left} days left to register. Book the appointment now; slots can be weeks out.",
         urgent: "{who} has {left} days left. Register this week.",
         late: "{who} is past three months. Talk to our lawyer today.",
       },
       lastLabel: "Register by", leftLabel: "days to register",
-      legend: "Red tick marks day 83. Example family only: Julien and Léo land first, Claire joins after her notice period.",
+      legend: "Red tick marks day 83. Example family only: Claire lands first for the job, Julien and Léo follow a month later.",
     },
   ];
 
