@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>{brand} | Staff console (demo)</title>
+<link rel="preload" href="fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="staff.css">
+</head>
+<body class="staff">
+<div class="demo-bar">Demo staff console with made-up clients. Any email works, the code is <b>123456</b>. Nothing is stored or sent. Live version will also require an authenticator app.</div>
+
+<section id="s-login" class="s-auth" tabindex="-1">
+  <a class="s-logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C21.5 14 26 18.5 38 20C26 21.5 21.5 26 20 38C18.5 26 14 21.5 2 20C14 18.5 18.5 14 20 2Z" fill="currentColor"/></svg><span data-brand="name">Talent Spain Relocation</span></a>
+  <h1>Staff console</h1>
+  <p>For our own team. Clients sign in at the <a href="portal.html">client portal</a>.</p>
+  <form id="s-login-form" novalidate>
+    <label for="s-mail">Work email</label>
+    <input class="field-in" id="s-mail" type="email" autocomplete="email" placeholder="you@company.com">
+    <label for="s-code">6-digit code <span class="hint">(demo: 123456)</span></label>
+    <input class="field-in" id="s-code" inputmode="numeric" maxlength="6" autocomplete="one-time-code">
+    <p class="s-err" id="s-login-msg" role="alert"></p>
+    <button class="btn" type="submit">Sign in</button>
+  </form>
+</section>
+
+<div id="s-app" hidden>
+  <header class="s-top">
+    <a class="s-logo s-logo-sm" href="staff.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C21.5 14 26 18.5 38 20C26 21.5 21.5 26 20 38C18.5 26 14 21.5 2 20C14 18.5 18.5 14 20 2Z" fill="currentColor"/></svg><span data-brand="short">Talent Spain</span><em>Staff</em></a>
+    <div class="s-top-r">
+      <span class="s-user">Lucía · coordinator</span>
+      <button class="s-bell" id="bell" type="button" aria-expanded="false" aria-controls="feed"><span class="sr">Notifications</span>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3a6 6 0 0 0-6 6v3.5L4.5 16h15L18 12.5V9a6 6 0 0 0-6-6zm-2 15a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <i class="s-badge" id="badge" hidden>0</i></button>
+      <button class="s-link" id="s-out" type="button">Sign out</button>
+    </div>
+    <div class="s-feed" id="feed" hidden role="region" aria-label="Notifications">
+      <div class="s-feed-h"><b>Your notifications</b><button class="s-link" id="read-all" type="button">Mark all read</button></div>
+      <ul id="feed-list"></ul>
+    </div>
+  </header>
+
+  <main class="s-main" id="s-main" tabindex="-1">
+    <section id="v-list">
+      <h1>Clients</h1>
+      <div class="s-stats" id="stats"></div>
+      <div class="s-tools">
+        <div class="s-filters" id="filters" role="group" aria-label="Filter"></div>
+        <label class="sr" for="q">Search</label><input class="field-in s-search" id="q" type="search" placeholder="Search clients">
+      </div>
+      <ul class="s-cases" id="cases"></ul>
+      <details class="s-out"><summary>What the system emailed in this demo <span id="out-n"></span></summary>
+        <p class="s-note">Emails say only that something changed, then link to the portal. No document names, no message text. In this demo they are listed here instead of being sent.</p>
+        <ul id="out-list"></ul></details>
+    </section>
+
+    <section id="v-case" hidden></section>
+  </main>
+  <div class="s-toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+<script src="brand.js"></script>
+<script src="staff.js"></script>
+</body>
+</html>
