@@ -178,11 +178,13 @@
       if (pref() === "call" && phone.value.replace(/\D/g, "").length < 7) bad.push([phone, "a phone number"]);
       if (bad.length) {
         bad.forEach(function (b) { b[0].setAttribute("aria-invalid", "true"); });
+        msg.className = "form-msg";
         msg.textContent = "Please add " + bad.map(function (b) { return b[1]; }).join(", ") + ".";
         bad[0][0].focus();
         return;
       }
       var first = name.value.trim().split(" ")[0];
+      msg.className = "form-msg ok";
       msg.textContent = pref() === "call"
         ? "Thanks, " + first + ". In the live version we would call you " + document.getElementById("f-time").value.toLowerCase() + " (Spain time) within one working day. This is a mock-up, so nothing was sent."
         : "Thanks, " + first + ". In the live version we would email you within one working day. This is a mock-up, so nothing was sent.";
