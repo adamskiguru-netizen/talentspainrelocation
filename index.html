@@ -24,7 +24,7 @@
     <a class="nav-link" href="#problem">Why it goes wrong</a>
     <a class="nav-link" href="#how">How it works</a>
     <a class="nav-link" href="#prices">Prices</a>
-    <a class="btn" href="#contact">Book a call</a>
+    <a class="btn" href="#contact">Request a call back</a>
   </nav>
 </header>
 
@@ -35,7 +35,7 @@
       <h1>Your hire lands in Spain with every deadline already booked</h1>
       <p class="lede">We run the relocation for employers and for the people they hire: documents, appointments and the legal handover, with a Spanish lawyer on every filing.</p>
       <div class="cta-row">
-        <a class="btn" href="#contact">Plan a first hire</a>
+        <a class="btn" href="#contact">Request a call back</a>
         <a class="btn btn-line" href="#prices">See illustrative prices</a>
       </div>
       <ul class="points">
@@ -111,6 +111,10 @@
       <div class="t-row"><div><h3 class="t-name">Monthly retainer</h3><p class="t-text">Ongoing support for employers who relocate people through the year.</p></div><div class="price">€500<span class="price-note">per month</span></div></div>
     </div>
     <p class="note">Figures are placeholders from the draft business plan and will change before launch. Government fees, sworn translations and apostilles are paid at cost.</p>
+    <div class="cta-band">
+      <div><h3 class="band-title">Want the exact cost for your hire?</h3><p class="band-text">Tell us who is moving and from where. We reply within one working day with a fixed company fee and a dated checklist.</p></div>
+      <a class="btn btn-light" href="#contact">Request a call back</a>
+    </div>
   </div>
 </section>
 
@@ -149,13 +153,36 @@
 
 <section class="sec contact dark" id="contact">
   <div class="wrap contact-grid">
-    <div><h2 class="sec-title">Tell us about your first hire</h2><p class="sec-intro">A 20 minute call to map the dates and decide what the company needs to prepare.</p></div>
+    <div>
+      <h2 class="sec-title">Tell us who is moving and when. We'll come back with a dated plan.</h2>
+      <p class="sec-intro">Most employers contact us with a start date and a name. That is enough for us to begin.</p>
+      <ul class="next-list">
+        <li><b>Within one working day</b><span>A coordinator calls or emails you, whichever you choose.</span></li>
+        <li><b>You receive a checklist</b><span>One page for the employer and one for the family, each with dates.</span></li>
+        <li><b>You decide</b><span>No obligation. The fixed company fee is quoted before anything starts.</span></li>
+      </ul>
+    </div>
     <form class="form" id="form" novalidate>
+      <h3 class="form-title">Request your plan</h3>
       <div class="field"><label for="f-name">Your name</label><input class="field-in" id="f-name" autocomplete="name"></div>
+      <div class="field"><label for="f-co">Company</label><input class="field-in" id="f-co" autocomplete="organization"></div>
       <div class="field"><label for="f-mail">Work email</label><input class="field-in" id="f-mail" type="email" autocomplete="email"></div>
-      <div class="field"><label for="f-from">Where is the hire moving from?</label><select class="field-in" id="f-from"><option>France</option><option>United Kingdom</option><option>Other</option></select></div>
-      <button class="btn" type="submit">Request a call</button>
+      <div class="field-row">
+        <div class="field"><label for="f-from">Moving from</label><select class="field-in" id="f-from"><option>United Kingdom</option><option>United States</option><option>Australia</option><option>New Zealand</option><option>Canada</option><option>France</option><option>Somewhere else</option></select></div>
+        <div class="field"><label for="f-who">Who is moving</label><select class="field-in" id="f-who"><option>Just the employee</option><option>Employee and partner</option><option>Employee, partner and children</option><option>Several employees</option></select></div>
+      </div>
+      <fieldset class="choice">
+        <legend>How should we reach you?</legend>
+        <label><input type="radio" name="pref" value="call" checked> Call me back</label>
+        <label><input type="radio" name="pref" value="email"> Email me</label>
+      </fieldset>
+      <div class="field-row" id="call-fields">
+        <div class="field"><label for="f-phone">Phone number</label><input class="field-in" id="f-phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="f-time">Best time (Spain time)</label><select class="field-in" id="f-time"><option>Morning</option><option>Afternoon</option><option>Any time</option></select></div>
+      </div>
+      <button class="btn" type="submit">Request my plan</button>
       <p class="form-msg" id="form-msg" role="status"></p>
+      <p class="form-fine">We use your details only to reply to this request. This is a concept mock-up, so nothing is sent.</p>
     </form>
   </div>
 </section>

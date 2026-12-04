@@ -145,8 +145,31 @@
   select("uk");
 
   var form = document.getElementById("form");
-  if (form) form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    document.getElementById("form-msg").textContent = "This is a concept mock-up, so nothing was sent. The real form will confirm by email.";
-  });
+  if (form) {
+    var callFields = document.getElementById("call-fields");
+    var msg = document.getElementById("form-msg");
+    function pref() { return form.querySelector('input[name="pref"]:checked').value; }
+    function togglePref() { callFields.hidden = pref() !== "call"; }
+    Array.prototype.forEach.call(form.querySelectorAll('input[name="pref"]'), function (r) { r.addEventListener("change", togglePref); });
+    togglePref();
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("f-name"), mail = document.getElementById("f-mail"), phone = document.getElementById("f-phone");
+      var bad = [];
+      [name, mail, phone].forEach(function (f) { f.removeAttribute("aria-invalid"); });
+      if (!name.value.trim()) bad.push([name, "your name"]);
+      if (!/^\S+@\S+\.\S+$/.test(mail.value.trim())) bad.push([mail, "a work email"]);
+      if (pref() === "call" && phone.value.replace(/\D/g, "").length < 7) bad.push([phone, "a phone number"]);
+      if (bad.length) {
+        bad.forEach(function (b) { b[0].setAttribute("aria-invalid", "true"); });
+        msg.textContent = "Please add " + bad.map(function (b) { return b[1]; }).join(", ") + ".";
+        bad[0][0].focus();
+        return;
+      }
+      var first = name.value.trim().split(" ")[0];
+      msg.textContent = pref() === "call"
+        ? "Thanks, " + first + ". In the live version we would call you " + document.getElementById("f-time").value.toLowerCase() + " (Spain time) within one working day. This is a mock-up, so nothing was sent."
+        : "Thanks, " + first + ". In the live version we would email you within one working day. This is a mock-up, so nothing was sent.";
+    });
+  }
 })();
