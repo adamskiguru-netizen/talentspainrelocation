@@ -142,7 +142,23 @@
   arrive.value = new Date().toISOString().slice(0, 10);
   day.addEventListener("input", render);
   arrive.addEventListener("input", render);
+  // Reserve the height of the longest intro and legend so switching tabs never shifts the layout.
+  function equalise() {
+    [[intro, "intro"], [legend, "legend"]].forEach(function (pair) {
+      var el = pair[0], key = pair[1];
+      if (!el) return;
+      el.style.minHeight = "0";
+      var keep = el.textContent, tallest = el.offsetHeight;
+      TABS.forEach(function (t) { el.textContent = t[key]; tallest = Math.max(tallest, el.offsetHeight); });
+      el.textContent = keep;
+      el.style.minHeight = tallest + "px";
+    });
+  }
+
   select("uk");
+  equalise();
+  var rz; window.addEventListener("resize", function () { clearTimeout(rz); rz = setTimeout(equalise, 120); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalise);
 
   var form = document.getElementById("form");
   if (form) {
