@@ -41,7 +41,7 @@ h1{font-weight:760;font-stretch:86%;letter-spacing:0;font-size:clamp(2.6rem,5.2v
 .clock-title{font-size:1.35rem;font-stretch:90%;font-weight:700}
 .clock-sub{margin:6px 0 18px;font-size:.95rem;color:var(--apagado)}
 .ctrls{display:grid;gap:14px;padding:14px 0 18px;border-block:1px solid var(--linea)}
-.ctrl{display:grid;grid-template-columns:120px 1fr 64px;align-items:center;gap:12px;font-size:.92rem;font-weight:500}
+.ctrl{display:grid;grid-template-columns:150px 1fr 64px;align-items:center;gap:12px;font-size:.92rem;font-weight:500}
 .ctrl-range{width:100%;accent-color:var(--tinta)}
 .ctrl-date{grid-column:2/4;font:inherit;padding:8px 10px;border:1.5px solid var(--noche);border-radius:4px;background:#fff;color:var(--noche)}
 .ctrl-out{font-variant-numeric:tabular-nums;text-align:right}
