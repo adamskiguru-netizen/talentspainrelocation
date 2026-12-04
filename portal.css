@@ -102,3 +102,8 @@
   .compose{bottom:0}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto !important}}
+
+.langbar{display:flex;justify-content:flex-end;padding:8px 14px;background:var(--papel)}
+.lang{display:flex;gap:6px}
+.lang button{font:600 .8rem var(--body);padding:6px 10px;border:1.5px solid var(--noche);background:#fff;color:var(--noche);border-radius:4px;cursor:pointer;min-width:40px}
+.lang button[aria-pressed=true]{background:var(--noche);color:#fff}

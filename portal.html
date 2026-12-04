@@ -14,9 +14,10 @@
 </head>
 <body class="portal">
 <a class="skip" href="#pmain">Skip to content</a>
-<div class="demo-bar">Demo portal with made-up data. Any email works. The code is <b>123456</b>. Nothing is stored or sent.</div>
+<div class="demo-bar" id="demo-bar" data-i18n-html="demo"></div>
 
 <div class="shell" id="shell">
+<div class="langbar"><span class="sr" data-i18n="lang.label"></span><div class="lang" role="group" data-i18n-aria="lang.label"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="fr" lang="fr">FR</button><button type="button" data-lang="es" lang="es">ES</button></div></div>
 
   <!-- Step 1: email -->
   <main class="auth" id="login" tabindex="-1">
@@ -24,14 +25,14 @@
       <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C21.5 14 26 18.5 38 20C26 21.5 21.5 26 20 38C18.5 26 14 21.5 2 20C14 18.5 18.5 14 20 2Z" fill="currentColor"/></svg>
       <span data-brand="name">Talent Spain Relocation</span>
     </a>
-    <h1 class="auth-title">Sign in to your relocation plan</h1>
-    <p class="auth-text">Enter the email address we have on file. We will send you a 6-digit code, so there is no password to remember.</p>
+    <h1 class="auth-title" data-i18n="login.title"></h1>
+    <p class="auth-text" data-i18n="login.text"></p>
     <form id="login-form" novalidate>
-      <div class="field"><label for="l-mail">Email address</label><input class="field-in" id="l-mail" type="email" inputmode="email" autocomplete="email" placeholder="you@company.com"></div>
+      <div class="field"><label for="l-mail" data-i18n="login.email"></label><input class="field-in" id="l-mail" type="email" inputmode="email" autocomplete="email" placeholder="you@company.com"></div>
       <p class="form-msg" id="login-msg" role="alert"></p>
-      <button class="btn btn-full" type="submit">Send me a code</button>
+      <button class="btn btn-full" type="submit" data-i18n="login.send"></button>
     </form>
-    <p class="auth-fine">Your account is created by us once your plan is confirmed and paid. Not a client yet? <a href="index.html#contact">Request a call back</a>.</p>
+    <p class="auth-fine" data-i18n-html="login.fine"></p>
   </main>
 
   <!-- Step 2: 2FA code -->
@@ -40,95 +41,97 @@
       <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C21.5 14 26 18.5 38 20C26 21.5 21.5 26 20 38C18.5 26 14 21.5 2 20C14 18.5 18.5 14 20 2Z" fill="currentColor"/></svg>
       <span data-brand="name">Talent Spain Relocation</span>
     </a>
-    <h1 class="auth-title">Enter your code</h1>
-    <p class="auth-text">We sent a 6-digit code to <b id="v-mail"></b>. It works for 10 minutes.</p>
+    <h1 class="auth-title" data-i18n="verify.title"></h1>
+    <p class="auth-text" id="v-text"></p>
     <form id="verify-form" novalidate>
-      <div class="field"><label for="v-code">6-digit code</label><input class="field-in code-in" id="v-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]*" placeholder="000000"></div>
+      <div class="field"><label for="v-code" data-i18n="verify.label"></label><input class="field-in code-in" id="v-code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]*" placeholder="000000"></div>
       <p class="form-msg" id="verify-msg" role="alert"></p>
-      <label class="remember"><input type="checkbox" id="v-remember" checked> Trust this phone for 30 days</label>
-      <button class="btn btn-full" type="submit">Verify and sign in</button>
+      <label class="remember"><input type="checkbox" id="v-remember" checked> <span data-i18n="verify.remember"></span></label>
+      <button class="btn btn-full" type="submit" data-i18n="verify.submit"></button>
     </form>
     <div class="auth-links">
-      <button class="link-btn" id="v-resend" type="button">Send a new code</button>
-      <button class="link-btn" id="v-back" type="button">Use a different email</button>
+      <button class="link-btn" id="v-resend" type="button" data-i18n="verify.resend"></button>
+      <button class="link-btn" id="v-back" type="button" data-i18n="verify.back"></button>
     </div>
   </main>
 
   <!-- Signed-in app -->
   <div class="app" id="app" hidden>
     <header class="p-top">
-      <div class="p-who"><span class="p-hello">Hello, <span id="who-name">Priya</span></span><span class="p-case">Case TSR-0142 · UK to Spain</span></div>
-      <button class="link-btn light" id="signout" type="button">Sign out</button>
+      <div class="p-who"><span class="p-hello" id="p-hello"></span><span class="p-case" id="p-case" data-i18n="app.case"></span></div>
+      <button class="link-btn light" id="signout" type="button" data-i18n="app.signout"></button>
     </header>
 
     <main class="p-main" id="pmain" tabindex="-1">
 
       <section class="panel" id="panel-home" aria-labelledby="h-home">
-        <h1 class="p-h" id="h-home">Your plan</h1>
+        <h1 class="p-h" id="h-home" data-i18n="home.title"></h1>
         <div class="card card-next">
-          <h2 class="card-h">Next step</h2>
+          <h2 class="card-h" data-i18n="home.nextH"></h2>
           <p id="home-next" class="card-big"></p>
-          <button class="btn btn-sm" type="button" data-go="appointments">See appointments</button>
+          <button class="btn btn-sm" type="button" data-go="appointments" data-i18n="home.seeAppts"></button>
         </div>
         <div class="card">
-          <h2 class="card-h">Days left on each clock</h2>
+          <h2 class="card-h" data-i18n="home.clocksH"></h2>
           <ul class="mini" id="home-people"></ul>
-          <button class="link-btn" type="button" data-go="tracker">Open the tracker</button>
+          <button class="link-btn" type="button" data-go="tracker" data-i18n="home.openTracker"></button>
         </div>
         <div class="stats">
-          <button class="stat" type="button" data-go="messages"><b id="home-unread">1</b><span>new message</span></button>
-          <button class="stat" type="button" data-go="documents"><b id="home-docs">8 of 12</b><span>documents in</span></button>
+          <button class="stat" type="button" data-go="messages"><b id="home-unread">1</b><span id="home-unread-l"></span></button>
+          <button class="stat" type="button" data-go="documents"><b id="home-docs">8 of 12</b><span data-i18n="home.docsIn"></span></button>
         </div>
         <div class="card">
-          <h2 class="card-h">Coming up</h2>
+          <h2 class="card-h" data-i18n="home.upcoming"></h2>
           <ul class="mini plain" id="home-appts"></ul>
         </div>
       </section>
 
       <section class="panel" id="panel-tracker" aria-labelledby="h-tracker" hidden>
-        <h1 class="p-h" id="h-tracker">Tracker</h1>
-        <p class="p-sub">Each person has their own 90 days, counted from the day they landed.</p>
+        <h1 class="p-h" id="h-tracker" data-i18n="tr.title"></h1>
+        <p class="p-sub" data-i18n="tr.sub"></p>
         <ul class="people" id="tr-people"></ul>
-        <p class="p-fine">UK citizens can stay 90 days in any 180 without a visa. The red tick marks day 83, the latest safe day to have the application lodged.</p>
+        <p class="p-fine" data-i18n="tr.fine"></p>
       </section>
 
       <section class="panel" id="panel-messages" aria-labelledby="h-messages" hidden>
-        <h1 class="p-h" id="h-messages">Messages</h1>
-        <p class="p-sub">One thread for your whole case. We reply within one working day.</p>
+        <h1 class="p-h" id="h-messages" data-i18n="msg.title"></h1>
+        <p class="p-sub" data-i18n="msg.sub"></p>
         <ol class="thread" id="thread" aria-live="polite"></ol>
         <form class="compose" id="compose">
-          <label class="sr" for="c-text">Write a message</label>
-          <textarea class="field-in" id="c-text" rows="2" placeholder="Write to your coordinator"></textarea>
-          <button class="btn btn-sm" type="submit">Send</button>
+          <label class="sr" for="c-text" data-i18n="msg.write"></label>
+          <textarea class="field-in" id="c-text" rows="2" data-i18n-ph="msg.ph"></textarea>
+          <button class="btn btn-sm" type="submit" data-i18n="msg.send"></button>
         </form>
       </section>
 
       <section class="panel" id="panel-appointments" aria-labelledby="h-appts" hidden>
-        <h1 class="p-h" id="h-appts">Appointments</h1>
+        <h1 class="p-h" id="h-appts" data-i18n="ap.title"></h1>
         <ul class="appts" id="appts"></ul>
       </section>
 
       <section class="panel" id="panel-documents" aria-labelledby="h-docs" hidden>
-        <h1 class="p-h" id="h-docs">Documents</h1>
+        <h1 class="p-h" id="h-docs" data-i18n="dc.title"></h1>
         <p class="p-sub" id="docs-sub"></p>
-        <div class="rail docs-rail" role="img" aria-label="Documents received"><div class="rail-fill" id="docs-fill"></div></div>
+        <div class="rail docs-rail" role="img" data-i18n-aria="dc.rail"><div class="rail-fill" id="docs-fill"></div></div>
         <ul class="docs" id="docs"></ul>
-        <p class="p-fine">Photos from your phone are fine if the whole page is visible and readable. We check everything against your other documents before anything is filed.</p>
+        <p class="p-fine" data-i18n="dc.fine"></p>
       </section>
 
     </main>
 
-    <nav class="tabbar" aria-label="Portal">
-      <button type="button" data-tab="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span>Home</span></button>
-      <button type="button" data-tab="tracker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v3H4zM4 11h11v3H4zM4 16h16v3H4z"/></svg><span>Tracker</span></button>
-      <button type="button" data-tab="messages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H8l-5 4z"/></svg><span>Messages</span><i class="dot" id="dot" aria-label="1 new message"></i></button>
-      <button type="button" data-tab="appointments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v17H5zM5 9h14M8 2v4M16 2v4" /></svg><span>Visits</span></button>
-      <button type="button" data-tab="documents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5"/></svg><span>Documents</span></button>
+    <nav class="tabbar" data-i18n-aria="app.nav">
+      <button type="button" data-tab="home" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span data-i18n="tab.home"></span></button>
+      <button type="button" data-tab="tracker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v3H4zM4 11h11v3H4zM4 16h16v3H4z"/></svg><span data-i18n="tab.tracker"></span></button>
+      <button type="button" data-tab="messages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H8l-5 4z"/></svg><span data-i18n="tab.messages"></span><i class="dot" id="dot"></i></button>
+      <button type="button" data-tab="appointments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v17H5zM5 9h14M8 2v4M16 2v4" /></svg><span data-i18n="tab.appointments"></span></button>
+      <button type="button" data-tab="documents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6zM14 2v5h5"/></svg><span data-i18n="tab.documents"></span></button>
     </nav>
   </div>
 
 </div>
 <script src="brand.js"></script>
+<script src="portal-config.js"></script>
+<script src="portal-i18n.js"></script>
 <script src="portal.js"></script>
 </body>
 </html>
