@@ -6,7 +6,7 @@
     okWait: "On track. {waiting} lands {date}, so her employer documents need to be ready before then.",
     warn: "{who} has {left} days left. Book the foreigner-office appointment now; slots can be weeks out.",
     urgent: "{who} has {left} days left. The application has to be lodged this week.",
-    late: "{who} is past 90 days. Talk to the lawyer today before anyone travels.",
+    late: "{who} is past 90 days. Talk to our lawyer today before anyone travels.",
   };
   var NON_EU_CHIPS = { ok: "On track", warn: "Book the appointment", urgent: "File this week", late: "Over 90 days" };
   var TABS = [
@@ -41,7 +41,7 @@
         okWait: "On track. {waiting} lands {date}, so her posting and employer documents need to be ready before then.",
         warn: "{who} has {left} days left to register. Book the appointment now; slots can be weeks out.",
         urgent: "{who} has {left} days left. Register this week.",
-        late: "{who} is past three months. Talk to the lawyer today.",
+        late: "{who} is past three months. Talk to our lawyer today.",
       },
       lastLabel: "Register by", leftLabel: "days to register",
       legend: "Red tick marks day 83. Example family only: Julien and Léo land first, Claire joins after her notice period.",
