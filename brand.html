@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>{brand} | Brand board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght,wdth@12..96,400..800,75..100&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="notice"><div class="wrap">Concept mock-up brand board. <a href="index.html">Back to the site</a></div></div>
+<header class="wrap bar">
+  <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2C21.5 14 26 18.5 38 20C26 21.5 21.5 26 20 38C18.5 26 14 21.5 2 20C14 18.5 18.5 14 20 2Z" fill="currentColor"/></svg><span data-brand="name">Talent Spain Relocation</span></a>
+</header>
+<main>
+<section class="sec" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head"><h1 style="font-size:clamp(2.4rem,5vw,4rem)">Brand board</h1><p class="sec-intro">Palette, type and parts for the mock-up. The brand name is one setting in brand.js, or add ?brand=Your%20Name to any page URL to preview another.</p></div>
+
+    <h2 class="sec-title" style="margin-bottom:24px;font-size:1.8rem">Colour</h2>
+    <div class="bb-grid" id="swatches"></div>
+
+    <h2 class="sec-title" style="margin:64px 0 8px;font-size:1.8rem">Type</h2>
+    <div>
+      <div class="spec"><p class="spec-label">Headlines: Bricolage Grotesque, narrow and heavy</p><div><div style="font:760 clamp(2.4rem,5vw,4rem)/1 var(--display);font-stretch:78%;letter-spacing:-.02em">Landed, registered, settled</div></div></div>
+      <div class="spec"><p class="spec-label">Subheads: Bricolage Grotesque, mid width</p><div><div style="font:700 1.6rem/1.2 var(--display);font-stretch:88%">Employer setup and household intake</div></div></div>
+      <div class="spec"><p class="spec-label">Body: Public Sans, 17px on 1.6</p><div><p style="margin:0;max-width:60ch">Every person on the move has their own clock. We track each one, brief the employer on what is needed, and keep the lawyer's filings on time.</p></div></div>
+    </div>
+
+    <h2 class="sec-title" style="margin:64px 0 8px;font-size:1.8rem">Parts</h2>
+    <div class="spec"><p class="spec-label">Buttons</p><div class="demo-row"><a class="btn" href="#">Plan a first hire</a><a class="btn btn-line" href="#">See prices</a></div></div>
+    <div class="spec"><p class="spec-label">Status chips</p><div class="demo-row"><span class="chip chip-idle">Waiting</span><span class="chip">On track</span><span class="chip chip-warn">Book the appointment</span><span class="chip chip-late">Over 90 days</span></div></div>
+    <div class="spec"><p class="spec-label">Pattern: tile border</p><div class="tiles" style="max-width:420px"></div></div>
+    <div class="spec"><p class="spec-label">Name options</p><ul class="names"><li><a class="btn btn-line" href="?brand=Talent%20Spain%20Relocation">Talent Spain Relocation</a></li><li><a class="btn btn-line" href="?brand=Talent%20Global%20Relocation">Talent Global Relocation</a></li><li><a class="btn btn-line" href="?brand=Spain%20Relocation%20Co">Spain Relocation Co</a></li></ul></div>
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap foot-row"><span>Concept mock-up. Not a live service.</span><a href="index.html">Back to the site</a></div></footer>
+<script src="brand.js"></script>
+<script>
+(function(){
+  var sw=[["Tinta","#1D3FA6","Primary: buttons, links, progress"],["Noche","#0F1B3D","Text and dark sections"],["Papel","#F4F6FA","Page background"],["Azulejo","#BFD4EE","Tile blue: rails, shadows, pattern"],["Sello","#BE3A2A","Deadlines and alerts"],["Sol","#F6C945","Warnings and focus on dark"]];
+  function lum(h){var c=[1,3,5].map(function(i){var v=parseInt(h.substr(i,2),16)/255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+  function cr(a,b){var x=lum(a),y=lum(b);return ((Math.max(x,y)+.05)/(Math.min(x,y)+.05)).toFixed(1)}
+  document.getElementById("swatches").innerHTML=sw.map(function(s){
+    return '<div class="sw"><div class="sw-color" style="background:'+s[1]+'"></div><div class="sw-body"><p class="sw-name">'+s[0]+'</p><p class="sw-hex">'+s[1]+'</p><p class="sw-role">'+s[2]+'</p><p class="sw-contrast">White text '+cr(s[1],"#FFFFFF")+':1, Noche text '+cr(s[1],"#0F1B3D")+':1</p></div></div>';
+  }).join("");
+})();
+</script>
+</body>
+</html>
