@@ -1,45 +1,96 @@
-/* Deadline tracker (hero) + contact form stub. Illustrative figures only. */
+/* Deadline tracker (hero) with a tab per country of origin, plus contact form stub. Illustrative figures only. */
 (function () {
-  // Each person's 90 days start on their own arrival day (days after the family's first arrival).
-  var people = [
-    { id: "p1", name: "Priya, the hire", arrive: 45 },
-    { id: "p2", name: "Marco, partner", arrive: 0 },
-    { id: "p3", name: "Leo, age 7", arrive: 0 },
-  ];
   var LIMIT = 90, WARN = 70, TICK = 83;
+  var DEFAULT_MSGS = {
+    ok: "Everyone is on track. Next step: collect each person's civil documents with apostilles.",
+    okWait: "On track. {waiting} lands {date}, so her employer documents need to be ready before then.",
+    warn: "{who} has {left} days left. Book the foreigner-office appointment now; slots can be weeks out.",
+    urgent: "{who} has {left} days left. The application has to be lodged this week.",
+    late: "{who} is past 90 days. Talk to the lawyer today before anyone travels.",
+  };
+  var NON_EU_CHIPS = { ok: "On track", warn: "Book the appointment", urgent: "File this week", late: "Over 90 days" };
+  var TABS = [
+    {
+      id: "uk", label: "UK",
+      intro: "Each person's 90 days start on the day they land, and families rarely land together. Move the slider to see who runs out first.",
+      people: [{ name: "Priya, the hire", arrive: 45 }, { name: "Marco, partner", arrive: 0 }, { name: "Leo, age 7", arrive: 0 }],
+      chips: NON_EU_CHIPS, msgs: DEFAULT_MSGS, lastLabel: "Last day", leftLabel: "days left",
+      legend: "UK citizens can stay 90 days in any 180 without a visa. Red tick marks day 83. Example family only: Marco and Leo land first, Priya joins after her notice period.",
+    },
+    {
+      id: "us", label: "US",
+      intro: "Each person's 90 days start on the day they land, and families rarely land together. Move the slider to see who runs out first.",
+      people: [{ name: "Jordan, the hire", arrive: 45 }, { name: "Sam, partner", arrive: 0 }, { name: "Ava, age 9", arrive: 0 }],
+      chips: NON_EU_CHIPS, msgs: DEFAULT_MSGS, lastLabel: "Last day", leftLabel: "days left",
+      legend: "US citizens can stay 90 days in any 180 without a visa. Red tick marks day 83. Longer stays need a permit such as highly qualified professional, intra-company transfer or international teleworker.",
+    },
+    {
+      id: "anz", label: "AU / NZ / CA",
+      intro: "Australian, New Zealand and Canadian citizens each get 90 days visa-free, counted from the day each person lands.",
+      people: [{ name: "Mia, the hire", arrive: 45 }, { name: "Tom, partner", arrive: 0 }, { name: "Noah, age 6", arrive: 0 }],
+      chips: NON_EU_CHIPS, msgs: DEFAULT_MSGS, lastLabel: "Last day", leftLabel: "days left",
+      legend: "Red tick marks day 83. Working holiday visas (ages 18 to 30) are a separate route for individuals, not an employer relocation.",
+    },
+    {
+      id: "fr", label: "France",
+      intro: "EU citizens have no visa-free limit, but everyone has to register as a resident after three months. Each person's three months start on the day they land.",
+      people: [{ name: "Claire, the hire", arrive: 45 }, { name: "Julien, partner", arrive: 0 }, { name: "Léo, age 7", arrive: 0 }],
+      chips: { ok: "On track", warn: "Book registration", urgent: "Register this week", late: "Past 3 months" },
+      msgs: {
+        ok: "Everyone is on track. Next step: collect each person's civil documents and the employer's posting paperwork.",
+        okWait: "On track. {waiting} lands {date}, so her posting and employer documents need to be ready before then.",
+        warn: "{who} has {left} days left to register. Book the appointment now; slots can be weeks out.",
+        urgent: "{who} has {left} days left. Register this week.",
+        late: "{who} is past three months. Talk to the lawyer today.",
+      },
+      lastLabel: "Register by", leftLabel: "days to register",
+      legend: "Red tick marks day 83. Example family only: Julien and Léo land first, Claire joins after her notice period.",
+    },
+  ];
+
   var day = document.getElementById("day");
   var dayOut = document.getElementById("day-out");
   var arrive = document.getElementById("arrive");
   var list = document.getElementById("people");
   var next = document.getElementById("next");
+  var intro = document.getElementById("clock-intro");
+  var legend = document.getElementById("legend");
+  var tabBtns = Array.prototype.slice.call(document.querySelectorAll("[data-tab]"));
   if (!day || !list) return;
 
   var fmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
   function addDays(d, n) { var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function fill(t, v) { return t.replace(/\{(\w+)\}/g, function (_, k) { return v[k]; }); }
 
-  list.innerHTML = people.map(function (p) {
-    return '<li class="person" id="' + p.id + '">' +
-      '<div class="p-head"><span>' + p.name + '</span><span class="chip" data-chip>On track</span></div>' +
-      '<div class="rail" role="img" aria-label="Days used out of 90"><div class="rail-fill" data-fill></div><div class="rail-tick"></div></div>' +
-      '<div class="facts"><span data-arr></span><span data-left></span><span data-limit></span></div>' +
-      '</li>';
-  }).join("");
+  var cfg = TABS[0];
+
+  function buildList() {
+    list.innerHTML = cfg.people.map(function (p, i) {
+      return '<li class="person" id="p' + i + '">' +
+        '<div class="p-head"><span>' + p.name + '</span><span class="chip" data-chip>On track</span></div>' +
+        '<div class="rail" role="img" aria-label="Days used out of 90"><div class="rail-fill" data-fill></div><div class="rail-tick"></div></div>' +
+        '<div class="facts"><span data-arr></span><span data-left></span><span data-limit></span></div>' +
+        '</li>';
+    }).join("");
+    intro.textContent = cfg.intro;
+    legend.textContent = cfg.legend;
+  }
 
   function render() {
     var d = parseInt(day.value, 10);
     dayOut.textContent = "Day " + d;
     var start = arrive.value ? new Date(arrive.value + "T12:00:00") : new Date();
     var worst = null, waiting = null;
-    people.forEach(function (p) {
-      var el = document.getElementById(p.id);
+    cfg.people.forEach(function (p, i) {
+      var el = document.getElementById("p" + i);
       var used = d - p.arrive;
       var chip = el.querySelector("[data-chip]");
       var arrDate = fmt.format(addDays(start, p.arrive));
-      var fill = el.querySelector("[data-fill]");
+      var bar = el.querySelector("[data-fill]");
       if (used < 0) {
         chip.className = "chip chip-idle";
         chip.textContent = "Not here yet";
-        fill.style.width = "0%";
+        bar.style.width = "0%";
         el.querySelector("[data-arr]").textContent = "Lands " + arrDate;
         el.querySelector("[data-left]").textContent = "";
         el.querySelector("[data-limit]").textContent = "Clock not started";
@@ -49,30 +100,49 @@
       var left = LIMIT - used;
       var state = used >= LIMIT ? "late" : used >= TICK ? "urgent" : used >= WARN ? "warn" : "ok";
       chip.className = "chip" + (state === "late" ? " chip-late" : state === "urgent" || state === "warn" ? " chip-warn" : "");
-      chip.textContent = { ok: "On track", warn: "Book the appointment", urgent: "File this week", late: "Over 90 days" }[state];
-      fill.style.width = Math.min(used / LIMIT, 1) * 100 + "%";
+      chip.textContent = cfg.chips[state];
+      bar.style.width = Math.min(used / LIMIT, 1) * 100 + "%";
       el.querySelector("[data-arr]").innerHTML = "Landed " + arrDate + ", day <b>" + Math.min(used, 99) + "</b>";
-      el.querySelector("[data-left]").innerHTML = left > 0 ? "<b>" + left + "</b> days left" : "<b>0</b> days left";
-      el.querySelector("[data-limit]").textContent = left > 0 ? "Last day " + fmt.format(addDays(start, p.arrive + LIMIT)) : "Past the limit";
+      el.querySelector("[data-left]").innerHTML = "<b>" + Math.max(left, 0) + "</b> " + cfg.leftLabel;
+      el.querySelector("[data-limit]").textContent = left > 0 ? cfg.lastLabel + " " + fmt.format(addDays(start, p.arrive + LIMIT)) : "Past the limit";
       if (!worst || used > worst.used) worst = { p: p, used: used, state: state, left: left };
     });
-    var who = worst.p.name.split(",")[0];
-    var msg = {
-      ok: waiting
-        ? "On track. " + waiting.name.split(",")[0] + " lands " + fmt.format(addDays(start, waiting.arrive)) + ", so her employer documents need to be ready before then."
-        : "Everyone is on track. Next step: collect each person's civil documents with apostilles.",
-      warn: who + " has " + worst.left + " days left. Book the foreigner-office appointment now; slots can be weeks out.",
-      urgent: who + " has " + worst.left + " days left. The application has to be lodged this week.",
-      late: who + " is past 90 days. Talk to the lawyer today before anyone travels.",
-    }[worst.state];
-    next.textContent = msg;
+    var v = {
+      who: worst.p.name.split(",")[0],
+      left: worst.left,
+      waiting: waiting ? waiting.name.split(",")[0] : "",
+      date: waiting ? fmt.format(addDays(start, waiting.arrive)) : "",
+    };
+    var key = worst.state === "ok" ? (waiting ? "okWait" : "ok") : worst.state;
+    next.textContent = fill(cfg.msgs[key], v);
   }
 
-  var today = new Date();
-  arrive.value = today.toISOString().slice(0, 10);
+  function select(id, focus) {
+    cfg = TABS.filter(function (t) { return t.id === id; })[0];
+    tabBtns.forEach(function (b) {
+      var on = b.getAttribute("data-tab") === id;
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      b.tabIndex = on ? 0 : -1;
+      if (on && focus) b.focus();
+    });
+    buildList();
+    render();
+  }
+
+  tabBtns.forEach(function (b, i) {
+    b.addEventListener("click", function () { select(b.getAttribute("data-tab")); });
+    b.addEventListener("keydown", function (e) {
+      var n = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
+      if (n === null) return;
+      e.preventDefault();
+      select(tabBtns[(n + tabBtns.length) % tabBtns.length].getAttribute("data-tab"), true);
+    });
+  });
+
+  arrive.value = new Date().toISOString().slice(0, 10);
   day.addEventListener("input", render);
   arrive.addEventListener("input", render);
-  render();
+  select("uk");
 
   var form = document.getElementById("form");
   if (form) form.addEventListener("submit", function (e) {

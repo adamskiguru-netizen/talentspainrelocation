@@ -41,6 +41,12 @@ h1{font-weight:760;font-stretch:86%;letter-spacing:0;font-size:clamp(2.6rem,5.2v
 .fine{font-size:.9rem;color:var(--apagado);margin:22px 0 0}
 
 .clock{background:#fff;border-top:6px solid var(--tinta);box-shadow:10px 10px 0 var(--azulejo);padding:26px 26px 22px}
+.tabs-wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.tabs-label{font-size:.9rem;font-weight:600;color:var(--apagado)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{font:600 .9rem/1 var(--body);padding:10px 14px;border:2px solid var(--noche);background:#fff;color:var(--noche);border-radius:4px;cursor:pointer}
+.tab:hover{background:var(--azulejo)}
+.tab[aria-selected="true"]{background:var(--tinta);border-color:var(--tinta);color:#fff}
 .clock-title{font-size:1.35rem;font-stretch:90%;font-weight:700}
 .clock-sub{margin:6px 0 18px;font-size:.95rem;color:var(--apagado)}
 .ctrls{display:grid;gap:14px;padding:14px 0 18px;border-block:1px solid var(--linea)}
