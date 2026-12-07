@@ -1,4 +1,4 @@
-/* Deadline tracker (hero) with a tab per country of origin, plus contact form stub. Illustrative figures only. */
+/* Deadline tracker (hero) with a tab per country of origin, plus the contact form. */
 (function () {
   var LIMIT = 90, WARN = 70, TICK = 83;
   var DEFAULT_MSGS = {
@@ -184,10 +184,30 @@
         return;
       }
       var first = name.value.trim().split(" ")[0];
-      msg.className = "form-msg ok";
-      msg.textContent = pref() === "call"
-        ? "Thanks, " + first + ". In the live version we would call you " + document.getElementById("f-time").value.toLowerCase() + " (Spain time) within one working day. This is a mock-up, so nothing was sent."
-        : "Thanks, " + first + ". In the live version we would email you within one working day. This is a mock-up, so nothing was sent.";
+      var data = {
+        name: name.value.trim(), company: document.getElementById("f-co").value.trim(), email: mail.value.trim(),
+        from: document.getElementById("f-from").value, who: document.getElementById("f-who").value,
+        when: (form.querySelector('input[name="when"]:checked') || {}).value || "", pref: pref(),
+        phone: phone.value.trim(), time: document.getElementById("f-time").value, website: document.getElementById("f-web").value
+      };
+      var btn = form.querySelector('button[type="submit"]'); btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Sending...";
+      function fallback() {
+        var body = "Name: " + data.name + "\nCompany: " + data.company + "\nEmail: " + data.email + "\nMoving from: " + data.from + "\nWho is moving: " + data.who +
+          "\nWhen: " + data.when + "\nReach by: " + (data.pref === "call" ? "call back, " + data.phone + ", " + data.time + " (Spain time)" : "email");
+        msg.className = "form-msg";
+        msg.innerHTML = 'We could not send this automatically. Please <a href="mailto:hello@talentspainrelocation.com?subject=' + encodeURIComponent("Enquiry from " + data.name) +
+          "&body=" + encodeURIComponent(body) + '">email us with your details filled in</a>, or write to hello@talentspainrelocation.com.';
+        btn.disabled = false;
+      }
+      fetch("/api/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) })
+        .then(function (r) {
+          if (!r.ok) return fallback();
+          msg.className = "form-msg ok";
+          msg.textContent = data.pref === "call"
+            ? "Thanks, " + first + ". We will call you " + data.time.toLowerCase() + " (Spain time) within one working day."
+            : "Thanks, " + first + ". We will email you within one working day.";
+          form.reset(); togglePref(); btn.disabled = false;
+        }).catch(fallback);
     });
   }
 })();

@@ -218,3 +218,4 @@ h1{font-weight:760;font-stretch:86%;letter-spacing:0;font-size:clamp(2.6rem,5.2v
 
 .form-fine{font-size:.9rem;margin:0 0 12px;color:var(--noche)}
 .form-fine a{color:var(--tinta)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
