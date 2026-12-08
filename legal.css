@@ -14,3 +14,10 @@ mark.ph{background:#FFF1B8;color:var(--noche);padding:0 3px;border-bottom:2px do
 .legal .legal-nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0 0 28px;padding:0;list-style:none}
 .legal .legal-nav a{font-weight:600}
 @media (max-width:640px){.legal table,.legal tbody,.legal tr,.legal td,.legal th{display:block}.legal thead{display:none}.legal tr{padding:8px 0;border-bottom:1px solid var(--azulejo)}.legal td{border:0;padding:3px 0}.legal td:first-child{font-weight:600}}
+.guide .lead{font-size:1.2rem;line-height:1.6;color:var(--noche);margin:0 0 8px}
+.guide .fine{font-size:.9rem;color:var(--apagado,#55607d);margin:28px 0 20px}
+.guide-cta{background:var(--noche);color:#fff;padding:28px 32px;margin:48px 0 0}
+.guide-cta h2{margin:0 0 8px;color:#fff}
+.guide-cta p{margin:0 0 16px}
+.guide-cta p:last-child{margin-bottom:0}
+.guide .guide-nav{margin-top:24px}
