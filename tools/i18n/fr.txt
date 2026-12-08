@@ -1,0 +1,271 @@
+b58273f2	Aller au contenu
+9ffdb952	Comment ça marche
+45389ee9	Guides
+e16dd6e1	Tarifs
+f00ca819	Être rappelé
+5835696b	Votre collaborateur arrive en Espagne, chaque échéance déjà planifiée
+dbfec3d1	Nous pilotons la mobilité pour les employeurs et pour les personnes qu'ils recrutent : documents, rendez-vous et transmission juridique, avec notre cofondateur, avocat espagnol, sur chaque dossier.
+0de6b97f	Voir les tarifs
+445341a3	L'employeur
+dd4ae4e9	Reçoit une liste de contrôle datée : la paperasse ne retarde jamais la date de prise de poste.
+fc24a208	La famille
+68d31850	Chaque membre du foyer figure au plan, avec son propre suivi.
+3692395e	Le dossier
+f77bcc29	Notre avocat espagnol le dépose. Il figure sur la même facture.
+3bd60899	Pour les employeurs du Royaume-Uni, des États-Unis, d'Australie, de Nouvelle-Zélande, du Canada, de France, d'Allemagne et du reste de l'UE qui envoient ou recrutent des personnes pour travailler en Espagne.
+e2c5ae2f	Vous venez de
+76423d83	UK
+7516fd43	USA
+8348cdd9	AU / NZ / CA
+f2e6e3b9	UE
+77d60908	Une famille, trois horloges différentes
+50109392	Jours depuis la première arrivée
+47ab1751	Jour 72
+6d1c83f9	Première arrivée
+1e37d908	De l'offre signée au premier jour de travail
+f73e4f96	Préparation de l'employeur
+93534057	Nous réunissons les documents de l'entreprise et convenons de qui signe quoi.
+eba7f14f	Collecte auprès du foyer
+41a9331a	Les documents, déplacements et dates de chaque personne sont réunis dans un seul suivi.
+bfb5e435	Dépôt juridique
+64b06100	Notre cofondateur, avocat espagnol, examine, conseille et dépose le dossier. Il figure sur la même facture.
+41bd61e2	Arrivée
+8db1a80d	Rendez-vous, inscription de l'adresse, banque, couverture santé et première semaine.
+59b9f270	Installation
+1a26c890	Suivi jusqu'à l'obtention des cartes de séjour et des numéros fiscaux.
+e1effa67	Honoraires fixes de l'entreprise, publiés à l'avance
+de57541b	Des prix fixes et détaillés par personne. Les honoraires juridiques sont chiffrés sur le même plan. Tout, travail juridique compris, arrive sur une seule facture de notre part.
+b1934686	Préparation ponctuelle du premier recrutement d'une entreprise en Espagne : documents, signataires et liste de contrôle datée.
+3c0289af	900 €<span class="price-note">une fois par employeur</span>
+cdef0769	Mobilité d'un salarié
+a467af67	La coordination complète pour un salarié, du premier appel à l'installation. Tarif réduit pour les employeurs qui recrutent cinq personnes ou plus.
+d480b485	1 400 €<span class="price-note">1 200 € à partir de 5 recrutements</span>
+22e62706	Chaque personne à charge
+e63bd716	Conjoint ou enfant ajouté au même plan et au même suivi.
+5c57f7af	350 €<span class="price-note">par personne</span>
+d4feb47a	Création de l'entité et de la paie
+80484e3e	Pour les entreprises qui ouvrent une entité espagnole et recrutent leur première équipe.
+35150572	6 500 €<span class="price-note">périmètre fixe</span>
+2b9f266e	Abonnement mensuel
+5bb95281	Un accompagnement continu pour les employeurs qui font venir des personnes tout au long de l'année.
+c17ca0d9	500 €<span class="price-note">par mois</span>
+a0e9319b	Les frais administratifs, traductions assermentées et apostilles sont facturés au coût réel.
+30e44e56	Vous voulez le coût exact pour votre recrutement ?
+445b08ad	Dites-nous qui déménage et d'où. Nous répondons sous un jour ouvré avec des honoraires fixes et une liste de contrôle datée.
+5f8298ab	Une entreprise, un plan, une facture
+602f3209	<span data-brand="short">Talent Spain</span> coordonne
+dfc65fa0	Documents, échéances et suivi
+b48f2bd4	Rendez-vous, inscriptions et logistique
+704e5983	Un interlocuteur dédié pour l'employeur et le salarié
+75c6745d	Notre avocat est juridiquement responsable
+1cfd0459	Examine, signe et dépose chaque dossier
+51a7765b	Donne le conseil juridique
+9cb71033	Détient 50 % de l'entreprise
+bf05475b	Vous signez une seule lettre de mission et recevez une seule facture de notre part pour chaque service : un seul interlocuteur à appeler et à payer. Au sein de l'équipe, on sait toujours qui conseille et qui organise.
+24303269	D'où viennent vos collaborateurs
+81b97455	Depuis le Royaume-Uni
+de63b7dd	Employeurs et particuliers britanniques qui déménagent après le Brexit. Le décompte des jours et les types de visa dépendent de la nationalité et des séjours précédents.
+4a341c0d	Questions fréquentes : visas de travail, visas de nomade numérique pour les salariés restés sur une paie britannique, règle des 90 jours sur 180, documents britanniques apostillés.
+401c8a2a	Depuis les États-Unis
+bea92be7	Employeurs américains qui envoient des personnes en Espagne, et citoyens américains recrutés sur place. Quatre-vingt-dix jours sans visa, c'est court : le permis doit être réglé avant l'arrivée.
+22f26609	Questions fréquentes : permis pour professionnel hautement qualifié et mutation intragroupe, visa de télétravailleur international (nomade numérique), documents américains apostillés et vérifications d'antécédents.
+1b83687e	Depuis l'Australie, la Nouvelle-Zélande et le Canada
+369dab2b	Les citoyens de ces trois pays disposent de 90 jours sans visa, comptés à partir de l'arrivée de chacun. Les visas vacances-travail existent pour les plus jeunes mais ne constituent pas une voie pour l'employeur.
+4973ae7e	Questions fréquentes : permis de travail pour le salarié, demandes pour le conjoint et les enfants, documents apostillés et casiers judiciaires du pays d'origine.
+7991be5a	Depuis la France, l'Allemagne et le reste de l'UE
+cdf5f05e	Employeurs de l'UE qui détachent du personnel en Espagne ou y recrutent. Nous travaillons en anglais, français, espagnol et allemand avec l'équipe RH.
+ef022e72	Questions fréquentes : déclarations de détachement, attestations de sécurité sociale, inscription comme résident après trois mois, déménagements en famille.
+4ad29b35	Ce que comprend l'arrivée d'un collaborateur en Espagne
+507c8f9f	Quatre domaines avancent en parallèle, chacun avec ses propres échéances. Nos guides courts expliquent comment ils fonctionnent.
+899475fa	Permis de travail et visas famille
+71d0607c	Choisir entre le permis pour professionnel hautement qualifié, la Carte bleue européenne, le visa de nomade numérique et un permis de salarié classique, puis gérer les rendez-vous consulaires et le dossier de chaque membre de la famille.
+d10925cc	Lire le guide des permis
+a53b5de0	Installation et accompagnement sur place
+8aed33f4	Logement temporaire, recherche de logement, vérification du bail, abonnements et écoles : les premières semaines sont sereines pour le salarié et sa famille.
+2f9532fa	Lire le guide d'installation
+1a7f320b	Démarches locales
+e87f9e99	Le NIE et la carte de séjour, l'empadronamiento à la mairie, la Sécurité sociale et un compte bancaire espagnol, dans le bon ordre.
+b2cdae82	Voir la liste de contrôle
+a9c7aeb9	Avantages fiscaux
+b1a5e3f7	La loi Beckham peut appliquer un taux forfaitaire de 24 % aux revenus d'activité espagnols jusqu'à 600 000 euros pendant six exercices fiscaux. Le délai de demande est court : le calendrier compte.
+6c67791b	Lire le guide de la loi Beckham
+702626b9	Les questions que les employeurs posent en premier
+8151c919	Donnez-vous des conseils juridiques ?
+7553944e	Oui. L'un de nos deux cofondateurs est avocat espagnol : il donne les conseils juridiques et dépose les dossiers. Le reste de l'équipe coordonne tout ce qui entoure ce travail.
+44c54eb8	À qui payons-nous ?
+c0c177e6	À nous. Nous facturons chaque service directement, coordination et travail juridique ensemble, sur une seule facture. Les frais administratifs et les traductions assermentées sont refacturés au coût réel.
+e90d0405	Pouvez-vous gérer tout le foyer ?
+cee36d75	Oui. Conjoints et enfants figurent au plan dès le départ, chacun avec son propre suivi.
+0672e9df	Qu'est-ce que la loi Beckham et s'applique-t-elle à notre recrue ?
+4ce36546	Il s'agit d'un régime fiscal spécial qui peut imposer les nouveaux arrivants éligibles à un taux forfaitaire de 24 % sur les revenus d'activité espagnols jusqu'à 600 000 euros pendant six exercices. L'éligibilité dépend de la personne et le délai de demande est court. <a href="beckham-law-spain.html">Lisez le guide</a> ; nous examinerons le cas lors du premier appel, un conseiller fiscal confirmant l'éligibilité.
+f677d17b	Que doit déclarer un nouveau salarié après son arrivée ?
+d3b150b3	En général : le NIE et la carte de séjour, l'empadronamiento à la mairie, la Sécurité sociale et un compte bancaire, ainsi qu'une couverture santé. Nous prenons les rendez-vous et suivons chaque étape. <a href="settling-in-spain.html">Voir le guide d'installation</a>.
+1795120b	Où travaillez-vous en Espagne ?
+5e5ddbc5	Nous accompagnons les déménagements partout en Espagne. Notre base est à Elche, dans la région de Valence, et nous couvrons le reste du pays grâce à un accompagnement à distance et à des partenaires locaux.
+d944fdd9	De quoi avez-vous besoin pour démarrer ?
+60d26620	La lettre d'offre, les documents d'immatriculation de l'entreprise et les données du passeport du salarié. Nous envoyons une liste de contrôle après le premier appel.
+67075b7b	Dites-nous qui déménage et quand. Nous reviendrons avec un plan daté.
+bf796af6	La plupart des employeurs nous contactent avec une date de début et un nom. Cela nous suffit pour commencer.
+5320cefd	Sous un jour ouvré
+6323d166	Un coordinateur vous appelle ou vous écrit, selon votre choix.
+4ff2d492	Vous recevez une liste de contrôle
+ad6d7697	Une page pour l'employeur et une pour la famille, chacune avec des dates.
+278b7c1c	Vous décidez
+5cf178d3	Sans engagement. Les honoraires fixes sont chiffrés avant tout démarrage.
+b4155544	Lors du premier appel, nous abordons
+795e4b96	La date de début et les personnes qui accompagnent le salarié
+e7486ccd	Le permis et les échéances applicables selon leur nationalité
+db8720b8	Ce que l'employeur doit préparer, et pour quand
+47092dda	Les honoraires fixes, par écrit
+1d1d0dbf	Demandez votre plan
+221e705c	Votre nom
+1c76cbfe	Entreprise
+e7fe9562	E-mail professionnel
+d607d1fb	Vous venez de
+89f9c9f4	Royaume-Uni
+f253efe3	États-Unis
+4442e4af	Australie
+c51ed580	Nouvelle-Zélande
+445d337b	Canada
+0309a6c6	France
+d8b00929	Allemagne
+fb6321a6	Autre pays
+1e839a99	Qui déménage
+df4ed623	Le salarié seul
+dae44cd8	Le salarié et son conjoint
+4a936eff	Le salarié, son conjoint et ses enfants
+2a356b99	Plusieurs salariés
+63b18005	Quand déménagez-vous ?
+e6315618	Dans 1 à 3 mois
+247b81e6	Dans 4 à 6 mois
+d07bfcbe	Dans 7 à 12 mois
+64521e0f	Dans 1 à 2 ans
+a93b9be0	Comment vous joindre ?
+76dff9cf	Rappelez-moi
+52418f8e	Écrivez-moi
+1f8261d1	Numéro de téléphone
+45e40f51	Meilleur moment (heure d'Espagne)
+b311a3fe	Matin
+31d0ff0a	Après-midi
+76226a8e	Peu importe
+0a229bf6	Laissez ce champ vide
+59eb6e1f	Demander mon plan
+55b21653	Nous utilisons vos coordonnées uniquement pour répondre à cette demande. <a href="privacy.html">Politique de confidentialité</a> (en anglais).
+8351906b	L'Espagne, prise en charge pour l'employeur et le salarié. Une entreprise, un plan, une facture.
+1819001b	Explorer
+da3a2518	Qui fait quoi
+deda2a56	D'où viennent vos collaborateurs
+6ce3bdc3	Questions
+bd7500e9	Guide des permis de travail
+dfd641fb	Guide d'installation
+de2c8467	Guide de la loi Beckham
+38c731cd	Nous contacter
+5780ffef	Demander votre plan par e-mail
+50f9b6e0	Réponse sous un jour ouvré
+f64c23f5	Nous travaillons en anglais, français, espagnol et allemand
+a10a9bcd	Informations légales
+56c34c64	Politique de confidentialité (EN)
+23e162ba	Mentions légales (EN)
+a3debabe	Politique de cookies (EN)
+3a389730	© 2026 <span data-brand="name">Talent Spain Relocation</span>. Tous droits réservés.
+a02c83a7	Principal
+ded40f2a	Pied de page
+05a278d8	Talent Spain Relocation | Déménager en Espagne : pour les employeurs et les personnes qu'ils recrutent
+72368dd6	Une entreprise, un plan et une facture pour installer votre collaborateur et sa famille en Espagne : documents, échéances, rendez-vous et travail juridique.
+a748abbf	Talent Spain Relocation
+e5e017a1	Tous les guides
+c9e36c2a	Permis de travail et visas pour recruter du personnel non européen en Espagne
+bc9f5891	Dernière mise à jour : 8 décembre 2026
+f074f518	Toute personne qui n'est pas citoyenne de l'UE a besoin d'une autorisation pour vivre et travailler en Espagne avant de commencer. La voie applicable dépend du poste, du salaire, de l'employeur et du lieu de versement du salaire.
+6568c838	Les principales voies en un coup d'œil
+9405c3af	Voie
+3315abeb	Généralement utilisée pour
+c2439b80	Employeur en Espagne requis ?
+494c1bc5	Permis pour professionnel hautement qualifié
+1e64ccc7	Recrutements de niveau intermédiaire à senior sous contrat de travail espagnol
+93cba074	Oui
+107a09f6	Carte bleue européenne
+f8e482fd	Spécialistes et cadres seniors qui remplissent les conditions de salaire et de qualification
+28815783	Visa de nomade numérique
+f4232912	Personnes qui continuent de travailler à distance pour une entreprise hors d'Espagne
+bafd7322	Non
+873dfff3	Mutation intragroupe
+01939087	Personnel d'un groupe transféré dans sa filiale espagnole
+2f3fed9f	Entité du groupe en Espagne
+79f46523	Permis de salarié classique
+50cf8a4f	Postes qui ne relèvent pas d'une voie accélérée
+ae70d4f0	Les seuils de salaire des voies accélérées sont révisés chaque année ; nous confirmons le montant en vigueur avant toute offre.
+037cb648	La structure de l'employeur détermine la voie
+801ef0f9	Une personne recrutée par une société espagnole n'est pas traitée comme une personne qui reste sur une paie étrangère. Une structure de groupe peut supprimer une option et en imposer une autre : c'est pourquoi la première question que nous posons porte sur l'organisation de l'employeur. Choisir la voie avant la signature de la lettre d'offre permet de maîtriser le calendrier et le budget.
+d96b6724	Ce que prépare l'employeur
+6d7f0f6f	Documents de l'entreprise et preuve de qui peut engager la société
+d2f48b3e	Une description de poste et un contrat conformes au permis demandé
+2e1528b3	Justificatifs des diplômes ou de l'expérience du candidat
+86cbfaa0	Casiers judiciaires, apostilles et traductions assermentées pour le salarié, et pour chaque membre de la famille qui l'accompagne
+c3efa2c0	Les pièces manquantes côté employeur sont la première cause de retard : nous remettons donc à l'employeur une liste de contrôle avec un responsable nommé et une date pour chaque point.
+8cba20a2	Familles
+f51d8f24	Conjoints et enfants peuvent en général rejoindre le demandeur principal ; chaque personne a ses propres documents et ses propres échéances. Nous suivons chaque membre de la famille séparément et les facturons en supplément, afin que rien ne soit oublié quand le dossier du demandeur principal avance vite.
+a43567df	Combien de temps cela prend
+1d9f6e46	À partir d'un dossier complet, comptez de quelques semaines à quelques mois selon la voie, le consulat et la disponibilité des rendez-vous. Depuis le Brexit, les ressortissants britanniques ont besoin d'un permis pour travailler en Espagne, et pour les citoyens américains, les 90 jours autorisés sans visa passent très vite. Prévoyez le permis avant toute arrivée.
+cb03075e	Qui fait quoi avec nous
+8b4842cf	Notre avocat examine, signe et dépose chaque dossier et donne le conseil juridique. Nous organisons les documents, les rendez-vous et les échéances autour de ce travail. Vous signez une seule lettre de mission et recevez une seule facture. En savoir plus sur <a href="settling-in-spain.html">l'installation après l'arrivée</a> et sur la <a href="beckham-law-spain.html">loi Beckham</a>.
+022107d3	Un recrutement en Espagne en vue ?
+8191c4f0	Dites-nous qui déménage et quand. Nous revenons avec un plan daté et des honoraires fixes, le travail juridique étant détaillé sur le même devis.
+6beab84b	Ce guide est une information générale et ne constitue pas un conseil juridique ou fiscal. Les règles évoluent et chaque cas dépend de la nationalité, du poste, du salaire et de la famille. Nous confirmons la situation applicable à votre cas lors du premier appel.
+d0424819	Permis de travail et visas
+c64b59da	Loi Beckham
+080efccc	© 2026 Talent Spain Relocation. Tous droits réservés.
+8cf04a97	Accueil
+cd42e5cd	Permis de travail et visas pour recruter du personnel non européen en Espagne | Talent Spain Relocation
+642566cd	Quel permis de travail espagnol convient à votre recrue : professionnel hautement qualifié, Carte bleue européenne, nomade numérique, mutation intragroupe ou emploi salarié classique, et comment les familles sont prises en compte.
+606729d3	S'installer en Espagne : NIE, empadronamiento, Sécurité sociale et compte bancaire
+49e8fc66	Le permis permet d'entrer en Espagne. L'installation, c'est la série de démarches pratiques qui suit, dont plusieurs dépendent les unes des autres : l'ordre compte.
+ea308371	Les démarches que tout nouveau salarié doit effectuer
+48c7c41b	Étape
+b90b098f	De quoi s'agit-il
+ee25e0b6	Pourquoi c'est important
+62e3dd7e	NIE et carte de séjour (TIE)
+3f830e01	Le NIE est le numéro d'identification des étrangers. Les titulaires d'un permis retirent aussi une carte de séjour physique, la TIE.
+452a4f02	Nécessaire pour les contrats, les impôts, la banque et la plupart des démarches officielles
+80438349	Empadronamiento
+89776cda	Inscription de votre adresse à la mairie.
+fb3161d3	Souvent demandée pour la carte de séjour, les soins de santé et les places à l'école
+b1aae6e9	Sécurité sociale
+502f313a	L'employeur inscrit le salarié et un numéro de Sécurité sociale est délivré.
+b8acc474	Donne accès aux soins publics et déclenche les cotisations sociales
+7ec35321	Compte bancaire
+37b0ed45	Un compte espagnol pour le salaire et les factures.
+a4cb8b4b	La paie, le loyer et les abonnements en demandent généralement un
+b1dfefcc	Couverture santé
+716d159f	Couverture publique une fois inscrit, ou assurance privée en relais.
+33ff4991	Évite une interruption pendant les premières semaines
+029dfc30	L'ordre exact, les documents et le système de rendez-vous changent d'une ville à l'autre et parfois d'un mois à l'autre. Nous prenons les rendez-vous, préparons les documents et tenons une liste de contrôle datée pour chaque personne.
+6214b425	Logement
+db6037a1	La plupart des gens commencent en logement temporaire et cherchent un domicile une fois sur place. Un appui pour la recherche, la lecture du bail et la mise en service des abonnements fait gagner beaucoup de temps, surtout à une famille qui arrive à date fixe.
+0356e356	Écoles et vie de famille
+21c5e072	Les enfants ont besoin d'une place à l'école, et les places comme les délais varient selon la zone. Commencer la recherche avant le déménagement laisse plus de choix aux familles. Les conjoints ont leurs propres démarches et, lorsque le permis le permet, leurs propres droits de travailler.
+64ec5517	Où nous travaillons
+9846bbd4	Notre base est à Elche, dans la région de Valence, et nous accompagnons les déménagements partout en Espagne grâce à un accompagnement à distance et à des partenaires locaux.
+086b1d6f	Voir aussi <a href="work-permits-spain.html">permis de travail et visas</a> et la <a href="beckham-law-spain.html">loi Beckham</a>, dont le délai commence à courir peu après l'arrivée.
+5e0ef18f	S'installer en Espagne : NIE, empadronamiento, Sécurité sociale et compte bancaire | Talent Spain Relocation
+64d5bf1f	Ce qu'un nouveau salarié doit déclarer après son arrivée en Espagne : NIE et TIE, empadronamiento, Sécurité sociale, couverture santé et compte bancaire, ainsi que logement et écoles.
+c353f5e7	La loi Beckham : le régime fiscal spécial de l'Espagne pour les travailleurs qui arrivent
+78d11479	La loi Beckham est le nom courant du régime fiscal spécial espagnol pour les travailleurs qui s'installent dans le pays pour un emploi. Les personnes éligibles sont imposées en grande partie comme des non-résidents, et non selon le barème progressif ordinaire de l'impôt sur le revenu.
+f81550eb	Les principales caractéristiques
+cc77bd38	<strong>Un taux forfaitaire de 24 %</strong> sur les revenus d'activité espagnols jusqu'à 600 000 euros par an. Un taux plus élevé s'applique au-delà.
+53829b5c	<strong>Six exercices fiscaux</strong> : l'année d'arrivée et les cinq suivantes.
+c6957284	<strong>Les revenus de source espagnole</strong> sont l'essentiel de l'imposition espagnole pendant la période. Les revenus étrangers sont traités différemment du régime ordinaire.
+2d86a08b	Il est prévu à l'article 93 de la loi espagnole sur l'impôt sur le revenu des personnes physiques.
+55fcf105	Qui peut en bénéficier
+e5c56b57	Le régime vise les personnes qui s'installent en Espagne en raison d'un contrat de travail et qui n'ont pas été résidentes fiscales espagnoles au cours des cinq années précédentes. D'autres conditions s'appliquent, et certaines catégories de travailleurs et de revenus sont exclues. Un conseiller fiscal confirme l'éligibilité avant tout dépôt.
+e2ff3203	Le délai est déterminant
+28a369d3	La demande est adressée à l'administration fiscale peu après le début du travail et l'inscription à la Sécurité sociale, et le délai est court, environ six mois. Le manquer peut faire perdre l'option pour toute la période : nous inscrivons donc la date dans le suivi de la personne dès la première semaine.
+50090ff5	Pourquoi les employeurs s'y intéressent
+bebf2a68	Cela modifie le net d'une offre : les candidats posent souvent la question avant d'accepter.
+90c4e8a8	La paie doit appliquer la bonne retenue à la source une fois le régime confirmé.
+3e0630f9	Il peut être combiné avec un permis pour professionnel hautement qualifié pour les recrutements hors UE.
+407af69e	Ce n'est pas toujours le meilleur choix
+2d46d3a8	Pour certaines personnes, le régime ordinaire coûte moins cher, par exemple avec des revenus plus faibles ou des revenus étrangers particuliers. Un conseiller fiscal qualifié doit comparer les deux options pour chaque personne. Nous coordonnons le calendrier, les documents et la paie de l'employeur ; le conseil fiscal vient du conseiller.
+e2684d91	Voir aussi <a href="work-permits-spain.html">permis de travail et visas</a> et <a href="settling-in-spain.html">installation</a>.
+f1858072	La loi Beckham : le régime fiscal spécial de l'Espagne pour les travailleurs qui arrivent | Talent Spain Relocation
+10327dfc	Comment fonctionne la loi Beckham pour les salariés qui s'installent en Espagne : le taux de 24 % sur les revenus d'activité espagnols jusqu'à 600 000 euros, six exercices fiscaux, qui peut en bénéficier et le délai de demande.

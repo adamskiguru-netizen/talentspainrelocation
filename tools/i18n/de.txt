@@ -1,0 +1,271 @@
+b58273f2	Zum Inhalt springen
+9ffdb952	So funktioniert es
+45389ee9	Ratgeber
+e16dd6e1	Preise
+f00ca819	Rückruf anfordern
+5835696b	Ihre neue Fachkraft kommt in Spanien an, jede Frist ist bereits eingeplant
+dbfec3d1	Wir übernehmen die Umzugsorganisation für Arbeitgeber und für die Menschen, die sie einstellen: Unterlagen, Termine und die rechtliche Übergabe, bei jedem Antrag mit unserem Mitgründer, einem spanischen Rechtsanwalt.
+0de6b97f	Preise ansehen
+445341a3	Der Arbeitgeber
+dd4ae4e9	Erhält eine Checkliste mit Terminen, damit der Papierkram nie den Starttermin verzögert.
+fc24a208	Die Familie
+68d31850	Jedes Haushaltsmitglied steht im Plan, mit eigener Fristenübersicht.
+3692395e	Der Antrag
+f77bcc29	Unser spanischer Rechtsanwalt reicht ihn ein. Er steht auf derselben Rechnung.
+3bd60899	Für Arbeitgeber im Vereinigten Königreich, in den USA, Australien, Neuseeland, Kanada, Frankreich, Deutschland und im übrigen EU-Raum, die Mitarbeitende nach Spanien entsenden oder dort einstellen.
+e2c5ae2f	Herkunft
+76423d83	UK
+7516fd43	USA
+8348cdd9	AU / NZ / CA
+f2e6e3b9	EU
+77d60908	Eine Familie, drei verschiedene Uhren
+50109392	Tage seit der ersten Ankunft
+47ab1751	Tag 72
+6d1c83f9	Erste Ankunft
+1e37d908	Vom unterschriebenen Angebot bis zum ersten Arbeitstag
+f73e4f96	Vorbereitung des Arbeitgebers
+93534057	Wir sammeln die Unternehmensunterlagen und klären, wer was unterschreibt.
+eba7f14f	Erfassung des Haushalts
+41a9331a	Unterlagen, Reisen und Termine jeder Person fließen in eine einzige Fristenübersicht.
+bfb5e435	Rechtlicher Antrag
+64b06100	Unser Mitgründer, ein spanischer Rechtsanwalt, prüft, berät und reicht ein. Das steht auf derselben Rechnung.
+41bd61e2	Ankunft
+8db1a80d	Termine, Meldung der Adresse, Bank, Krankenversicherung und die erste Woche.
+59b9f270	Einleben
+1a26c890	Nachbetreuung, bis Aufenthaltskarten und Steuernummern vorliegen.
+e1effa67	Feste Unternehmenshonorare, vorab veröffentlicht
+de57541b	Feste, aufgeschlüsselte Preise pro Person. Die Rechtsanwaltskosten werden im selben Plan angeboten. Alles, auch die Rechtsberatung, kommt auf einer einzigen Rechnung von uns.
+b1934686	Einmalige Vorbereitung für die erste Einstellung eines Unternehmens in Spanien: Unterlagen, Unterschriftsberechtigte und eine Checkliste mit Terminen.
+3c0289af	900 €<span class="price-note">einmal pro Arbeitgeber</span>
+cdef0769	Umzug einer Fachkraft
+a467af67	Die komplette Koordination für eine Einstellung, vom ersten Gespräch bis zum Einleben. Günstigerer Satz für Arbeitgeber mit fünf oder mehr Einstellungen.
+d480b485	1.400 €<span class="price-note">1.200 € ab 5 Einstellungen</span>
+22e62706	Jede mitreisende Person
+e63bd716	Partner oder Kind, im selben Plan und in derselben Fristenübersicht ergänzt.
+5c57f7af	350 €<span class="price-note">pro Person</span>
+d4feb47a	Gesellschaftsgründung und Lohnabrechnung
+80484e3e	Für Unternehmen, die eine spanische Gesellschaft gründen und ihr erstes Team einstellen.
+35150572	6.500 €<span class="price-note">fester Leistungsumfang</span>
+2b9f266e	Monatliche Betreuung
+5bb95281	Laufende Unterstützung für Arbeitgeber, die das ganze Jahr über Mitarbeitende umziehen lassen.
+c17ca0d9	500 €<span class="price-note">pro Monat</span>
+a0e9319b	Behördengebühren, beglaubigte Übersetzungen und Apostillen werden zum Selbstkostenpreis weitergegeben.
+30e44e56	Sie möchten die genauen Kosten für Ihre Einstellung wissen?
+445b08ad	Sagen Sie uns, wer umzieht und woher. Wir antworten innerhalb eines Werktags mit einem festen Honorar und einer Checkliste mit Terminen.
+5f8298ab	Ein Unternehmen, ein Plan, eine Rechnung
+602f3209	<span data-brand="short">Talent Spain</span> koordiniert
+dfc65fa0	Unterlagen, Fristen und die Fristenübersicht
+b48f2bd4	Termine, Anmeldungen und Logistik
+704e5983	Eine feste Ansprechperson für Arbeitgeber und Mitarbeitende
+75c6745d	Unser Rechtsanwalt trägt die rechtliche Verantwortung
+1cfd0459	Prüft, unterschreibt und reicht jeden Antrag ein
+51a7765b	Erteilt die Rechtsberatung
+9cb71033	Ist zu 50 % Mitinhaber des Unternehmens
+bf05475b	Sie unterschreiben einen einzigen Mandatsvertrag und erhalten für alle Leistungen eine einzige Rechnung von uns, sodass es nur einen Ansprechpartner zum Anrufen und Bezahlen gibt. Intern ist immer klar, wer berät und wer organisiert.
+24303269	Woher Ihre Mitarbeitenden kommen
+81b97455	Aus dem Vereinigten Königreich
+de63b7dd	Britische Arbeitgeber und Privatpersonen, die nach dem Brexit umziehen. Tageszählung und Visaarten hängen von der Staatsangehörigkeit und früheren Reisen ab.
+4a341c0d	Typische Fragen: Arbeitsvisa, Visa für digitale Nomaden bei weiterhin britischer Gehaltsabrechnung, die 90-in-180-Tage-Regel, apostillierte britische Dokumente.
+401c8a2a	Aus den USA
+bea92be7	US-Arbeitgeber, die Personen nach Spanien entsenden, und US-Bürger, die dort eingestellt werden. Neunzig Tage ohne Visum sind kurz, deshalb muss die Genehmigung geklärt sein, bevor jemand ankommt.
+22f26609	Typische Fragen: Genehmigungen für hochqualifizierte Fachkräfte und für konzerninterne Versetzungen, das Visum für internationales Telearbeiten (digitale Nomaden), apostillierte US-Dokumente und Hintergrundprüfungen.
+1b83687e	Aus Australien, Neuseeland und Kanada
+369dab2b	Bürger aller drei Länder dürfen 90 Tage ohne Visum bleiben, gezählt ab der Ankunft jeder einzelnen Person. Working-Holiday-Visa gibt es für jüngere Antragsteller, sie sind aber kein Weg für Arbeitgeber.
+4973ae7e	Typische Fragen: Arbeitsgenehmigungen für die Fachkraft, Anträge für Partner und Kinder, apostillierte Dokumente und Führungszeugnisse aus dem Herkunftsland.
+7991be5a	Aus Frankreich, Deutschland und dem übrigen EU-Raum
+cdf5f05e	Arbeitgeber aus der EU, die Personal nach Spanien entsenden oder dort einstellen. Wir arbeiten mit der Personalabteilung auf Englisch, Französisch, Spanisch und Deutsch.
+ef022e72	Typische Fragen: Entsendemeldungen, Sozialversicherungsbescheinigungen, Meldung als Einwohner nach drei Monaten, Umzüge mit Familie.
+4ad29b35	Was der Umzug einer Fachkraft nach Spanien umfasst
+507c8f9f	Vier Bereiche laufen parallel, jeder mit eigenen Fristen. Unsere kurzen Ratgeber erklären, wie sie funktionieren.
+899475fa	Arbeitsgenehmigungen und Familienvisa
+71d0607c	Die Wahl zwischen der Genehmigung für hochqualifizierte Fachkräfte, der Blauen Karte EU, dem Visum für digitale Nomaden und einer regulären Arbeitsgenehmigung, danach die Konsulatstermine und die Akte jedes Familienmitglieds.
+d10925cc	Zum Ratgeber Arbeitsgenehmigungen
+a53b5de0	Einleben und Unterstützung vor Ort
+8aed33f4	Vorübergehende Unterkunft, Wohnungssuche, Mietvertragsprüfung, Strom, Wasser und Internet sowie Schulen, damit die ersten Wochen für die Fachkraft und ihre Familie ruhig verlaufen.
+2f9532fa	Zum Ratgeber Einleben
+1a7f320b	Anmeldungen vor Ort
+e87f9e99	Die NIE und die Aufenthaltskarte, die Meldung beim Rathaus (empadronamiento), die Sozialversicherung und ein spanisches Bankkonto, in der richtigen Reihenfolge.
+b2cdae82	Zur Checkliste
+a9c7aeb9	Steuerliche Anreize
+b1a5e3f7	Das Beckham-Gesetz kann auf spanische Einkünfte aus nichtselbstständiger Arbeit bis zu 600.000 Euro einen Pauschalsteuersatz von 24 % für sechs Steuerjahre festlegen. Die Antragsfrist ist kurz, daher kommt es auf den Zeitpunkt an.
+6c67791b	Zum Ratgeber Beckham-Gesetz
+702626b9	Fragen, die Arbeitgeber zuerst stellen
+8151c919	Erteilen Sie Rechtsberatung?
+7553944e	Ja. Einer unserer beiden Mitgründer ist spanischer Rechtsanwalt, erteilt die Rechtsberatung und reicht die Anträge ein. Der Rest des Teams koordiniert alles rund um diese Arbeit.
+44c54eb8	An wen zahlen wir?
+c0c177e6	An uns. Wir rechnen jede Leistung direkt ab, Koordination und Rechtsberatung zusammen, auf einer Rechnung. Behördengebühren und beglaubigte Übersetzungen geben wir zum Selbstkostenpreis weiter.
+e90d0405	Können Sie den ganzen Haushalt betreuen?
+cee36d75	Ja. Partner und Kinder stehen von Anfang an im Plan, jede Person mit eigener Fristenübersicht.
+0672e9df	Was ist das Beckham-Gesetz und gilt es für unsere Fachkraft?
+4ce36546	Es ist ein steuerliches Sonderregime, das berechtigte Neuankömmlinge für sechs Steuerjahre mit einem Pauschalsatz von 24 % auf spanische Einkünfte aus nichtselbstständiger Arbeit bis zu 600.000 Euro besteuern kann. Ob die Voraussetzungen erfüllt sind, hängt von der Person ab, und die Antragsfrist ist kurz. <a href="beckham-law-spain.html">Lesen Sie den Ratgeber</a>; wir prüfen den Fall im ersten Gespräch, die Berechtigung bestätigt ein Steuerberater.
+f677d17b	Was muss ein neuer Mitarbeiter nach der Ankunft anmelden?
+d3b150b3	In der Regel die NIE und die Aufenthaltskarte, das empadronamiento beim Rathaus, die Sozialversicherung und ein Bankkonto sowie einen Krankenversicherungsschutz. Wir buchen die Termine und verfolgen jeden Schritt. <a href="settling-in-spain.html">Zum Ratgeber Einleben</a>.
+1795120b	Wo in Spanien arbeiten Sie?
+5e5ddbc5	Wir begleiten Umzüge in ganz Spanien. Unser Standort ist Elche in der Region Valencia, und den Rest Spaniens decken wir mit Unterstützung aus der Ferne und lokalen Partnern ab.
+d944fdd9	Was brauchen Sie von uns, um zu starten?
+60d26620	Das Angebotsschreiben, die Handelsregisterunterlagen des Unternehmens und die Passdaten der Fachkraft. Nach dem ersten Gespräch senden wir eine Checkliste.
+67075b7b	Sagen Sie uns, wer wann umzieht. Wir melden uns mit einem Plan mit Terminen.
+bf796af6	Die meisten Arbeitgeber melden sich mit einem Starttermin und einem Namen. Das reicht uns, um zu beginnen.
+5320cefd	Innerhalb eines Werktags
+6323d166	Eine Koordinatorin oder ein Koordinator ruft Sie an oder schreibt Ihnen, ganz wie Sie möchten.
+4ff2d492	Sie erhalten eine Checkliste
+ad6d7697	Eine Seite für den Arbeitgeber und eine für die Familie, jeweils mit Terminen.
+278b7c1c	Sie entscheiden
+5cf178d3	Unverbindlich. Das feste Honorar nennen wir, bevor irgendetwas beginnt.
+b4155544	Im ersten Gespräch besprechen wir
+795e4b96	Das Startdatum und wer mit der Fachkraft umzieht
+e7486ccd	Welche Genehmigung und welche Fristen für die jeweilige Staatsangehörigkeit gelten
+db8720b8	Was der Arbeitgeber vorbereiten muss und bis wann
+47092dda	Das feste Honorar, schriftlich
+1d1d0dbf	Plan anfordern
+221e705c	Ihr Name
+1c76cbfe	Unternehmen
+e7fe9562	Geschäftliche E-Mail-Adresse
+d607d1fb	Herkunft
+89f9c9f4	Vereinigtes Königreich
+f253efe3	Vereinigte Staaten
+4442e4af	Australien
+c51ed580	Neuseeland
+445d337b	Kanada
+0309a6c6	Frankreich
+d8b00929	Deutschland
+fb6321a6	Anderes Land
+1e839a99	Wer zieht um
+df4ed623	Nur die Fachkraft
+dae44cd8	Fachkraft und Partner
+4a936eff	Fachkraft, Partner und Kinder
+2a356b99	Mehrere Fachkräfte
+63b18005	Wann ziehen Sie um?
+e6315618	In 1 bis 3 Monaten
+247b81e6	In 4 bis 6 Monaten
+d07bfcbe	In 7 bis 12 Monaten
+64521e0f	In 1 bis 2 Jahren
+a93b9be0	Wie sollen wir Sie erreichen?
+76dff9cf	Rufen Sie mich zurück
+52418f8e	Schreiben Sie mir
+1f8261d1	Telefonnummer
+45e40f51	Beste Zeit (spanische Zeit)
+b311a3fe	Vormittag
+31d0ff0a	Nachmittag
+76226a8e	Jederzeit
+0a229bf6	Dieses Feld bitte leer lassen
+59eb6e1f	Meinen Plan anfordern
+55b21653	Wir verwenden Ihre Angaben nur, um auf diese Anfrage zu antworten. <a href="privacy.html">Datenschutzerklärung</a> (auf Englisch).
+8351906b	Spanien, erledigt für Arbeitgeber und Mitarbeitende. Ein Unternehmen, ein Plan, eine Rechnung.
+1819001b	Entdecken
+da3a2518	Wer macht was
+deda2a56	Woher Sie kommen
+6ce3bdc3	Fragen
+bd7500e9	Ratgeber Arbeitsgenehmigungen
+dfd641fb	Ratgeber Einleben
+de2c8467	Ratgeber Beckham-Gesetz
+38c731cd	Sprechen Sie mit uns
+5780ffef	Plan per E-Mail anfordern
+50f9b6e0	Antwort innerhalb eines Werktags
+f64c23f5	Wir arbeiten auf Englisch, Französisch, Spanisch und Deutsch
+a10a9bcd	Rechtliches
+56c34c64	Datenschutzerklärung (EN)
+23e162ba	Impressum (EN)
+a3debabe	Cookie-Richtlinie (EN)
+3a389730	© 2026 <span data-brand="name">Talent Spain Relocation</span>. Alle Rechte vorbehalten.
+a02c83a7	Hauptnavigation
+ded40f2a	Fußbereich
+05a278d8	Talent Spain Relocation | Umzug nach Spanien für Arbeitgeber und die Menschen, die sie einstellen
+72368dd6	Ein Unternehmen, ein Plan und eine Rechnung, um Ihre Fachkraft und ihre Familie nach Spanien zu bringen: Unterlagen, Fristen, Termine und die Rechtsberatung.
+a748abbf	Talent Spain Relocation
+e5e017a1	Alle Ratgeber
+c9e36c2a	Arbeitsgenehmigungen und Visa für die Einstellung von Fachkräften aus Nicht-EU-Ländern in Spanien
+bc9f5891	Zuletzt aktualisiert: 8. Dezember 2026
+f074f518	Wer kein EU-Bürger ist, braucht vor Arbeitsbeginn eine Genehmigung, um in Spanien zu leben und zu arbeiten. Welcher Weg gilt, hängt von der Stelle, dem Gehalt, dem Arbeitgeber und davon ab, woher das Gehalt gezahlt wird.
+6568c838	Die wichtigsten Wege im Überblick
+9405c3af	Weg
+3315abeb	Typischer Einsatz
+c2439b80	Arbeitgeber in Spanien erforderlich?
+494c1bc5	Genehmigung für hochqualifizierte Fachkräfte
+1e64ccc7	Einstellungen von mittlerer bis hoher Ebene mit spanischem Arbeitsvertrag
+93cba074	Ja
+107a09f6	Blaue Karte EU
+f8e482fd	Spezialisten und Führungskräfte, die die Gehalts- und Qualifikationsanforderungen erfüllen
+28815783	Visum für digitale Nomaden
+f4232912	Personen, die weiter aus der Ferne für ein Unternehmen außerhalb Spaniens arbeiten
+bafd7322	Nein
+873dfff3	Konzerninterne Versetzung
+01939087	Konzernmitarbeitende, die in die spanische Gesellschaft des Konzerns versetzt werden
+2f3fed9f	Konzerngesellschaft in Spanien
+79f46523	Reguläre Arbeitsgenehmigung für Angestellte
+50cf8a4f	Stellen, die sich nicht für einen beschleunigten Weg qualifizieren
+ae70d4f0	Die Gehaltsschwellen für die beschleunigten Wege werden jedes Jahr festgelegt; deshalb bestätigen wir den aktuellen Betrag, bevor ein Angebot gemacht wird.
+037cb648	Die Struktur des Arbeitgebers bestimmt den Weg
+801ef0f9	Eine von einer spanischen Gesellschaft eingestellte Person wird anders behandelt als jemand, der auf einer ausländischen Gehaltsabrechnung bleibt. Eine Konzernstruktur kann eine Option wegfallen lassen und eine andere erzwingen, weshalb unsere erste Frage lautet, wie der Arbeitgeber aufgestellt ist. Wer den Weg wählt, bevor das Angebotsschreiben unterschrieben wird, behält Zeitplan und Budget im Griff.
+d96b6724	Was der Arbeitgeber vorbereitet
+6d7f0f6f	Unternehmensunterlagen und Nachweis, wer für das Unternehmen unterschreiben darf
+d2f48b3e	Eine Stellenbeschreibung und ein Vertrag, die zur beantragten Genehmigung passen
+2e1528b3	Nachweise über Qualifikationen oder Berufserfahrung des Kandidaten
+86cbfaa0	Führungszeugnisse, Apostillen und beglaubigte Übersetzungen für die Fachkraft und für jedes mitreisende Familienmitglied
+c3efa2c0	Fehlende Unterlagen des Arbeitgebers sind die häufigste Ursache für Verzögerungen. Deshalb erhält der Arbeitgeber von uns eine Checkliste mit einem benannten Verantwortlichen und einem Termin für jeden Punkt.
+8cba20a2	Familien
+f51d8f24	Partner und Kinder können in der Regel dem Hauptantragsteller folgen, und jede Person hat eigene Unterlagen und eigene Fristen. Wir verfolgen jedes Familienmitglied einzeln und berechnen sie als Zusatzleistungen, damit nichts vergessen wird, wenn die Akte des Hauptantragstellers schnell voranschreitet.
+a43567df	Wie lange es dauert
+1d9f6e46	Ab einer vollständigen Akte sind je nach Weg, Konsulat und Terminverfügbarkeit einige Wochen bis einige Monate zu erwarten. Nach dem Brexit brauchen britische Staatsangehörige eine Genehmigung, um in Spanien zu arbeiten, und für US-Bürger sind die 90 Tage ohne Visum schnell aufgebraucht. Planen Sie die Genehmigung, bevor jemand ankommt.
+cb03075e	Wer bei uns was macht
+8b4842cf	Unser Rechtsanwalt prüft, unterschreibt und reicht jeden Antrag ein und erteilt die Rechtsberatung. Wir organisieren Unterlagen, Termine und Fristen rund um diese Arbeit. Sie unterschreiben einen Mandatsvertrag und erhalten eine Rechnung. Mehr dazu: <a href="settling-in-spain.html">Einleben nach der Ankunft</a> und das <a href="beckham-law-spain.html">Beckham-Gesetz</a>.
+022107d3	Planen Sie eine Einstellung in Spanien?
+8191c4f0	Sagen Sie uns, wer wann umzieht. Wir melden uns mit einem Plan mit Terminen und einem festen Honorar, wobei die Rechtsberatung im selben Angebot aufgeschlüsselt ist.
+6beab84b	Dieser Ratgeber enthält allgemeine Informationen und ist keine Rechts- oder Steuerberatung. Die Regeln ändern sich, und jeder Fall hängt von Staatsangehörigkeit, Stelle, Gehalt und Familie ab. Die aktuelle Lage für Ihren Fall bestätigen wir im ersten Gespräch.
+d0424819	Arbeitsgenehmigungen und Visa
+c64b59da	Beckham-Gesetz
+080efccc	© 2026 Talent Spain Relocation. Alle Rechte vorbehalten.
+8cf04a97	Startseite
+cd42e5cd	Arbeitsgenehmigungen und Visa für die Einstellung von Fachkräften aus Nicht-EU-Ländern in Spanien | Talent Spain Relocation
+642566cd	Welche spanische Arbeitsgenehmigung passt zu Ihrer Einstellung: hochqualifizierte Fachkraft, Blaue Karte EU, digitaler Nomade, konzerninterne Versetzung oder reguläre Anstellung, und wie Familien abgedeckt sind.
+606729d3	Einleben in Spanien: NIE, empadronamiento, Sozialversicherung und Bankkonto
+49e8fc66	Die Genehmigung bringt jemanden nach Spanien. Das Einleben ist die Reihe praktischer Anmeldungen, die danach folgt; mehrere hängen voneinander ab, deshalb kommt es auf die Reihenfolge an.
+ea308371	Die Anmeldungen, die jeder neue Mitarbeiter braucht
+48c7c41b	Schritt
+b90b098f	Was es ist
+ee25e0b6	Warum es wichtig ist
+62e3dd7e	NIE und Aufenthaltskarte (TIE)
+3f830e01	Die NIE ist die Identifikationsnummer für Ausländer. Inhaber einer Genehmigung holen außerdem eine physische Aufenthaltskarte ab, die TIE.
+452a4f02	Nötig für Verträge, Steuern, Bankgeschäfte und die meisten behördlichen Schritte
+80438349	Empadronamiento
+89776cda	Meldung Ihrer Adresse beim Rathaus.
+fb3161d3	Wird oft verlangt für die Aufenthaltskarte, die Gesundheitsversorgung und Schulplätze
+b1aae6e9	Sozialversicherung
+502f313a	Der Arbeitgeber meldet den Mitarbeiter an, und eine Sozialversicherungsnummer wird vergeben.
+b8acc474	Gibt Zugang zur öffentlichen Gesundheitsversorgung und beginnt die Sozialbeiträge
+7ec35321	Bankkonto
+37b0ed45	Ein spanisches Konto für Gehalt und Rechnungen.
+a4cb8b4b	Gehaltsabrechnung, Miete und Versorgungsverträge verlangen meist eines
+b1dfefcc	Krankenversicherungsschutz
+716d159f	Öffentlicher Schutz nach der Anmeldung oder eine private Versicherung als Überbrückung.
+33ff4991	Vermeidet eine Lücke in den ersten Wochen
+029dfc30	Die genaue Reihenfolge, die Unterlagen und das Terminsystem unterscheiden sich von Stadt zu Stadt und manchmal von Monat zu Monat. Wir buchen die Termine, bereiten die Unterlagen vor und führen für jede Person eine Checkliste mit Terminen.
+6214b425	Wohnen
+db6037a1	Die meisten Menschen beginnen in einer vorübergehenden Unterkunft und suchen vor Ort eine Wohnung. Hilfe bei der Suche, beim Lesen des Mietvertrags und beim Anmelden der Versorgungsverträge spart viel Zeit, besonders einer Familie, die zu einem festen Termin ankommt.
+0356e356	Schulen und Familienleben
+21c5e072	Kinder brauchen einen Schulplatz, und Plätze und Fristen unterscheiden sich je nach Region. Wer die Suche vor dem Umzug beginnt, hat mehr Auswahl. Partner haben eigene Anmeldungen und, sofern die Genehmigung es erlaubt, eigene Arbeitsrechte.
+64ec5517	Wo wir arbeiten
+9846bbd4	Unser Standort ist Elche in der Region Valencia, und wir begleiten Umzüge in ganz Spanien mit Unterstützung aus der Ferne und lokalen Partnern.
+086b1d6f	Siehe auch <a href="work-permits-spain.html">Arbeitsgenehmigungen und Visa</a> und das <a href="beckham-law-spain.html">Beckham-Gesetz</a>, dessen Frist kurz nach der Ankunft zu laufen beginnt.
+5e0ef18f	Einleben in Spanien: NIE, empadronamiento, Sozialversicherung und Bankkonto | Talent Spain Relocation
+64d5bf1f	Was ein neuer Mitarbeiter nach der Ankunft in Spanien anmelden muss: NIE und TIE, empadronamiento, Sozialversicherung, Krankenversicherungsschutz und Bankkonto, dazu Wohnen und Schulen.
+c353f5e7	Das Beckham-Gesetz: Spaniens steuerliches Sonderregime für zugezogene Arbeitnehmer
+78d11479	Das Beckham-Gesetz ist der geläufige Name für Spaniens steuerliches Sonderregime für Arbeitnehmer, die für eine Stelle in das Land ziehen. Berechtigte werden weitgehend wie Nichtansässige besteuert, statt nach dem normalen progressiven Einkommensteuertarif.
+f81550eb	Die wichtigsten Merkmale
+cc77bd38	<strong>Ein Pauschalsatz von 24 %</strong> auf spanische Einkünfte aus nichtselbstständiger Arbeit bis zu 600.000 Euro pro Jahr. Darüber gilt ein höherer Satz.
+53829b5c	<strong>Sechs Steuerjahre</strong>: das Jahr der Ankunft und die fünf folgenden.
+c6957284	<strong>Einkünfte aus spanischen Quellen</strong> stehen in dieser Zeit im Mittelpunkt der spanischen Besteuerung. Ausländische Einkünfte werden anders behandelt als im regulären Regime.
+2d86a08b	Es ist in Artikel 93 des spanischen Einkommensteuergesetzes geregelt.
+55fcf105	Wer in Frage kommt
+e5c56b57	Das Regime richtet sich an Personen, die wegen eines Arbeitsvertrags nach Spanien ziehen und in den vorangegangenen fünf Jahren nicht in Spanien steuerlich ansässig waren. Weitere Bedingungen gelten, und einige Arbeitnehmergruppen und Einkunftsarten sind ausgeschlossen. Ein Steuerberater bestätigt die Berechtigung, bevor etwas eingereicht wird.
+e2ff3203	Die Frist ist entscheidend
+28a369d3	Der Antrag wird bei der Steuerbehörde gestellt, kurz nachdem die Person die Arbeit aufgenommen hat und bei der Sozialversicherung angemeldet ist; die Frist ist kurz, etwa sechs Monate. Wird sie versäumt, kann die Option für den gesamten Zeitraum verloren gehen, deshalb tragen wir den Termin schon in der ersten Woche in die Fristenübersicht der Person ein.
+50090ff5	Warum Arbeitgeber darauf achten
+bebf2a68	Es verändert das Nettogehalt eines Angebots, deshalb fragen Kandidaten oft schon vor der Zusage danach.
+90c4e8a8	Die Lohnabrechnung muss den richtigen Steuerabzug anwenden, sobald das Regime bestätigt ist.
+3e0630f9	Es lässt sich bei Einstellungen aus Nicht-EU-Ländern mit einer Genehmigung für hochqualifizierte Fachkräfte kombinieren.
+407af69e	Es ist nicht immer die bessere Wahl
+2d46d3a8	Für manche Personen ist das reguläre Regime günstiger, zum Beispiel bei niedrigerem Einkommen oder bestimmten ausländischen Einkünften. Ein qualifizierter Steuerberater sollte beide Optionen für jede Person vergleichen. Wir koordinieren Zeitplan, Unterlagen und die Lohnabrechnung des Arbeitgebers; die Steuerberatung kommt vom Berater.
+e2684d91	Siehe auch <a href="work-permits-spain.html">Arbeitsgenehmigungen und Visa</a> und <a href="settling-in-spain.html">Einleben</a>.
+f1858072	Das Beckham-Gesetz: Spaniens steuerliches Sonderregime für zugezogene Arbeitnehmer | Talent Spain Relocation
+10327dfc	Wie das Beckham-Gesetz für nach Spanien ziehende Arbeitnehmer funktioniert: der Satz von 24 % auf spanische Einkünfte aus nichtselbstständiger Arbeit bis zu 600.000 Euro, sechs Steuerjahre, wer in Frage kommt und die Antragsfrist.

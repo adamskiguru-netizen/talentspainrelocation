@@ -1,0 +1,271 @@
+b58273f2	Saltar al contenido
+9ffdb952	Cómo funciona
+45389ee9	Guías
+e16dd6e1	Precios
+f00ca819	Solicitar llamada
+5835696b	Su nuevo empleado llega a España con cada plazo ya organizado
+dbfec3d1	Gestionamos la reubicación para las empresas y para las personas que contratan: documentos, citas y traspaso jurídico, con nuestro cofundador, abogado español, en cada trámite.
+0de6b97f	Ver precios
+445341a3	La empresa
+dd4ae4e9	Recibe una lista de tareas con fechas, para que el papeleo nunca retrase la fecha de incorporación.
+fc24a208	La familia
+68d31850	Cada miembro del hogar figura en el plan, con su propio seguimiento.
+3692395e	El trámite
+f77bcc29	Nuestro abogado español lo presenta. Va en la misma factura.
+3bd60899	Para empresas del Reino Unido, Estados Unidos, Australia, Nueva Zelanda, Canadá, Francia, Alemania y el resto de la UE que envían o contratan personas para trabajar en España.
+e2c5ae2f	Procedencia
+76423d83	UK
+7516fd43	EE. UU.
+8348cdd9	AU / NZ / CA
+f2e6e3b9	UE
+77d60908	Una familia, tres relojes distintos
+50109392	Días desde la primera llegada
+47ab1751	Día 72
+6d1c83f9	Primera llegada
+1e37d908	De la oferta firmada al primer día de trabajo
+f73e4f96	Preparación de la empresa
+93534057	Reunimos los documentos de la empresa y acordamos quién firma qué.
+eba7f14f	Datos del hogar
+41a9331a	Los documentos, viajes y fechas de cada persona se recogen en un único seguimiento.
+bfb5e435	Trámite jurídico
+64b06100	Nuestro cofundador, abogado español, revisa, asesora y presenta. Va en la misma factura.
+41bd61e2	Llegada
+8db1a80d	Citas, empadronamiento, banco, seguro médico y la primera semana.
+59b9f270	Instalación
+1a26c890	Seguimiento hasta tener en mano las tarjetas de residencia y los números fiscales.
+e1effa67	Honorarios fijos de la empresa, publicados desde el principio
+de57541b	Precios fijos y detallados por persona. Los honorarios jurídicos se presupuestan en el mismo plan. Todo, trabajo jurídico incluido, llega en una sola factura nuestra.
+b1934686	Preparación única para la primera contratación de una empresa en España: documentos, firmantes y una lista de tareas con fechas.
+3c0289af	900 €<span class="price-note">una vez por empresa</span>
+cdef0769	Reubicación de empleado
+a467af67	La coordinación completa de una contratación, desde la primera llamada hasta la instalación. Tarifa reducida para empresas con cinco o más contrataciones.
+d480b485	1.400 €<span class="price-note">1.200 € a partir de 5 contrataciones</span>
+22e62706	Cada persona a cargo
+e63bd716	Pareja o hijo añadido al mismo plan y al mismo seguimiento.
+5c57f7af	350 €<span class="price-note">por persona</span>
+d4feb47a	Puesta en marcha de sociedad y nóminas
+80484e3e	Para empresas que abren una sociedad en España y contratan a su primer equipo.
+35150572	6.500 €<span class="price-note">alcance fijo</span>
+2b9f266e	Cuota mensual
+5bb95281	Apoyo continuo para empresas que trasladan personas a lo largo del año.
+c17ca0d9	500 €<span class="price-note">al mes</span>
+a0e9319b	Las tasas oficiales, las traducciones juradas y las apostillas se pagan a precio de coste.
+30e44e56	¿Quiere saber el coste exacto para su contratación?
+445b08ad	Cuéntenos quién se traslada y desde dónde. Respondemos en un día laborable con honorarios fijos y una lista de tareas con fechas.
+5f8298ab	Una empresa, un plan, una factura
+602f3209	<span data-brand="short">Talent Spain</span> coordina
+dfc65fa0	Documentos, plazos y seguimiento
+b48f2bd4	Citas, registros y logística
+704e5983	Una persona de contacto para la empresa y para el empleado
+75c6745d	Nuestro abogado es el responsable jurídico
+1cfd0459	Revisa, firma y presenta cada trámite
+51a7765b	Da el asesoramiento jurídico
+9cb71033	Es copropietario de la empresa, al 50 %
+bf05475b	Usted firma una única carta de encargo y recibe una sola factura nuestra por todos los servicios, de modo que hay un único interlocutor al que llamar y pagar. Dentro del equipo siempre está claro quién asesora y quién organiza.
+24303269	De dónde vienen sus empleados
+81b97455	Desde el Reino Unido
+de63b7dd	Empresas y particulares del Reino Unido que se trasladan tras el Brexit. El cómputo de días y las vías de visado dependen de la nacionalidad y de los viajes anteriores.
+4a341c0d	Dudas habituales: visados de trabajo, visados de nómada digital para personal que sigue en nómina británica, la regla de los 90 días en 180, documentos británicos apostillados.
+401c8a2a	Desde Estados Unidos
+bea92be7	Empresas estadounidenses que envían personas a España y ciudadanos estadounidenses contratados allí. Noventa días sin visado es poco tiempo, así que el permiso debe estar resuelto antes de que nadie aterrice.
+22f26609	Dudas habituales: permisos de profesional altamente cualificado y de traslado intraempresarial, visado de teletrabajo internacional (nómada digital), documentos estadounidenses apostillados y comprobaciones de antecedentes.
+1b83687e	Desde Australia, Nueva Zelanda y Canadá
+369dab2b	Los ciudadanos de los tres países disponen de 90 días sin visado, contados desde la llegada de cada persona. Existen visados de vacaciones y trabajo para solicitantes jóvenes, pero no son una vía para empresas.
+4973ae7e	Dudas habituales: permisos de trabajo para el empleado, solicitudes de pareja e hijos, documentos apostillados y certificados de antecedentes penales del país de origen.
+7991be5a	Desde Francia, Alemania y el resto de la UE
+cdf5f05e	Empresas de la UE que desplazan personal a España o contratan allí. Trabajamos en inglés, francés, español y alemán con el equipo de RR. HH.
+ef022e72	Dudas habituales: declaraciones de desplazamiento, certificados de Seguridad Social, registro como residente a los tres meses, traslados familiares.
+4ad29b35	Qué implica trasladar a un empleado a España
+507c8f9f	Cuatro áreas avanzan en paralelo y cada una tiene sus propios plazos. Nuestras guías breves explican cómo funcionan.
+899475fa	Permisos de trabajo y visados familiares
+71d0607c	Elegir entre el permiso de profesional altamente cualificado, la Tarjeta Azul UE, el visado de nómada digital y un permiso de trabajo por cuenta ajena estándar, y después gestionar las citas consulares y el expediente de cada miembro de la familia.
+d10925cc	Leer la guía de permisos
+a53b5de0	Instalación y apoyo en destino
+8aed33f4	Alojamiento temporal, búsqueda de vivienda, revisión del contrato de alquiler, suministros y colegios, para que las primeras semanas sean tranquilas para el empleado y su familia.
+2f9532fa	Leer la guía de instalación
+1a7f320b	Registros locales
+e87f9e99	El NIE y la tarjeta de residencia, el empadronamiento en el ayuntamiento, la Seguridad Social y una cuenta bancaria española, en el orden correcto.
+b2cdae82	Ver la lista de tareas
+a9c7aeb9	Incentivos fiscales
+b1a5e3f7	La Ley Beckham puede aplicar un tipo fijo del 24 % a los rendimientos del trabajo obtenidos en España de hasta 600.000 euros durante seis ejercicios fiscales. El plazo de solicitud es corto, así que el calendario importa.
+6c67791b	Leer la guía de la Ley Beckham
+702626b9	Las preguntas que las empresas hacen primero
+8151c919	¿Dan asesoramiento jurídico?
+7553944e	Sí. Uno de nuestros dos cofundadores es abogado español, da el asesoramiento jurídico y presenta los trámites. El resto del equipo coordina todo lo que rodea ese trabajo.
+44c54eb8	¿A quién pagamos?
+c0c177e6	A nosotros. Facturamos cada servicio directamente, coordinación y trabajo jurídico juntos, en una sola factura. Las tasas oficiales y las traducciones juradas se repercuten a precio de coste.
+e90d0405	¿Pueden encargarse de todo el hogar?
+cee36d75	Sí. Las parejas y los hijos figuran en el plan desde el principio y cada uno tiene su propio seguimiento.
+0672e9df	¿Qué es la Ley Beckham y se aplica a nuestro empleado?
+4ce36546	Es un régimen fiscal especial que puede gravar a los recién llegados que cumplan los requisitos a un tipo fijo del 24 % sobre los rendimientos del trabajo obtenidos en España de hasta 600.000 euros durante seis ejercicios fiscales. La elegibilidad depende de la persona y el plazo de solicitud es corto. <a href="beckham-law-spain.html">Lea la guía</a> y estudiaremos el caso en la primera llamada, con un asesor fiscal que confirme la elegibilidad.
+f677d17b	¿Qué tiene que registrar un nuevo empleado al llegar?
+d3b150b3	Normalmente el NIE y la tarjeta de residencia, el empadronamiento en el ayuntamiento, la Seguridad Social y una cuenta bancaria, además de un seguro médico. Reservamos las citas y hacemos el seguimiento de cada paso. <a href="settling-in-spain.html">Consulte la guía de instalación</a>.
+1795120b	¿En qué parte de España trabajan?
+5e5ddbc5	Apoyamos traslados en cualquier punto de España. Nuestra base está en Elche, en la Comunidad Valenciana, y cubrimos el resto del país con apoyo remoto y socios locales.
+d944fdd9	¿Qué necesitan de nosotros para empezar?
+60d26620	La carta de oferta, los documentos de constitución de la empresa y los datos del pasaporte del empleado. Enviamos una lista de tareas tras la primera llamada.
+67075b7b	Cuéntenos quién se traslada y cuándo. Volveremos con un plan con fechas.
+bf796af6	La mayoría de las empresas nos contactan con una fecha de incorporación y un nombre. Con eso podemos empezar.
+5320cefd	En un día laborable
+6323d166	Un coordinador le llama o le escribe, según prefiera.
+4ff2d492	Recibe una lista de tareas
+ad6d7697	Una página para la empresa y otra para la familia, cada una con fechas.
+278b7c1c	Usted decide
+5cf178d3	Sin compromiso. Los honorarios fijos se presupuestan antes de empezar nada.
+b4155544	En la primera llamada tratamos
+795e4b96	La fecha de inicio y quién se traslada con el empleado
+e7486ccd	Qué permiso y qué plazos se aplican según su nacionalidad
+db8720b8	Qué debe preparar la empresa y para cuándo
+47092dda	Los honorarios fijos, por escrito
+1d1d0dbf	Solicite su plan
+221e705c	Su nombre
+1c76cbfe	Empresa
+e7fe9562	Correo electrónico de trabajo
+d607d1fb	Procedencia
+89f9c9f4	Reino Unido
+f253efe3	Estados Unidos
+4442e4af	Australia
+c51ed580	Nueva Zelanda
+445d337b	Canadá
+0309a6c6	Francia
+d8b00929	Alemania
+fb6321a6	Otro país
+1e839a99	Quién se traslada
+df4ed623	Solo el empleado
+dae44cd8	El empleado y su pareja
+4a936eff	El empleado, su pareja y sus hijos
+2a356b99	Varios empleados
+63b18005	¿Cuándo se traslada?
+e6315618	De 1 a 3 meses
+247b81e6	De 4 a 6 meses
+d07bfcbe	De 7 a 12 meses
+64521e0f	De 1 a 2 años
+a93b9be0	¿Cómo prefiere que le contactemos?
+76dff9cf	Llámenme
+52418f8e	Escríbanme
+1f8261d1	Teléfono
+45e40f51	Mejor hora (hora de España)
+b311a3fe	Mañana
+31d0ff0a	Tarde
+76226a8e	Cualquier hora
+0a229bf6	Deje este campo vacío
+59eb6e1f	Solicitar mi plan
+55b21653	Usamos sus datos únicamente para responder a esta solicitud. <a href="privacy.html">Política de privacidad</a> (en inglés).
+8351906b	España, resuelta para la empresa y para el empleado. Una empresa, un plan, una factura.
+1819001b	Explorar
+da3a2518	Quién hace qué
+deda2a56	De dónde vienen
+6ce3bdc3	Preguntas
+bd7500e9	Guía de permisos de trabajo
+dfd641fb	Guía de instalación
+de2c8467	Guía de la Ley Beckham
+38c731cd	Hable con nosotros
+5780ffef	Solicitar su plan por correo
+50f9b6e0	Respuesta en un día laborable
+f64c23f5	Trabajamos en inglés, francés, español y alemán
+a10a9bcd	Información legal
+56c34c64	Política de privacidad (EN)
+23e162ba	Aviso legal (EN)
+a3debabe	Política de cookies (EN)
+3a389730	© 2026 <span data-brand="name">Talent Spain Relocation</span>. Todos los derechos reservados.
+a02c83a7	Principal
+ded40f2a	Pie de página
+05a278d8	Talent Spain Relocation | Traslado a España para empresas y para las personas que contratan
+72368dd6	Una empresa, un plan y una factura para trasladar a su empleado y a su familia a España: documentos, plazos, citas y trabajo jurídico.
+a748abbf	Talent Spain Relocation
+e5e017a1	Todas las guías
+c9e36c2a	Permisos de trabajo y visados para contratar personal extracomunitario en España
+bc9f5891	Última actualización: 8 de diciembre de 2026
+f074f518	Cualquier persona que no sea ciudadana de la UE necesita autorización para vivir y trabajar en España antes de empezar. La vía aplicable depende del puesto, del salario, de quién emplea a la persona y desde dónde se le pagará.
+6568c838	Las principales vías de un vistazo
+9405c3af	Vía
+3315abeb	Se usa normalmente para
+c2439b80	¿Se necesita empleador en España?
+494c1bc5	Permiso de profesional altamente cualificado
+1e64ccc7	Contrataciones de nivel medio a senior con contrato de trabajo español
+93cba074	Sí
+107a09f6	Tarjeta Azul UE
+f8e482fd	Especialistas y directivos senior que cumplen los requisitos de salario y cualificación
+28815783	Visado de nómada digital
+f4232912	Personas que siguen trabajando a distancia para una empresa de fuera de España
+bafd7322	No
+873dfff3	Traslado intraempresarial
+01939087	Personal de un grupo trasladado a su sociedad en España
+2f3fed9f	Sociedad del grupo en España
+79f46523	Permiso de trabajo por cuenta ajena estándar
+50cf8a4f	Puestos que no cumplen los requisitos de una vía acelerada
+ae70d4f0	Los umbrales salariales de las vías aceleradas se fijan cada año, por lo que confirmamos la cifra vigente antes de hacer una oferta.
+037cb648	La estructura de la empresa determina la vía
+801ef0f9	Una persona contratada por una sociedad española recibe un trato distinto al de una persona que sigue en una nómina extranjera. Una estructura de grupo puede eliminar una opción e imponer otra, por eso la primera pregunta que hacemos es cómo está organizada la empresa. Elegir la vía antes de firmar la carta de oferta permite controlar los plazos y el presupuesto.
+d96b6724	Qué prepara la empresa
+6d7f0f6f	Documentos de la empresa y acreditación de quién puede firmar en su nombre
+d2f48b3e	Una descripción del puesto y un contrato acordes con el permiso solicitado
+2e1528b3	Justificantes de la titulación o de la experiencia del candidato
+86cbfaa0	Certificados de antecedentes penales, apostillas y traducciones juradas del empleado y de cada familiar que lo acompañe
+c3efa2c0	La documentación que falta por parte de la empresa es la causa más frecuente de retraso, así que le entregamos una lista de tareas con un responsable y una fecha para cada punto.
+8cba20a2	Familias
+f51d8f24	Las parejas y los hijos normalmente pueden unirse al solicitante principal, y cada persona tiene sus propios documentos y plazos. Hacemos el seguimiento de cada familiar por separado y los presupuestamos como complementos, para que no se olvide nada cuando el expediente del solicitante principal avanza deprisa.
+a43567df	Cuánto tarda
+1d9f6e46	Con un expediente completo, calcule de unas semanas a unos meses según la vía, el consulado y la disponibilidad de citas. Desde el Brexit, los ciudadanos británicos necesitan un permiso para trabajar en España, y para los estadounidenses los 90 días sin visado se agotan enseguida. Planifique el permiso antes de que nadie llegue.
+cb03075e	Quién hace qué con nosotros
+8b4842cf	Nuestro abogado revisa, firma y presenta cada trámite y da el asesoramiento jurídico. Nosotros organizamos los documentos, las citas y los plazos en torno a ese trabajo. Usted firma una sola carta de encargo y recibe una sola factura. Más información sobre <a href="settling-in-spain.html">la instalación tras la llegada</a> y la <a href="beckham-law-spain.html">Ley Beckham</a>.
+022107d3	¿Va a contratar a alguien en España?
+8191c4f0	Cuéntenos quién se traslada y cuándo. Volvemos con un plan con fechas y honorarios fijos, con el trabajo jurídico detallado en el mismo presupuesto.
+6beab84b	Esta guía es información general y no constituye asesoramiento jurídico ni fiscal. Las normas cambian y cada caso depende de la nacionalidad, el puesto, el salario y la familia. Confirmamos la situación vigente para su caso en la primera llamada.
+d0424819	Permisos de trabajo y visados
+c64b59da	Ley Beckham
+080efccc	© 2026 Talent Spain Relocation. Todos los derechos reservados.
+8cf04a97	Inicio
+cd42e5cd	Permisos de trabajo y visados para contratar personal extracomunitario en España | Talent Spain Relocation
+642566cd	Qué permiso de trabajo español encaja con su contratación: profesional altamente cualificado, Tarjeta Azul UE, nómada digital, traslado intraempresarial o trabajo por cuenta ajena, y cómo se cubre a las familias.
+606729d3	Instalarse en España: NIE, empadronamiento, Seguridad Social y cuenta bancaria
+49e8fc66	El permiso permite entrar en España. Instalarse es la serie de trámites prácticos que viene después, y varios dependen unos de otros, así que el orden importa.
+ea308371	Los registros que necesita todo nuevo empleado
+48c7c41b	Paso
+b90b098f	En qué consiste
+ee25e0b6	Por qué importa
+62e3dd7e	NIE y tarjeta de residencia (TIE)
+3f830e01	El NIE es el número de identificación de extranjero. Los titulares de un permiso recogen además una tarjeta física de residencia, la TIE.
+452a4f02	Necesario para contratos, impuestos, banca y la mayoría de los trámites oficiales
+80438349	Empadronamiento
+89776cda	Inscripción de su domicilio en el ayuntamiento.
+fb3161d3	Se pide a menudo para solicitar la tarjeta de residencia, para la atención sanitaria y para las plazas escolares
+b1aae6e9	Seguridad Social
+502f313a	La empresa da de alta al empleado y se le asigna un número de Seguridad Social.
+b8acc474	Da acceso a la sanidad pública e inicia las cotizaciones sociales
+7ec35321	Cuenta bancaria
+37b0ed45	Una cuenta española para la nómina y los recibos.
+a4cb8b4b	La nómina, el alquiler y los suministros suelen exigirla
+b1dfefcc	Cobertura sanitaria
+716d159f	Cobertura pública una vez registrado, o seguro privado como puente.
+33ff4991	Evita un vacío de cobertura en las primeras semanas
+029dfc30	El orden exacto, los documentos y el sistema de citas cambian de un municipio a otro y a veces de un mes a otro. Reservamos las citas, preparamos los documentos y llevamos una lista de tareas con fechas para cada persona.
+6214b425	Vivienda
+db6037a1	La mayoría de las personas empiezan en un alojamiento temporal y buscan casa una vez en destino. Contar con ayuda en la búsqueda, en la lectura del contrato y en el alta de suministros ahorra mucho tiempo, sobre todo a una familia que llega en una fecha fija.
+0356e356	Colegios y vida familiar
+21c5e072	Los niños necesitan plaza escolar, y las plazas y los plazos varían según la zona. Empezar la búsqueda antes del traslado da más opciones a las familias. Las parejas tienen sus propios registros y, cuando el permiso lo permite, sus propios derechos de trabajo.
+64ec5517	Dónde trabajamos
+9846bbd4	Nuestra base está en Elche, en la Comunidad Valenciana, y apoyamos traslados en cualquier punto de España con apoyo remoto y socios locales.
+086b1d6f	Vea también <a href="work-permits-spain.html">permisos de trabajo y visados</a> y la <a href="beckham-law-spain.html">Ley Beckham</a>, cuyo plazo empieza a correr poco después de la llegada.
+5e0ef18f	Instalarse en España: NIE, empadronamiento, Seguridad Social y cuenta bancaria | Talent Spain Relocation
+64d5bf1f	Qué debe registrar un nuevo empleado al llegar a España: NIE y TIE, empadronamiento, Seguridad Social, cobertura sanitaria y cuenta bancaria, además de vivienda y colegios.
+c353f5e7	La Ley Beckham: el régimen fiscal especial de España para trabajadores desplazados
+78d11479	La Ley Beckham es el nombre popular del régimen fiscal especial de España para los trabajadores que se trasladan al país por un empleo. Las personas que cumplen los requisitos tributan en gran parte como no residentes, en lugar de hacerlo con la escala progresiva ordinaria del impuesto sobre la renta.
+f81550eb	Las características principales
+cc77bd38	<strong>Un tipo fijo del 24 %</strong> sobre los rendimientos del trabajo obtenidos en España de hasta 600.000 euros al año. Por encima de esa cantidad se aplica un tipo superior.
+53829b5c	<strong>Seis ejercicios fiscales</strong>: el año de llegada y los cinco siguientes.
+c6957284	<strong>Los rendimientos de fuente española</strong> son el principal objeto de la tributación española durante el periodo. Las rentas extranjeras reciben un trato distinto al del régimen ordinario.
+2d86a08b	Está regulado en el artículo 93 de la ley española del impuesto sobre la renta de las personas físicas.
+55fcf105	Quién puede acogerse
+e5c56b57	El régimen está dirigido a las personas que se trasladan a España por un contrato de trabajo y que no han sido residentes fiscales en España en los cinco años anteriores. Se aplican otras condiciones y se excluyen algunas categorías de trabajadores y de ingresos. Un asesor fiscal confirma la elegibilidad antes de presentar nada.
+e2ff3203	El plazo es decisivo
+28a369d3	La solicitud se presenta ante la administración tributaria poco después de que la persona empiece a trabajar y quede dada de alta en la Seguridad Social, y el plazo es corto, de unos seis meses. Perderlo puede significar perder la opción durante todo el periodo, por eso incluimos la fecha en el seguimiento de la persona desde la primera semana.
+50090ff5	Por qué interesa a las empresas
+bebf2a68	Modifica el salario neto de una oferta, por lo que los candidatos suelen preguntar por ella antes de aceptar.
+90c4e8a8	La nómina debe aplicar la retención correcta una vez confirmado el régimen.
+3e0630f9	Puede combinarse con un permiso de profesional altamente cualificado en el caso de contrataciones extracomunitarias.
+407af69e	No siempre es la mejor opción
+2d46d3a8	Para algunas personas el régimen ordinario resulta más barato, por ejemplo con ingresos más bajos o con determinadas rentas extranjeras. Un asesor fiscal cualificado debe comparar ambas opciones para cada persona. Nosotros coordinamos el calendario, los documentos y la nómina de la empresa, y el asesoramiento fiscal lo da el asesor.
+e2684d91	Vea también <a href="work-permits-spain.html">permisos de trabajo y visados</a> e <a href="settling-in-spain.html">instalación</a>.
+f1858072	La Ley Beckham: el régimen fiscal especial de España para trabajadores desplazados | Talent Spain Relocation
+10327dfc	Cómo funciona la Ley Beckham para los empleados que se trasladan a España: el tipo del 24 % sobre los rendimientos del trabajo obtenidos en España hasta 600.000 euros, seis ejercicios fiscales, quién puede acogerse y el plazo de solicitud.

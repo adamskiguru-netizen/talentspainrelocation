@@ -48,6 +48,33 @@
     },
   ];
 
+  var EN = {
+    day: "Day {n}", notHere: "Not here yet", lands: "Lands {date}", idle: "Clock not started",
+    landed: "Landed {date}, day <b>{n}</b>", pastLimit: "Past the limit", railLabel: "Days used out of 90",
+    vName: "your name", vMail: "a work email", vPhone: "a phone number",
+    add: "Please add {list}.", sending: "Sending...",
+    fail: 'We could not send this automatically. Please <a href="{href}">email us with your details filled in</a>, or write to hello@talentspainrelocation.com.',
+    subject: "Enquiry from {name}",
+    lbName: "Name", lbCo: "Company", lbMail: "Email", lbFrom: "Moving from", lbWho: "Who is moving", lbWhen: "When", lbReach: "Reach by",
+    reachCall: "call back, {phone}, {time} (Spain time)", reachMail: "email",
+    okCall: "Thanks, {first}. We will call you {time} (Spain time) within one working day.",
+    okMail: "Thanks, {first}. We will email you within one working day.",
+    times: { "Morning": "in the morning", "Afternoon": "in the afternoon", "Any time": "at any time" }
+  };
+  var LANG = (document.documentElement.lang || "en").slice(0, 2);
+  var L = (window.APP_I18N || {})[LANG];
+  var S = EN, LOCALE = "en-GB";
+  if (L) {
+    S = {}; for (var k in EN) S[k] = (L.s && L.s[k] !== undefined) ? L.s[k] : EN[k];
+    LOCALE = L.locale || LOCALE;
+    TABS.forEach(function (t) {
+      var o = L.tabs && L.tabs[t.id]; if (!o) return;
+      t.intro = o.intro; t.legend = o.legend; t.chips = o.chips; t.msgs = o.msgs;
+      t.lastLabel = o.lastLabel; t.leftLabel = o.leftLabel;
+      t.people = t.people.map(function (p, i) { return { name: o.people[i], arrive: p.arrive }; });
+    });
+  }
+
   var day = document.getElementById("day");
   var dayOut = document.getElementById("day-out");
   var arrive = document.getElementById("arrive");
@@ -58,9 +85,9 @@
   var tabBtns = Array.prototype.slice.call(document.querySelectorAll("[data-tab]"));
   if (!day || !list) return;
 
-  var fmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
+  var fmt = new Intl.DateTimeFormat(LOCALE, { day: "numeric", month: "short" });
   function addDays(d, n) { var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
-  function fill(t, v) { return t.replace(/\{(\w+)\}/g, function (_, k) { return v[k]; }); }
+  function fill(t, v) { return t.replace(/\{(\w+)\}/g, function (_, k) { return v[k] === undefined ? "" : v[k]; }); }
 
   var cfg = TABS[0];
 
@@ -68,7 +95,7 @@
     list.innerHTML = cfg.people.map(function (p, i) {
       return '<li class="person" id="p' + i + '">' +
         '<div class="p-head"><span>' + p.name + '</span><span class="chip" data-chip>On track</span></div>' +
-        '<div class="rail" role="img" aria-label="Days used out of 90"><div class="rail-fill" data-fill></div><div class="rail-tick"></div></div>' +
+        '<div class="rail" role="img" aria-label="' + S.railLabel + '"><div class="rail-fill" data-fill></div><div class="rail-tick"></div></div>' +
         '<div class="facts"><span data-arr></span><span data-left></span><span data-limit></span></div>' +
         '</li>';
     }).join("");
@@ -78,7 +105,7 @@
 
   function render() {
     var d = parseInt(day.value, 10);
-    dayOut.textContent = "Day " + d;
+    dayOut.textContent = fill(S.day, { n: d });
     var start = arrive.value ? new Date(arrive.value + "T12:00:00") : new Date();
     var worst = null, waiting = null;
     cfg.people.forEach(function (p, i) {
@@ -89,11 +116,11 @@
       var bar = el.querySelector("[data-fill]");
       if (used < 0) {
         chip.className = "chip chip-idle";
-        chip.textContent = "Not here yet";
+        chip.textContent = S.notHere;
         bar.style.width = "0%";
-        el.querySelector("[data-arr]").textContent = "Lands " + arrDate;
+        el.querySelector("[data-arr]").textContent = fill(S.lands, { date: arrDate });
         el.querySelector("[data-left]").textContent = "";
-        el.querySelector("[data-limit]").textContent = "Clock not started";
+        el.querySelector("[data-limit]").textContent = S.idle;
         waiting = p;
         return;
       }
@@ -102,9 +129,9 @@
       chip.className = "chip" + (state === "late" ? " chip-late" : state === "urgent" || state === "warn" ? " chip-warn" : "");
       chip.textContent = cfg.chips[state];
       bar.style.width = Math.min(used / LIMIT, 1) * 100 + "%";
-      el.querySelector("[data-arr]").innerHTML = "Landed " + arrDate + ", day <b>" + Math.min(used, 99) + "</b>";
+      el.querySelector("[data-arr]").innerHTML = fill(S.landed, { date: arrDate, n: Math.min(used, 99) });
       el.querySelector("[data-left]").innerHTML = "<b>" + Math.max(left, 0) + "</b> " + cfg.leftLabel;
-      el.querySelector("[data-limit]").textContent = left > 0 ? cfg.lastLabel + " " + fmt.format(addDays(start, p.arrive + LIMIT)) : "Past the limit";
+      el.querySelector("[data-limit]").textContent = left > 0 ? cfg.lastLabel + " " + fmt.format(addDays(start, p.arrive + LIMIT)) : S.pastLimit;
       if (!worst || used > worst.used) worst = { p: p, used: used, state: state, left: left };
     });
     var v = {
@@ -173,13 +200,13 @@
       var name = document.getElementById("f-name"), mail = document.getElementById("f-mail"), phone = document.getElementById("f-phone");
       var bad = [];
       [name, mail, phone].forEach(function (f) { f.removeAttribute("aria-invalid"); });
-      if (!name.value.trim()) bad.push([name, "your name"]);
-      if (!/^\S+@\S+\.\S+$/.test(mail.value.trim())) bad.push([mail, "a work email"]);
-      if (pref() === "call" && phone.value.replace(/\D/g, "").length < 7) bad.push([phone, "a phone number"]);
+      if (!name.value.trim()) bad.push([name, S.vName]);
+      if (!/^\S+@\S+\.\S+$/.test(mail.value.trim())) bad.push([mail, S.vMail]);
+      if (pref() === "call" && phone.value.replace(/\D/g, "").length < 7) bad.push([phone, S.vPhone]);
       if (bad.length) {
         bad.forEach(function (b) { b[0].setAttribute("aria-invalid", "true"); });
         msg.className = "form-msg";
-        msg.textContent = "Please add " + bad.map(function (b) { return b[1]; }).join(", ") + ".";
+        msg.textContent = fill(S.add, { list: bad.map(function (b) { return b[1]; }).join(", ") });
         bad[0][0].focus();
         return;
       }
@@ -188,15 +215,17 @@
         name: name.value.trim(), company: document.getElementById("f-co").value.trim(), email: mail.value.trim(),
         from: document.getElementById("f-from").value, who: document.getElementById("f-who").value,
         when: (form.querySelector('input[name="when"]:checked') || {}).value || "", pref: pref(),
-        phone: phone.value.trim(), time: document.getElementById("f-time").value, website: document.getElementById("f-web").value
+        phone: phone.value.trim(), time: document.getElementById("f-time").value, website: document.getElementById("f-web").value, lang: LANG
       };
-      var btn = form.querySelector('button[type="submit"]'); btn.disabled = true; msg.className = "form-msg"; msg.textContent = "Sending...";
+      var btn = form.querySelector('button[type="submit"]'); btn.disabled = true; msg.className = "form-msg"; msg.textContent = S.sending;
       function fallback() {
-        var body = "Name: " + data.name + "\nCompany: " + data.company + "\nEmail: " + data.email + "\nMoving from: " + data.from + "\nWho is moving: " + data.who +
-          "\nWhen: " + data.when + "\nReach by: " + (data.pref === "call" ? "call back, " + data.phone + ", " + data.time + " (Spain time)" : "email");
+        var timeL = S.times[data.time] || data.time;
+        var body = S.lbName + ": " + data.name + "\n" + S.lbCo + ": " + data.company + "\n" + S.lbMail + ": " + data.email +
+          "\n" + S.lbFrom + ": " + data.from + "\n" + S.lbWho + ": " + data.who + "\n" + S.lbWhen + ": " + data.when +
+          "\n" + S.lbReach + ": " + (data.pref === "call" ? fill(S.reachCall, { phone: data.phone, time: timeL }) : S.reachMail);
+        var href = "mailto:hello@talentspainrelocation.com?subject=" + encodeURIComponent(fill(S.subject, { name: data.name })) + "&body=" + encodeURIComponent(body);
         msg.className = "form-msg";
-        msg.innerHTML = 'We could not send this automatically. Please <a href="mailto:hello@talentspainrelocation.com?subject=' + encodeURIComponent("Enquiry from " + data.name) +
-          "&body=" + encodeURIComponent(body) + '">email us with your details filled in</a>, or write to hello@talentspainrelocation.com.';
+        msg.innerHTML = fill(S.fail, { href: href });
         btn.disabled = false;
       }
       fetch("/api/contact", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) })
@@ -204,8 +233,8 @@
           if (!r.ok) return fallback();
           msg.className = "form-msg ok";
           msg.textContent = data.pref === "call"
-            ? "Thanks, " + first + ". We will call you " + data.time.toLowerCase() + " (Spain time) within one working day."
-            : "Thanks, " + first + ". We will email you within one working day.";
+            ? fill(S.okCall, { first: first, time: S.times[data.time] || data.time })
+            : fill(S.okMail, { first: first });
           form.reset(); togglePref(); btn.disabled = false;
         }).catch(fallback);
     });

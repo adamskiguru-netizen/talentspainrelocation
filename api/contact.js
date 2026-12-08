@@ -16,6 +16,7 @@ module.exports = async (req, res) => {
   const f = {
     name: clean(b.name, 120), company: clean(b.company, 160), email: clean(b.email, 200), from: clean(b.from, 60),
     who: clean(b.who, 80), when: clean(b.when, 40), pref: clean(b.pref, 10), phone: clean(b.phone, 40), time: clean(b.time, 40),
+    lang: ["en", "fr", "es", "de"].indexOf(b.lang) >= 0 ? b.lang : "en",
   };
   if (!f.name || !/^\S+@\S+\.\S+$/.test(f.email) || (f.pref === "call" && f.phone.replace(/\D/g, "").length < 7)) return res.status(400).json({ ok: false });
   const key = process.env.BREVO_API_KEY;
@@ -23,6 +24,7 @@ module.exports = async (req, res) => {
   const to = process.env.CONTACT_TO || "hello@talentspainrelocation.com";
   const from = process.env.CONTACT_FROM || "hello@talentspainrelocation.com";
   const rows = [["Name", f.name], ["Company", f.company], ["Email", f.email], ["Moving from", f.from], ["Who is moving", f.who], ["When", f.when],
+    ["Site language", f.lang.toUpperCase()],
     ["Reach by", f.pref === "call" ? "Call back, " + f.phone + ", " + f.time + " (Spain time)" : "Email"]];
   const html = "<table>" + rows.map((r) => "<tr><td><b>" + r[0] + "</b></td><td>" + esc(r[1] || "-") + "</td></tr>").join("") + "</table>";
   try {

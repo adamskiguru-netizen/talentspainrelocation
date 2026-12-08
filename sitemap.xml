@@ -1,7 +1,115 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.talentspainrelocation.com/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.talentspainrelocation.com/work-permits-spain.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.talentspainrelocation.com/settling-in-spain.html</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://www.talentspainrelocation.com/beckham-law-spain.html</loc><lastmod>2026-12-08</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.talentspainrelocation.com/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/fr/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/es/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/de/</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/work-permits-spain.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/permis-de-travail-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/permisos-de-trabajo-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/arbeitserlaubnis-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/fr/permis-de-travail-espagne.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/permis-de-travail-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/permisos-de-trabajo-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/arbeitserlaubnis-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/es/permisos-de-trabajo-espana.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/permis-de-travail-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/permisos-de-trabajo-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/arbeitserlaubnis-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/de/arbeitserlaubnis-spanien.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/permis-de-travail-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/permisos-de-trabajo-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/arbeitserlaubnis-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/work-permits-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/settling-in-spain.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/installation-en-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/instalacion-en-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/ankommen-in-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/fr/installation-en-espagne.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/installation-en-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/instalacion-en-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/ankommen-in-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/es/instalacion-en-espana.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/installation-en-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/instalacion-en-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/ankommen-in-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/de/ankommen-in-spanien.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/installation-en-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/instalacion-en-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/ankommen-in-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/settling-in-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/beckham-law-spain.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/loi-beckham-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/ley-beckham-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/beckham-gesetz-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/fr/loi-beckham-espagne.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/loi-beckham-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/ley-beckham-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/beckham-gesetz-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/es/ley-beckham-espana.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/loi-beckham-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/ley-beckham-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/beckham-gesetz-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+  </url>
+  <url><loc>https://www.talentspainrelocation.com/de/beckham-gesetz-spanien.html</loc><lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.talentspainrelocation.com/fr/loi-beckham-espagne.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.talentspainrelocation.com/es/ley-beckham-espana.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.talentspainrelocation.com/de/beckham-gesetz-spanien.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.talentspainrelocation.com/beckham-law-spain.html"/>
+  </url>
 </urlset>

@@ -1,0 +1,271 @@
+b58273f2	Skip to content
+9ffdb952	How it works
+45389ee9	Guides
+e16dd6e1	Prices
+f00ca819	Request a call back
+5835696b	Your hire lands in Spain with every deadline already booked
+dbfec3d1	We run the relocation for employers and for the people they hire: documents, appointments and the legal handover, with our co-founder, a Spanish lawyer, on every filing.
+0de6b97f	See prices
+445341a3	The employer
+dd4ae4e9	Gets a dated checklist, so paperwork never holds up the start date.
+fc24a208	The family
+68d31850	Every household member is on the plan, each with their own tracker.
+3692395e	The filing
+f77bcc29	Our Spanish lawyer presents it. It is on the same invoice.
+3bd60899	For employers in the UK, US, Australia, New Zealand, Canada, France, Germany and the rest of the EU sending or hiring people to work in Spain.
+e2c5ae2f	Coming from
+76423d83	UK
+7516fd43	US
+8348cdd9	AU / NZ / CA
+f2e6e3b9	EU
+77d60908	One family, three different clocks
+50109392	Days since first arrival
+47ab1751	Day 72
+6d1c83f9	First arrival
+1e37d908	From signed offer to first day at work
+f73e4f96	Employer setup
+93534057	We collect the company documents and agree who signs what.
+eba7f14f	Household intake
+41a9331a	Each person's documents, trips and dates go into one tracker.
+bfb5e435	Legal filing
+64b06100	Our co-founder, a Spanish lawyer, reviews, advises and submits. It is on the same invoice.
+41bd61e2	Landing
+8db1a80d	Appointments, address registration, bank, health cover and the first week.
+59b9f270	Settling in
+1a26c890	Follow-ups until residence cards and tax numbers are in hand.
+e1effa67	Fixed company fees, published up front
+de57541b	Fixed, itemised prices per person. Legal fees are quoted on the same plan. Everything, legal work included, arrives on one invoice from us.
+b1934686	One-off preparation for a company's first hire in Spain: documents, signatories and a dated checklist.
+3c0289af	€900<span class="price-note">once per employer</span>
+cdef0769	Employee relocation
+a467af67	The full coordination for one hire, from first call to settled in. Lower rate for employers with five or more hires.
+d480b485	€1,400<span class="price-note">€1,200 at 5+ hires</span>
+22e62706	Each dependant
+e63bd716	Partner or child added to the same plan and the same tracker.
+5c57f7af	€350<span class="price-note">per person</span>
+d4feb47a	Entity and payroll launch
+80484e3e	For companies opening a Spanish entity and hiring their first team.
+35150572	€6,500<span class="price-note">fixed scope</span>
+2b9f266e	Monthly retainer
+5bb95281	Ongoing support for employers who relocate people through the year.
+c17ca0d9	€500<span class="price-note">per month</span>
+a0e9319b	Government fees, sworn translations and apostilles are paid at cost.
+30e44e56	Want the exact cost for your hire?
+445b08ad	Tell us who is moving and from where. We reply within one working day with a fixed company fee and a dated checklist.
+5f8298ab	One company, one plan, one invoice
+602f3209	<span data-brand="short">Talent Spain</span> coordinates
+dfc65fa0	Documents, deadlines and the tracker
+b48f2bd4	Appointments, registration and logistics
+704e5983	One named contact for employer and employee
+75c6745d	Our lawyer is legally responsible
+1cfd0459	Reviews, signs and presents every filing
+51a7765b	Gives the legal advice
+9cb71033	Co-owns the company, 50/50
+bf05475b	You sign one engagement letter and receive one invoice from us for every service, so there is a single party to call and to pay. Inside the team it is always clear who is advising and who is organising.
+24303269	Where your people are coming from
+81b97455	From the UK
+de63b7dd	UK employers and individuals moving after Brexit. Day counts and visa routes depend on nationality and earlier trips.
+4a341c0d	Typical questions: work visas, digital nomad visas for staff who stay on a UK payroll, the 90 in 180 rule, apostilled UK documents.
+401c8a2a	From the US
+bea92be7	US employers sending people to Spain, and US citizens hired there. Ninety days visa-free is short, so the permit needs to be settled before anyone lands.
+22f26609	Typical questions: highly qualified professional and intra-company permits, the digital nomad (teleworker) visa, apostilled US documents and background checks.
+1b83687e	From Australia, New Zealand and Canada
+369dab2b	Citizens of all three get 90 days visa-free, counted from each person's own arrival. Working holiday visas exist for younger applicants but are not an employer route.
+4973ae7e	Typical questions: work permits for the hire, partner and child applications, apostilled documents and police certificates from home.
+7991be5a	From France, Germany and the rest of the EU
+cdf5f05e	EU employers posting staff to Spain or hiring there. We work in English, French, Spanish and German with the HR team.
+ef022e72	Typical questions: posted worker declarations, social security certificates, resident registration after three months, family moves.
+4ad29b35	What moving a hire to Spain involves
+507c8f9f	Four areas run in parallel, and each has its own deadlines. Our short guides explain how they work.
+899475fa	Work permits and family visas
+71d0607c	Choosing between the highly qualified professional permit, the EU Blue Card, the digital nomad visa and a standard employment permit, then handling consular appointments and each family member's file.
+d10925cc	Read the permits guide
+a53b5de0	Settling in and destination support
+8aed33f4	Temporary housing, the home search, lease checks, utilities and schools, so the first weeks are calm for the employee and their family.
+2f9532fa	Read the settling-in guide
+1a7f320b	Local registrations
+e87f9e99	The NIE and residence card, empadronamiento at the town hall, Social Security and a Spanish bank account, booked in the right order.
+b2cdae82	See the checklist
+a9c7aeb9	Tax incentives
+b1a5e3f7	The Beckham Law can set a flat 24% rate on Spanish employment income up to 600,000 euros for six tax years. It has a short application window, so timing matters.
+6c67791b	Read the Beckham Law guide
+702626b9	Questions employers ask first
+8151c919	Do you give legal advice?
+7553944e	Yes. One of our two co-founders is a Spanish lawyer, who gives the legal advice and presents the filings. The rest of the team coordinates everything around that work.
+44c54eb8	Who do we pay?
+c0c177e6	Us. We bill every service directly, coordination and legal work together, on one invoice. Government fees and sworn translations are passed on at cost.
+e90d0405	Can you handle the whole household?
+cee36d75	Yes. Partners and children are named on the plan from the start and each has their own tracker.
+0672e9df	What is the Beckham Law and does it apply to our hire?
+4ce36546	It is a special tax regime that can tax qualifying new arrivals at a flat 24% on Spanish employment income up to 600,000 euros for six tax years. Eligibility depends on the person, and the application window is short. <a href="beckham-law-spain.html">Read the guide</a> and we will check the case on the first call, with a tax adviser confirming eligibility.
+f677d17b	What does a new employee have to register after arriving?
+d3b150b3	Typically the NIE and residence card, empadronamiento at the town hall, Social Security and a bank account, plus health cover. We book the appointments and track each step. <a href="settling-in-spain.html">See the settling-in guide</a>.
+1795120b	Where in Spain do you work?
+5e5ddbc5	We support moves anywhere in Spain. Our base is in Elche, in the Valencia region, and we cover the rest of Spain with remote support and local partners.
+d944fdd9	What do you need from us to start?
+60d26620	The offer letter, the company registration documents and the hire's passport details. We send a checklist after the first call.
+67075b7b	Tell us who is moving and when. We'll come back with a dated plan.
+bf796af6	Most employers contact us with a start date and a name. That is enough for us to begin.
+5320cefd	Within one working day
+6323d166	A coordinator calls or emails you, whichever you choose.
+4ff2d492	You receive a checklist
+ad6d7697	One page for the employer and one for the family, each with dates.
+278b7c1c	You decide
+5cf178d3	No obligation. The fixed company fee is quoted before anything starts.
+b4155544	On the first call we cover
+795e4b96	The start date, and who is moving with the hire
+e7486ccd	Which permit and deadlines apply to their nationality
+db8720b8	What the employer needs to prepare, and by when
+47092dda	The fixed company fee, in writing
+1d1d0dbf	Request your plan
+221e705c	Your name
+1c76cbfe	Company
+e7fe9562	Work email
+d607d1fb	Moving from
+89f9c9f4	United Kingdom
+f253efe3	United States
+4442e4af	Australia
+c51ed580	New Zealand
+445d337b	Canada
+0309a6c6	France
+d8b00929	Germany
+fb6321a6	Somewhere else
+1e839a99	Who is moving
+df4ed623	Just the employee
+dae44cd8	Employee and partner
+4a936eff	Employee, partner and children
+2a356b99	Several employees
+63b18005	When are you moving?
+e6315618	1 to 3 months
+247b81e6	4 to 6 months
+d07bfcbe	7 to 12 months
+64521e0f	1 to 2 years
+a93b9be0	How should we reach you?
+76dff9cf	Call me back
+52418f8e	Email me
+1f8261d1	Phone number
+45e40f51	Best time (Spain time)
+b311a3fe	Morning
+31d0ff0a	Afternoon
+76226a8e	Any time
+0a229bf6	Leave this empty
+59eb6e1f	Request my plan
+55b21653	We use your details only to reply to this request. <a href="privacy.html">Privacy policy</a>.
+8351906b	Spain, handled for employer and employee. One company, one plan, one invoice.
+1819001b	Explore
+da3a2518	Who does what
+deda2a56	Where you are coming from
+6ce3bdc3	Questions
+bd7500e9	Work permits guide
+dfd641fb	Settling-in guide
+de2c8467	Beckham Law guide
+38c731cd	Talk to us
+5780ffef	Request your plan by email
+50f9b6e0	Replies within one working day
+f64c23f5	Working in English, French, Spanish and German
+a10a9bcd	Legal
+56c34c64	Privacy policy
+23e162ba	Legal notice
+a3debabe	Cookie policy
+3a389730	© 2026 <span data-brand="name">Talent Spain Relocation</span>. All rights reserved.
+a02c83a7	Main
+ded40f2a	Footer
+05a278d8	Talent Spain Relocation | Relocation to Spain for employers and the people they hire
+72368dd6	One company, one plan and one invoice to move your hire and their family to Spain: documents, deadlines, appointments and the legal work.
+a748abbf	Talent Spain Relocation
+e5e017a1	All guides
+c9e36c2a	Work permits and visas for hiring non-EU staff in Spain
+bc9f5891	Last updated: 8 December 2026
+f074f518	Anyone who is not an EU citizen needs authorisation to live and work in Spain before they start. Which route applies depends on the role, the salary, who employs the person and where they will be paid from.
+6568c838	The main routes at a glance
+9405c3af	Route
+3315abeb	Typically used for
+c2439b80	Employer in Spain needed?
+494c1bc5	Highly qualified professional permit
+1e64ccc7	Mid-level to senior hires on a Spanish employment contract
+93cba074	Yes
+107a09f6	EU Blue Card
+f8e482fd	Senior specialists and managers who meet the salary and qualification rules
+28815783	Digital nomad visa
+f4232912	People who keep working remotely for a company outside Spain
+bafd7322	No
+873dfff3	Intra-company transfer
+01939087	Staff of a group moved to its Spanish entity
+2f3fed9f	Group entity in Spain
+79f46523	Standard employee permit
+50cf8a4f	Roles that do not qualify for a fast-track route
+ae70d4f0	Salary thresholds for the fast-track routes are set each year, so we confirm the current figure before an offer is made.
+037cb648	The employer's structure decides the route
+801ef0f9	A person hired by a Spanish company is treated differently from a person who stays on a foreign payroll. A group structure can remove one option and force another, which is why the first question we ask is how the employer is set up. Choosing the route before the offer letter is signed keeps the timeline and the budget under control.
+d96b6724	What the employer prepares
+6d7f0f6f	Company documents and proof of who can sign for the company
+d2f48b3e	A job description and contract that match the permit requested
+2e1528b3	Proof of the candidate's qualifications or experience
+86cbfaa0	Police certificates, apostilles and sworn translations for the employee, and for each family member if they are coming
+c3efa2c0	Missing employer paperwork is the most common cause of delay, so we give the employer a checklist with a named owner and a date for every item.
+8cba20a2	Families
+f51d8f24	Partners and children can usually join the main applicant, and each person has their own documents and their own deadlines. We track every family member separately and price them as add-ons, so nothing is forgotten when the main applicant's file is moving fast.
+a43567df	How long it takes
+1d9f6e46	From a complete file, expect weeks to a few months depending on the route, the consulate and appointment availability. Entry rules after Brexit mean British nationals need a permit to work in Spain, and for US citizens the 90 days allowed without a visa run out quickly. Plan the permit before anyone lands.
+cb03075e	Who does what with us
+8b4842cf	Our lawyer reviews, signs and presents every filing and gives the legal advice. We organise the documents, appointments and deadlines around that work. You sign one engagement letter and receive one invoice. Read more about <a href="settling-in-spain.html">settling in after arrival</a> and the <a href="beckham-law-spain.html">Beckham Law</a>.
+022107d3	Planning a hire in Spain?
+8191c4f0	Tell us who is moving and when. We come back with a dated plan and a fixed company fee, with the legal work itemised on the same quote.
+6beab84b	This guide is general information and not legal or tax advice. Rules change and each case depends on nationality, role, salary and family. We confirm the current position for your case on the first call.
+d0424819	Work permits and visas
+c64b59da	Beckham Law
+080efccc	© 2026 Talent Spain Relocation. All rights reserved.
+8cf04a97	Home
+cd42e5cd	Work permits and visas for hiring non-EU staff in Spain | Talent Spain Relocation
+642566cd	Which Spanish work permit fits your hire: highly qualified professional, EU Blue Card, digital nomad, intra-company transfer or standard employment, and how families are covered.
+606729d3	Settling in Spain: NIE, empadronamiento, Social Security and a bank account
+49e8fc66	The permit gets someone into Spain. Settling in is the list of registrations and practical steps that follow, and several of them depend on each other, so the order matters.
+ea308371	The registrations every new employee needs
+48c7c41b	Step
+b90b098f	What it is
+ee25e0b6	Why it matters
+62e3dd7e	NIE and residence card (TIE)
+3f830e01	The NIE is the foreigner identification number. Permit holders also collect a physical residence card, the TIE.
+452a4f02	Needed for contracts, tax, banking and most official steps
+80438349	Empadronamiento
+89776cda	Registration of your address at the town hall.
+fb3161d3	Often asked for when applying for the residence card, for healthcare and for school places
+b1aae6e9	Social Security
+502f313a	The employer registers the employee and a Social Security number is issued.
+b8acc474	Gives access to public healthcare and starts social contributions
+7ec35321	Bank account
+37b0ed45	A Spanish account for salary and bills.
+a4cb8b4b	Payroll, rent and utilities usually need one
+b1dfefcc	Health cover
+716d159f	Public cover once registered, or private insurance as a bridge.
+33ff4991	Avoids a gap in the first weeks
+029dfc30	The exact order, the documents and the appointment system change from town to town and sometimes from month to month. We book the appointments, prepare the documents and keep a dated checklist for each person.
+6214b425	Housing
+db6037a1	Most people start in temporary accommodation and search for a home once they are on the ground. Help with the search, with reading the lease and with setting up utilities saves a lot of time, especially for a family arriving on a fixed date.
+0356e356	Schools and family life
+21c5e072	Children need school places, and places and deadlines vary by area. Starting the search before the move gives families more choice. Partners have their own registrations and, where the permit allows, their own work rights.
+64ec5517	Where we work
+9846bbd4	Our base is in Elche, in the Valencia region, and we support moves anywhere in Spain with remote support and local partners.
+086b1d6f	See also <a href="work-permits-spain.html">work permits and visas</a> and the <a href="beckham-law-spain.html">Beckham Law</a>, which has a deadline that starts running soon after arrival.
+5e0ef18f	Settling in Spain: NIE, empadronamiento, Social Security and a bank account | Talent Spain Relocation
+64d5bf1f	What a new employee must register after arriving in Spain: NIE and TIE, empadronamiento, Social Security, health cover and a bank account, plus housing and schools.
+c353f5e7	The Beckham Law: Spain's special tax regime for incoming workers
+78d11479	The Beckham Law is the popular name for Spain's special tax regime for workers who move to the country for a job. Eligible people are taxed largely like non-residents instead of under the ordinary progressive income tax scale.
+f81550eb	The main features
+cc77bd38	<strong>A flat 24% rate</strong> on Spanish employment income up to 600,000 euros a year. A higher rate applies above that amount.
+53829b5c	<strong>Six tax years</strong>: the year of arrival and the five that follow.
+c6957284	<strong>Spanish-source income</strong> is the main focus of Spanish tax during the period. Foreign income is treated differently from the ordinary regime.
+2d86a08b	It is set out in Article 93 of the Spanish personal income tax law.
+55fcf105	Who may qualify
+e5c56b57	The regime is aimed at people who move to Spain because of an employment contract, and who have not been Spanish tax residents in the previous five years. Other conditions apply, and some categories of worker and income are excluded. A tax adviser confirms eligibility before anything is filed.
+e2ff3203	The deadline matters
+28a369d3	The application is made to the tax authority soon after the person starts work and is registered with Social Security, and the window is short, about six months. Missing it can mean losing the option for the whole period, so we put the date in the person's tracker from the first week.
+50090ff5	Why employers care
+bebf2a68	It changes the net pay of an offer, so candidates often ask about it before they accept.
+90c4e8a8	Payroll must apply the right withholding once the regime is confirmed.
+3e0630f9	It can be combined with a highly qualified professional permit for non-EU hires.
+407af69e	It is not always the better choice
+2d46d3a8	For some people the ordinary regime costs less, for example with lower earnings or particular foreign income. A qualified tax adviser should compare both options for each person. We coordinate the timing, the documents and the employer's payroll, and the tax advice comes from the adviser.
+e2684d91	See also <a href="work-permits-spain.html">work permits and visas</a> and <a href="settling-in-spain.html">settling in</a>.
+f1858072	The Beckham Law: Spain's special tax regime for incoming workers | Talent Spain Relocation
+10327dfc	How the Beckham Law works for employees moving to Spain: the 24% rate on Spanish employment income up to 600,000 euros, six tax years, who may qualify and the deadline to apply.
