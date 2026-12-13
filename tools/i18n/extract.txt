@@ -193,6 +193,8 @@ cc35b919	Opening a bank account
 535e4bdf	Schools for expat families
 313cf2d8	Healthcare for employees
 565ad597	Driving licence exchange
+e03cadb3	Tax for new residents
+80ce0182	First 90 days checklist
 81d93949	Relocate to Barcelona
 4c3afb31	Relocate to Madrid
 7b46fbb7	Relocate to Mallorca
@@ -306,3 +308,415 @@ bebf2a68	It changes the net pay of an offer, so candidates often ask about it be
 e2684d91	See also <a href="work-permits-spain.html">work permits and visas</a> and <a href="settling-in-spain.html">settling in</a>.
 f1858072	The Beckham Law: Spain's special tax regime for incoming workers | Talent Spain Relocation
 10327dfc	How the Beckham Law works for employees moving to Spain: the 24% rate on Spanish employment income up to 600,000 euros, six tax years, who may qualify and the deadline to apply.
+26dada10	How much does it cost to relocate an employee to Spain?
+80703707	Last updated: 13 December 2026
+5d33bf87	Employers usually need a number before they approve a move. The cost has three parts: what the relocation provider charges, what the authorities and translators charge, and what the employer chooses to give the employee. We publish our own fees so the first part is never a surprise.
+8a41e620	Our fixed company fees
+c2ba7e78	Service
+eb7297e9	Fee
+eb37b12b	What it covers
+a81f05f9	€900, once per employer
+9203ce6b	Company documents, signatories and a dated checklist for a first hire in Spain
+625f1e2a	€1,400 per hire (€1,200 from five hires)
+79acf4c5	Coordination of one hire from first call to settled in
+f6ac1188	€350 per person
+7b6975eb	A partner or child added to the same plan and tracker
+24983922	€6,500, fixed scope
+e216032d	For companies opening a Spanish entity and hiring a first team
+52f869b1	€500 per month
+9c53216b	Ongoing support for employers who relocate people through the year
+5e9627e9	The legal work is quoted on the same plan and arrives on the same invoice, so the employer pays one company.
+f188aa96	What a typical move costs
+984de9bb	These examples use the fees above and leave out the legal fee, which depends on the route, and the items paid at cost.
+e8d9fefc	Situation
+6bb49c2d	Our fees
+11d84d58	One single hire, employer's first move to Spain
+b7ebc78e	€900 setup + €1,400 = €2,300
+021047fd	One hire with a partner and two children, employer's first move
+cb319730	€900 setup + €1,400 + 3 × €350 = €3,350
+45a00cb0	The same family, employer already set up
+dbf2111a	€1,400 + 3 × €350 = €2,450
+ccabfd59	Five single hires in a year, employer's first moves
+6c377d3c	€900 setup + 5 × €1,200 = €6,900
+dae373e9	Costs paid at cost
+8a785785	Government fees, sworn translations and apostilles are passed on at what they cost us, with no mark-up. The amount depends on the route, the number of family members and how many documents come from abroad, so we list the expected figure in the quote.
+5f509638	Costs the employer decides
+631c29b0	These sit outside any relocation fee, and the employer sets the budget for each of them:
+b2594c83	Temporary housing for the first weeks and a deposit for the permanent home
+caba08d0	Flights, shipping and storage
+af2d4eff	School fees for children
+b36ddb65	Language lessons, a settling-in allowance or tax support for the employee
+8f3b720f	We help you decide which to offer, and our <a href="renting-a-home-in-spain.html">guide to renting a home in Spain</a> explains the deposit and guarantee rules that affect the housing budget.
+79c2931a	What changes the total
+835c7297	<b>The route.</b> The <a href="work-permits-spain.html">permit that fits the hire</a> sets the filing work and the government fees.
+fbcb8862	<b>The household.</b> Every partner and child adds documents, appointments and a tracker.
+54ee1557	<b>Documents from home.</b> Police certificates, apostilles and sworn translations take time and money, and more of both when they are ordered late.
+02ba0799	<b>Timing.</b> Starting before the offer letter is signed avoids rush costs and paid-for days with no start date.
+9e82e264	<b>Tax planning.</b> Eligible new arrivals may apply for the <a href="beckham-law-spain.html">Beckham Law</a>, which has its own short deadline.
+82bbd09f	Per hire or on retainer
+4ea54d5a	An employer with one or two moves a year pays per hire. An employer relocating people through the year can compare the per-hire rate, which drops at five hires, with the monthly retainer. We work out which is cheaper from your hiring plan before you sign.
+bdb4c221	Fees shown are our current published fees and are confirmed in your quote. The legal fee, government fees and third-party costs depend on the case. This page is general information and not legal or tax advice.
+a40f95b1	Renting a home
+6760da13	Driving licence
+0e4b07e4	First 90 days
+7041ef85	Alicante
+d3876835	How much does it cost to relocate an employee to Spain? | Talent Spain Relocation
+f3b13cc0	What relocating an employee to Spain costs an employer: our fixed fees from 1,400 euros per hire, dependants priced per person, government fees at cost, and worked examples.
+61ac94ef	Spain's digital nomad visa (DNV): what employers need to know
+b9a5d2dc	The digital nomad visa (DNV) lets someone who works remotely for companies outside Spain live in Spain. It is a different route from a work permit with a Spanish employer, and employers ask about it whenever a candidate wants to keep their current payroll and move.
+f7fb0f8d	Who the digital nomad visa is for
+3440af1c	It is built for people whose work is done remotely and whose employer or clients are outside Spain: an employee of a foreign company working from Spain, or a freelancer serving mostly foreign clients. It does not fit a person hired by a Spanish company on a Spanish contract. That person normally uses the <a href="work-permits-spain.html">highly qualified professional permit or the EU Blue Card</a>.
+6acd960b	How it compares with the employer-sponsored routes
+14eebf30	Who employs the person
+78ab6f0d	Payroll
+05d8eca6	A company outside Spain, or the person's own clients
+ec9cf2ea	Stays abroad
+601387d0	A company in Spain
+dfd84edf	Spanish payroll
+1d39e5fe	A group company in Spain
+a62458aa	Spanish payroll for the posting
+7322c233	The main requirements
+da26b933	The rules are set nationally and change, so these are the points we check on the first call rather than a complete list:
+66bafb35	Remote work for one or more companies outside Spain, with only a limited share of work for Spanish clients
+a9187f13	A university degree or a record of relevant professional experience
+2102f6bf	A working relationship with the foreign company that has already lasted for a period of months, and a company that has existed for some time
+fd9511c3	Income above a threshold set as a multiple of the Spanish minimum wage, which rises with each family member who comes
+bfe47e52	Health insurance that is valid in Spain and a clean criminal record, with apostilled and translated documents
+a3fe98b9	Where and how long
+10588372	People usually apply at a Spanish consulate in their country of residence. People who are already in Spain legally can in some cases apply from inside Spain. The permit is granted for an initial period of years and can be renewed, and partners and children can be included in the application.
+eab70eba	What employers should decide first
+4599bd22	When an employee moves to Spain and stays on a foreign payroll, the employer takes on questions that do not appear on the visa form:
+aba4a10a	<b>Tax presence.</b> An employee who works from Spain can create a taxable presence for the company in Spain, depending on what the person does and who they can bind.
+bfe6ff30	<b>Social security.</b> Where social security is paid depends on where the work is done and on the agreements between the countries involved.
+7fd4004b	<b>Employment law.</b> Spanish rules on working time, leave and termination can apply to a person who lives and works in Spain.
+4c9a7fd4	<b>The employee's own tax.</b> A person who spends most of the year in Spain becomes tax resident there. The <a href="beckham-law-spain.html">Beckham Law</a> may be available to some nomads, with a short window to apply.
+58262ae6	These points decide whether the nomad visa is the right route or whether a Spanish employment contract is cleaner. Our lawyer and a tax adviser review the structure before anyone files.
+1a21c2ae	Our lawyer reviews, signs and presents the application. We collect the documents, book the appointments and track the deadlines for the whole household, and we arrange the <a href="settling-in-spain.html">registrations after arrival</a>. You receive one invoice. See the <a href="employee-relocation-cost-spain.html">published fees</a>.
+0409b387	A remote employee wants to move to Spain?
+36bdbf8c	Tell us where the person is employed, from where and with which family. We recommend the route and come back with a dated plan and a fixed company fee.
+9ae2f1df	Spain digital nomad visa (DNV): guide for employers and remote staff | Talent Spain Relocation
+89116e27	How Spain's digital nomad visa works for remote employees and freelancers, how it compares with the highly qualified professional permit and EU Blue Card, and what employers should check first.
+54ec294a	Spain digital nomad visa (DNV): guide for employers and remote staff
+7838b804	Renting a home in Spain: a guide for relocating employees
+52707b9c	Finding a home is the part of a move that people worry about most, and it is where employers can help most. This guide explains how the Spanish rental market works for a newcomer, what a landlord can ask for, and what to check before signing.
+bf11a1b0	How the home search usually runs
+564aee28	<b>Temporary housing first.</b> The employee and family arrive and live in a furnished short-term let for the first weeks.
+ce01c615	<b>The search.</b> Viewings, in person or by video, in the areas that suit the workplace, school and budget.
+273c36cc	<b>The offer.</b> The landlord or agent asks for documents and a deposit, and the contract is drafted.
+42dac762	<b>The lease and the move.</b> The lease is signed, the deposit is paid, utilities are put in the tenant's name and the address is registered at the town hall.
+52213bcc	Where people search
+33b84be4	<b>National portals</b> such as <a href="https://www.idealista.com" rel="noopener">Idealista</a>, <a href="https://www.fotocasa.es" rel="noopener">Fotocasa</a> and <a href="https://www.pisos.com" rel="noopener">Pisos.com</a>, plus <a href="https://www.habitaclia.com" rel="noopener">Habitaclia</a> in Catalonia. Good homes are often gone within days, so decisions have to be fast.
+db4af16e	<b>Mid-term platforms</b> such as <a href="https://www.spotahome.com" rel="noopener">Spotahome</a> and <a href="https://housinganywhere.com" rel="noopener">HousingAnywhere</a>, which are useful for the first months, before the family knows where it wants to live.
+bdaa2ff9	<b>Local agents</b> who know the neighbourhoods and the landlords, and a home-finding service paid for by the employer.
+a84aac5f	Links on this page go to the portals themselves.
+8999431f	What a landlord can ask for
+70cc1043	Expect to show a passport or ID, the signed employment contract or recent payslips and, for some landlords, a guarantee. A newcomer can sign a lease before holding a Spanish tax number or residence card, so the lack of a NIE is not a legal reason for a landlord to refuse.
+ced4be97	Deposit, guarantees and agency fees
+6dc386bf	The legal deposit (<i>fianza</i>) on a standard long-term lease is one month's rent.
+69323238	Any extra guarantee, such as a bank guarantee or a guarantor, is capped at two further months on leases of up to five years.
+2a65032c	Since the 2023 housing law, the landlord pays the agency fee on long-term residential leases. If an agency asks the tenant to pay it, say so and ask us before paying.
+437b53d9	A long-term lease with a private landlord runs for a minimum period of years, and annual rent increases are limited by law.
+44d9f700	Rent caps and other local rules differ by region. For example, Catalonia and the Basque Country have rent limits in force, while many regions do not, so check the position for the property. Our city guides cover <a href="relocate-to-barcelona.html">Barcelona</a>, <a href="relocate-to-madrid.html">Madrid</a>, <a href="relocate-to-mallorca.html">Mallorca</a> and <a href="relocate-to-alicante.html">Alicante</a>.
+23b169f1	Check the lease will allow registration
+0503c472	Every new resident registers their address at the town hall (<i>empadronamiento</i>), and the lease is the usual proof. Holiday lets and some seasonal or room-rental contracts may not qualify, and some landlords refuse to let tenants register. Ask before signing, because the certificate is needed for the residence card, school places and other registrations. See the <a href="settling-in-spain.html">settling-in guide</a>.
+f21dfdbf	Avoiding scams
+cd56831e	Do not pay a deposit or reservation before you have seen the property, or a video tour of it, and a draft contract.
+98379b70	Check that the person offering the property is the owner or a registered agent.
+07420d2e	Be wary of prices far below the area's level, owners who say they are abroad and requests to pay by transfer to a personal account.
+19f55813	How we help
+1f1fd58f	Our team coordinates temporary housing and the home search, and we check the lease with our lawyer before it is signed. The cost of home-finding support is quoted on your plan, next to the <a href="employee-relocation-cost-spain.html">fixed relocation fees</a>.
+42d05d24	Moving a family to Spain?
+1d2197d2	Tell us the city, the start date and the household. We reply with a plan that includes housing, the lease check and the registrations that depend on it.
+89943b49	This guide is general information and not legal advice. Tenancy law is national, with regional rules on top, and it changes. We check the current position and the contract for your case.
+a6f5412e	Renting a home in Spain: guide for relocating employees and families | Talent Spain Relocation
+3a955d1d	How renting works in Spain for a relocating employee: where to search, what landlords ask for, deposit and agency fee rules, and why the lease matters for registration.
+7ff38166	Renting a home in Spain: guide for relocating employees and families
+7ecc24a6	Relocating an employee to Barcelona
+46646880	Barcelona draws international hires in technology, life sciences, design, finance and mobility. It is also one of Spain's tightest rental markets, with its own rules and an extra official language. Here is what an employer should plan for.
+fbd5cc3a	Why employers hire in Barcelona
+bd034870	The city has a large international workforce, direct flights across Europe from El Prat airport and a business culture where English is common. Catalan and Spanish are both official languages, and families settling for several years usually benefit from learning both.
+93836630	Where people live
+f7c8f0bc	<b>Eixample, Gràcia and Poblenou</b> suit single people and couples who want to walk to work.
+283b9fc2	<b>Sarrià-Sant Gervasi and Les Corts</b> are popular with families who want to be close to the centre and to schools.
+f030a639	<b>Sant Cugat del Vallès, Castelldefels and the coastal towns</b> suit families who want a house with a garden and accept a commute by train or car.
+1308e61f	Renting in Barcelona
+f18631fa	Barcelona is a declared stressed-market zone, so rents on new leases are limited by an official reference index. Supply is thin, and landlords often ask for a guarantee and several months of payslips. Deposits on Catalan leases are lodged with the regional housing body. Tourist rentals are tightly controlled, which means a holiday-style flat is not a safe base for a family. Read our <a href="renting-a-home-in-spain.html">guide to renting a home in Spain</a> before anyone signs.
+e29c0b29	Registrations in Barcelona
+ded7519d	Address registration happens at the Ajuntament, and appointments for the residence card and tax number can be hard to find in a large city. We book early and plan the order of the steps. The full list is in the <a href="settling-in-spain.html">settling-in guide</a>.
+4f2f3d0b	Permits and tax for the hire
+e0511516	The route depends on the person, the role and the employer's structure. See the <a href="work-permits-spain.html">work permits guide</a>, the <a href="digital-nomad-visa-spain.html">digital nomad visa</a> for remote staff and the <a href="beckham-law-spain.html">Beckham Law</a> for eligible new arrivals.
+c9f0f225	How we work for Barcelona moves
+15db74a7	We support moves anywhere in Spain from our base in Elche, with remote coordination, our lawyer on every filing and local partners for viewings and appointments. Our <a href="employee-relocation-cost-spain.html">fees are published</a>, and you receive one invoice.
+79b1469c	Relocating someone to Barcelona?
+58d85910	Relocate to Barcelona: employee relocation services for employers | Talent Spain Relocation
+b8c6eed5	Relocating an employee to Barcelona: where people live, how renting works in a stressed-market zone, registrations at the Ajuntament and what employers should plan for.
+3246053c	Relocate to Barcelona: employee relocation services for employers
+f36d8bd3	Relocating an employee to Madrid
+41be893d	Madrid is where many companies base their Spanish headquarters, and it has the widest choice of jobs, schools and flights, and a fast, expensive rental market.
+21443a81	Why employers hire in Madrid
+623864a2	The capital hosts head offices, consultancies, financial firms, technology companies and embassies. Barajas airport has direct flights to most of Europe and North America, and the metro and commuter rail make it possible to live well outside the centre.
+d7168373	<b>Chamberí, Salamanca, Retiro and Chamartín</b> are central, walkable areas that suit single hires and couples.
+ed75d85b	<b>Pozuelo de Alarcón, Majadahonda, Las Rozas and Alcobendas</b> are suburbs to the north and west where many families choose to live, close to international schools and business parks.
+4b510047	<b>Moncloa and Arganzuela</b> sit between the centre and the ring road, with good transport links.
+c51faa0b	Renting in Madrid
+06b7c13d	Madrid is one of the most expensive rental markets in Spain, with very few vacant homes. Good flats are rented within days, so the employee needs documents ready before the viewing and a decision within hours. Landlords may ask for a guarantee, and agents sometimes try to charge tenants a fee that the law puts on the landlord. Our <a href="renting-a-home-in-spain.html">guide to renting a home in Spain</a> sets out the rules, and we check the lease before it is signed.
+657c27aa	Registrations in Madrid
+9bab7dcb	Address registration is done at the municipality where the person lives, which matters when a family lives in a suburb rather than the city itself. The residence card and tax number need appointments that we book and track. See the <a href="settling-in-spain.html">settling-in guide</a>.
+e7153bee	The <a href="work-permits-spain.html">work permits guide</a> compares the highly qualified professional permit, the EU Blue Card and the intra-company transfer. Eligible new arrivals can look at the <a href="beckham-law-spain.html">Beckham Law</a>, and remote staff on a foreign payroll can read about the <a href="digital-nomad-visa-spain.html">digital nomad visa</a>.
+4c8f8d36	How we work for Madrid moves
+95ef9016	We run Madrid moves remotely from our base in Elche, with our lawyer on every filing and local partners for viewings and appointments. See the <a href="employee-relocation-cost-spain.html">published fees</a> for a household.
+c33382ed	Relocating someone to Madrid?
+ad4593a2	Relocate to Madrid: employee relocation services for employers | Talent Spain Relocation
+b5a309b1	Relocating an employee to Madrid: the areas and suburbs families choose, how the rental market works, registrations at the town hall and what employers should plan for.
+a878f4ba	Relocate to Madrid: employee relocation services for employers
+eb1c2a4a	Relocating an employee to Mallorca
+920c73cb	Mallorca attracts hospitality, yachting, property, technology and remote workers, and families who want island life with an international airport. It is also a market where long-term homes are scarce, so housing needs the most planning.
+efc45e54	Why people relocate to Mallorca
+ff2f6a8a	Palma has year-round flights across Europe, a large international community and a range of international schools. Many employers hire here for tourism, hospitality, marine and property roles, and for senior staff who prefer an island base. Catalan is an official language alongside Spanish in the Balearic Islands.
+192cd0f6	<b>Palma</b> (the old town, Santa Catalina, Portixol and Son Armadams) suits single people, couples and families who want to walk and cycle.
+bd03c97f	<b>Calvià, Santa Ponsa and the south-west</b> have a large international community and are popular with families.
+9c006dcb	<b>The north and the inland villages</b> offer houses and quiet, with longer drives to schools and work.
+a99ca098	Renting in Mallorca: the part that needs planning
+1a13d8f9	Long-term homes are scarce because owners can earn more from holiday lets, and prices in the Balearic Islands are among the highest in Spain. The main trap is the seasonal contract. A seasonal tenancy is not a lease of a home in law, so it carries far less protection than a long-term lease, and it may not support address registration. Insist on a long-term residential lease for a family that is staying. At the time of writing the Balearic government had not declared any stressed-market zone, so rent limits that apply in Catalonia do not apply here. We check the current position for each home. Read our <a href="renting-a-home-in-spain.html">renting guide</a>.
+46385548	Registrations in the Balearics
+3ba69f9c	Address registration is done at the town hall of the municipality where the person lives. Appointments for the residence card and tax number are booked through the national offices, and we book them as early as the file allows. See the <a href="settling-in-spain.html">settling-in guide</a>.
+259af6da	Remote workers who choose Mallorca often look at the <a href="digital-nomad-visa-spain.html">digital nomad visa</a>. Staff hired by a Spanish company use the routes in the <a href="work-permits-spain.html">work permits guide</a>, and eligible new arrivals can consider the <a href="beckham-law-spain.html">Beckham Law</a>.
+e36f1c8b	How we work for Mallorca moves
+f73b4d65	We coordinate remotely from our base in Elche, with our lawyer on every filing and local partners for viewings. Because the housing search takes longest here, we start it as soon as the offer is signed. See our <a href="employee-relocation-cost-spain.html">published fees</a>.
+dff6e52e	Relocating someone to Mallorca?
+0a61f160	Relocate to Mallorca: employee relocation services for employers | Talent Spain Relocation
+23bb87bb	Relocating an employee to Mallorca: where people live, why long-term rentals are scarce, the seasonal-lease trap, registrations in the Balearics and what employers should plan for.
+84eaa85e	Relocate to Mallorca: employee relocation services for employers
+f498fd90	Relocating an employee to Alicante and Elche
+16c4a6a6	Alicante and Elche are where our team is based. The area has an international airport, a large European community, the EU's intellectual property office and a lower cost of living than Madrid or Barcelona, which makes it a practical choice for employers.
+22f44039	Why employers hire in Alicante
+bdc7493d	Alicante-Elche airport has direct flights to the UK, Germany, France and the Nordic countries. The EU Intellectual Property Office is based in the city, and a large European community has lived on the coast for years. Valencian and Spanish are both official languages. Valencia, Murcia and the Mediterranean corridor are within reach by train or road.
+5de6ad92	<b>Alicante city and Playa de San Juan</b> suit people who want city life by the sea.
+35f8c3c6	<b>Elche</b> offers a Spanish city at a lower cost, a university, and a short drive to the airport and the beaches.
+6b926712	<b>Santa Pola, Villajoyosa and the northern Costa Blanca</b> are popular with families who want a house near the coast.
+8107c006	Renting in Alicante and Elche
+e4788235	Rents are usually lower than in Madrid, Barcelona or the Balearic Islands, but good long-term homes near the coast are tighter in summer, when owners prefer holiday lets. A newcomer can sign a long-term lease without a NIE. Check that the contract allows address registration. See our <a href="renting-a-home-in-spain.html">renting guide</a>.
+7b327ff3	Registrations in the Valencian Community
+48fffa33	Address registration is done at the town hall, and the residence card and tax number need appointments that we book and track. Because we are based in Elche, we can handle local visits in person. See the <a href="settling-in-spain.html">settling-in guide</a>.
+27f05e9e	The <a href="work-permits-spain.html">work permits guide</a> compares the routes for hires with a Spanish employer. The <a href="digital-nomad-visa-spain.html">digital nomad visa</a> suits remote staff on a foreign payroll, and eligible new arrivals can look at the <a href="beckham-law-spain.html">Beckham Law</a>.
+c520280e	How we work for Alicante moves
+add2cc43	This is our home market, so we handle viewings, appointments and school visits locally, with our lawyer on every filing. See the <a href="employee-relocation-cost-spain.html">published fees</a>. We also support moves anywhere in Spain.
+14751e53	Relocating someone to Alicante or Elche?
+6c699220	Relocate to Alicante and Elche: employee relocation services | Talent Spain Relocation
+595a000d	Relocating an employee to Alicante, Elche or the Costa Blanca: airport links, where people live, renting, registrations in the Valencian Community and what employers should plan for.
+bc5f6d38	Relocate to Alicante and Elche: employee relocation services
+ed60580d	Opening a bank account in Spain as a new employee
+f0b1ec8b	A Spanish bank account is needed for payroll, rent, utilities and almost everything else, and it is one of the first things a new employee asks about. This guide explains the two kinds of account, what banks ask for and how to avoid delays.
+cc3d9612	Resident and non-resident accounts
+d96063b3	Spanish banks offer two types of account. A resident account is for people who live in Spain and is usually the better product. A non-resident account is easier to open when someone has just arrived or has not yet finished their paperwork, but it often carries a yearly fee and fewer services. Many banks will convert a non-resident account to a resident one once the person has their NIE or residence card, so a new IBAN is not always needed.
+0ffc50d8	What banks usually ask for
+99cd98f0	A valid passport or, for EU citizens, a national ID card
+8ff2fed6	The NIE (foreigner identity number). Resident accounts almost always require it. Some banks open a non-resident account with a passport alone and ask for the NIE soon after.
+0225a824	Proof of address, such as the <i>empadronamiento</i> certificate, a lease or a recent utility bill
+dd237fad	Proof of employment, such as the contract or recent payslips
+0c0df28e	For a non-resident account, some banks also ask for proof of the person's address abroad or a certificate of non-residence
+e75f286b	Requirements differ from bank to bank and even between branches, so we confirm them before the appointment.
+6a0abce2	Why the order of steps matters
+182d17f5	The NIE usually comes first, the address registration second and the account third, because the bank wants all three. Payroll then needs the IBAN, and the employer's Spanish Social Security registration needs the person's number. If any step is late, the first salary is late. We put the steps on the tracker with a date for each. See the <a href="settling-in-spain.html">settling-in guide</a> for the full order.
+839dab3f	Fees and what to compare
+fbffbbce	<b>Account fees.</b> Non-resident accounts often cost a yearly fee, while resident accounts are frequently free, especially online.
+39d9b76c	<b>Currency conversion.</b> Spanish banks often use their own exchange rate with a margin. For large transfers from the home country, compare the rate before sending.
+d7d46d23	<b>Cards and digital banking.</b> Check that the card works abroad and that the app is available in English if the employee wants it.
+09124959	<b>Joint accounts.</b> A partner may need to be present or have their own NIE to be added.
+5f93f5c9	Before arrival
+4c2179a7	Many people keep their home account and add a multi-currency account to cover the first weeks. A home bank may also issue a reference letter that helps a landlord or a Spanish bank. Landlords sometimes ask for a Spanish account for the rent, so the <a href="renting-a-home-in-spain.html">housing search</a> and the bank account are best planned together.
+baed3e8e	What employers should do
+df39f7d7	Tell the employee in the offer pack that payroll needs a Spanish account and when the first payment is due.
+7186e34d	Agree a fallback for the first pay run if the account is not ready.
+7d32b3ab	Give the employee a letter or contract copy that the bank will accept as proof of employment.
+bb8577fd	We book and attend the bank appointments, check the documents against that bank's list and keep the steps in order on the tracker. It is part of the coordination in the <a href="employee-relocation-cost-spain.html">published fees</a>.
+f0dc0442	Moving a team to Spain?
+d02198a5	Tell us who is moving and when. We come back with a dated plan that puts the bank account in the right place.
+593795de	This guide is general information and not financial or legal advice. Each bank sets its own rules, which change. We confirm the current requirements before the appointment.
+27c52e5f	Opening a bank account in Spain as a new employee | Talent Spain Relocation
+ee49ad03	How a relocating employee opens a Spanish bank account: resident and non-resident accounts, when the NIE is needed, documents, fees and what the employer's payroll needs.
+295a37e1	Schools in Spain for relocating families
+fe999688	For many families the school decides the city, the neighbourhood and the move date. This guide explains how Spanish schooling works, how the choices differ and what to start early.
+7f5f3815	How the system works
+dc3be955	School is compulsory from the age of six to sixteen, and the school year runs from September to June. Children start primary school in the year they turn six, and many start nursery earlier. After the compulsory stage, teenagers continue to <i>Bachillerato</i> for university or to vocational training. Each region sets its own calendar, rules and admission process.
+7d053f71	The four kinds of school
+a1fa2777	Type
+20b4f77b	Cost
+7dadd2a4	Good to know
+5dce7044	Public (<i>pública</i>)
+63cca946	Free, apart from books and activities
+998372d0	Teaching in Spanish and the regional language. Places depend on where you live.
+b57658c5	Semi-private (<i>concertada</i>)
+e17e0e6c	Subsidised, with modest fees
+acc406ce	Often run by religious or foundation bodies. Same national curriculum as public schools.
+cb602f3d	Private (<i>privada</i>)
+0e677e54	Fees set by the school
+2f4ba9bf	Own application process, waiting lists are common.
+8189ecf6	International
+d1fa3ac0	Highest fees
+434f2e2b	A foreign or international curriculum such as the British curriculum or the IB. Mostly in Madrid, Barcelona, the Balearics and the Costas.
+420fc215	Fees vary widely, from a few thousand euros a year to well over ten thousand at international schools. Ask each school for its current fees and what is included.
+898fdaa0	Public or international?
+62852664	Families who plan to stay for years, and those with young children, often choose a public or concertado school because children pick up the language quickly and join the local community. Families on a short assignment, or with teenagers in an exam year, often choose an international school for continuity of curriculum. Employers can help most by agreeing early whether school fees are part of the package.
+009e5650	How enrolment works
+f781d9e7	Public and concertado places are allocated by the regional education authority, usually through an online application in the spring for the following September.
+4fd21a74	Places for families who arrive mid-year depend on what is free, and the authority can assign a school rather than the family choosing one.
+ab36f3d8	Private and international schools run their own applications, often with an interview or assessment, and popular schools have waiting lists.
+a8edcd44	Address registration at the town hall is usually needed to show where the family lives, so the home search and the school search depend on each other.
+b564999c	Documents to prepare
+0ffdd0a9	Passport or ID for each child and parent, and the NIE where it already exists
+1effd4cb	Previous school reports and the vaccination record
+92f9d0f4	The address registration certificate or the lease
+a632349b	For older pupils, foreign certificates may need to be validated, so ask the school early which documents it needs and whether they must be apostilled and translated
+8411b2b4	A child who does not speak Spanish
+4f73bff6	Children without Spanish usually start in the normal class, with language support if the region provides it. Most gain working Spanish within months, and the regional language adds a second one in Catalonia, the Balearic Islands and the Valencian Community. For older children, a school with extra language help, or private lessons alongside, makes the first year easier.
+bd0da362	Where to look
+b7d40430	Our city guides give the school picture for <a href="relocate-to-barcelona.html">Barcelona</a>, <a href="relocate-to-madrid.html">Madrid</a>, <a href="relocate-to-mallorca.html">Mallorca</a> and <a href="relocate-to-alicante.html">Alicante</a>. Choose the school before the home, because catchment areas and commutes decide where the family should live.
+245d0a42	We map the options for the family's ages and budget, book visits, prepare the documents and put every school deadline on the same tracker as the visas. School search is quoted on the plan with the <a href="employee-relocation-cost-spain.html">published fees</a>.
+c5d797fb	Moving with children?
+607a1d1f	Tell us the children's ages, the city and the start date. We come back with a school timeline that fits the visa and housing plan.
+05e2b8ae	This guide is general information. Admission rules, calendars and fees differ by region and school and change each year. We confirm the current position for your case.
+b1e96ac2	Schools in Spain for expat families: public, concertado and international | Talent Spain Relocation
+46da2bd5	How schooling works for a relocating family in Spain: public, concertado and international schools, enrolment by region, language support, documents and timing.
+b56a9841	Schools in Spain for expat families: public, concertado and international
+f7a4cef1	Healthcare in Spain for relocating employees and families
+d82f815e	A new employee and their family need to know how to see a doctor from the first week. This guide explains how public healthcare works for employees, when private cover makes sense and the steps to register.
+ee0cd1a1	How public healthcare works
+7fb24bee	Spain's public health system is funded through taxes and Social Security contributions. An employee who is registered with Spanish Social Security and contributes is covered, and a spouse and dependent children are covered through the employee. Each person in the household then holds their own health card, the <i>tarjeta sanitaria individual</i>, which is issued by the regional health service.
+22d236ca	Who is covered, and from when
+6d936f96	Public cover
+3a3e520c	Employee of a Spanish company
+d234929b	Yes, once registered with Social Security
+1b4734b5	Partner and children of that employee
+67457cd2	Yes, as dependants, with their own cards
+ad5c098e	Employee who stays on a foreign payroll
+667d8ab0	Depends on the route and on where Social Security is paid, so check before arrival
+3a7527e5	Someone who does not yet contribute
+617a7baf	Usually needs private insurance until entitled
+0cc86693	The steps to get a health card
+9b31252e	<b>Social Security number and registration.</b> For an employee of a Spanish company, the employer registers the person with Social Security.
+455b848a	<b>Proof of entitlement.</b> The national Social Security institute (INSS) recognises the right to cover. Dependants are linked to the employee.
+6a150218	<b>Address registration.</b> The town hall registration certificate is usually required.
+dd2743c9	<b>The health centre.</b> Take the passport, NIE, proof of entitlement and address registration to the local <i>centro de salud</i> to receive the card and a family doctor.
+3e100446	Starting at the health centre before the proof of entitlement exists is the most common reason for delay, so the order matters. Procedures differ by region. See the <a href="settling-in-spain.html">settling-in guide</a> for how the registrations fit together.
+5c87f567	How the system is used day to day
+c71f5504	The family doctor, or the paediatrician for children, is the first contact, and the doctor refers to specialists. Many families also keep private insurance for shorter waits, English-speaking doctors, dental care and the first weeks before the card arrives.
+deaee69b	When private insurance is needed
+475877aa	For the gap between arrival and the first health card
+9f67b928	For employees on a route where public cover does not apply, such as a remote worker on a foreign payroll
+fc47e706	Where the visa or permit asks for private cover, as some routes do
+b4d15648	As a supplement for faster access, a wider choice of doctors and dental or mental health cover
+0b63fdb9	Premiums depend on age, plan and insurer, and can run from tens of euros to a couple of hundred per person each month. Employers often include private cover in the package for the first year.
+304f4e3d	Register the employee with Social Security promptly, because every other step depends on it.
+166134fd	Decide whether to provide private cover for the employee and family, and from which date.
+1a7fbb7d	Tell the employee which documents to bring for the health centre appointment.
+0c97dd90	We check which cover applies to the route, put the steps in order on the tracker and book the first appointments. For remote staff, see the <a href="digital-nomad-visa-spain.html">digital nomad visa guide</a>, and for fees see the <a href="employee-relocation-cost-spain.html">published prices</a>.
+ba6ba44c	Tell us who is moving and from where. We come back with a plan that includes health cover for the whole household.
+55da1895	This guide is general information and not medical, insurance or legal advice. Public healthcare rules and procedures vary by region and by route, and they change.
+a4f8d570	Healthcare in Spain for relocating employees and families | Talent Spain Relocation
+d795f908	How a relocating employee and family get healthcare in Spain: public cover through Social Security, the tarjeta sanitaria, when private insurance is needed and what to do first.
+01a0faf7	Driving in Spain: exchanging a foreign driving licence
+1c0d016f	New employees often arrive with a car or plan to buy one, and then discover a deadline for their licence. This guide explains the six-month rule, who can exchange a licence without tests and what to do before the deadline.
+99c87e97	The short version
+8e7156f8	A licence issued in the EU or EEA stays valid in Spain for as long as it is valid in the country that issued it.
+62e05425	A licence from outside the EU or EEA can usually be used for the first six months after becoming resident in Spain. After that, the licence must be exchanged for a Spanish one, or a Spanish licence obtained by passing the exams.
+eecda092	Whether an exchange needs tests depends on whether Spain has an agreement with the country that issued the licence.
+7204c1d3	When the six months start
+8674e469	The period runs from the date the person becomes normally resident in Spain, not from the first visit. Time spent in Spain as a visitor before the move does not count, so the date to track is the start of residence. Driving after the period without a valid licence can lead to a fine, with figures around €500 commonly cited, and can affect insurance.
+87a837e2	By country of issue
+62df18ef	Licence from
+56abc507	What happens
+99297b8d	EU or EEA
+79796da4	Valid while current. Renewals follow Spanish rules once the person is resident.
+d2ef7101	Spain and the UK have an exchange arrangement, so the licence can be exchanged without driving tests within the six months.
+f3f7d03c	No exchange agreement with US states. Drive on the US licence, with an International Driving Permit, during the first six months, then pass the Spanish theory and practical exams.
+42dbc9a2	Australia, New Zealand, Canada
+cf2988de	Depends on the country and, for some, the state or province. Check the list of agreements before relying on an exchange.
+0a330e4b	The traffic authority (DGT) keeps the official list of countries with an agreement, and it changes.
+013b1d17	What an exchange usually needs
+a9bca909	The original licence, valid and in force
+49508e0e	Proof of identity and residence, with the address registration certificate
+fd88d20f	A medical certificate of fitness to drive, issued by an approved centre
+ab246d60	A statement that the licence was not obtained while resident in Spain, and in some cases a translation
+0d79dc97	A passport photo and the fee, with an appointment at the traffic office
+2f3a3b76	The licence is retained during the exchange, so ask the office whether the person can keep driving in the meantime.
+a26222d3	Cars and insurance
+855bfd3e	A vehicle brought from abroad needs Spanish registration and cover if it stays, and Spanish car insurance is compulsory. Buying a car is simpler once the NIE and address registration exist, so see the <a href="settling-in-spain.html">settling-in guide</a> and the <a href="opening-a-bank-account-in-spain.html">bank account guide</a> for the order.
+56f4a880	Tell new staff the date the six months end, and add it to the plan.
+88e6a88d	For staff from the US and other countries without an agreement, allow time and budget for the driving exams.
+15eb2330	If a company car is part of the package, check insurance and who holds the licence before the first drive.
+17fd776a	Planning a move to Spain?
+ad313614	Tell us who is moving and from where. We put the licence deadline on the same tracker as the visa, registrations and school dates.
+6a4a1b82	This guide is general information and not legal advice. Exchange rules depend on the country of issue and change, so confirm the current position with the traffic authority or with us before the deadline.
+ffcd834e	Driving in Spain: exchanging a foreign driving licence | Talent Spain Relocation
+b9a7e271	How long a new resident can drive on a foreign licence in Spain, which licences can be exchanged without tests, the UK and US positions and the six-month deadline.
+7b6ff438	Tax for employees who move to Spain
+21119f3c	An employee who moves to Spain needs to know when they become a Spanish tax resident, what the employer withholds and which forms they must file. This guide gives the outline, so that tax questions are raised before the move rather than after it.
+e24b39ac	When someone becomes tax resident
+4ee061c2	A person is generally treated as a Spanish tax resident when any of these applies in a calendar year:
+1c5c60a1	They spend more than 183 days in Spain.
+3119959a	Spain is the main base of their work, business or economic interests.
+e6619a12	Their spouse and dependent minor children habitually live in Spain. This is a presumption that can be challenged.
+d5ee6386	Residence for tax is a separate question from the immigration status in the residence card, and a person can be tax resident without any intention to be. Tax residents pay Spanish income tax on their worldwide income, while non-residents pay tax only on Spanish-source income, at different rates. A person who moves in the middle of the year needs advice on the split between the two regimes.
+44837c4f	Income tax and payroll
+c3ec4799	Personal income tax is called <i>IRPF</i>. Spain runs a pay-as-you-earn system, so the employer withholds tax from each payslip and pays it to the tax agency. The rates combine a state scale and a regional scale, so the same salary produces a different bill in different regions. The employer needs the employee's tax and Social Security details, the personal and family situation and the correct residence status before the first pay run, so that the withholding is right from month one.
+41bb60b4	The annual return
+cc094016	Residents file an annual return for the previous calendar year, usually between April and the end of June.
+09d9d198	An employee whose only income is salary may not need to file above a certain income level, but the first year in Spain, other income, income from abroad and some personal circumstances can all trigger a return, so assume one is needed until a tax adviser says otherwise.
+67321985	Income from abroad, such as rent or investment income, is reported on the Spanish return and can be relieved against foreign tax under a tax treaty.
+9e67f794	Foreign assets
+537e4dd3	Tax residents with assets abroad above €50,000 in a category, such as bank accounts, securities and property, must file an information return (Modelo 720) between 1 January and 31 March the following year. There is no tax to pay on the filing, but it is mandatory, and foreign crypto holdings have their own form. A new arrival should list these assets before the first year-end.
+e64291a3	The Beckham Law
+b2ded0f1	Eligible new arrivals may apply for the special regime that taxes Spanish employment income at a flat rate up to an annual threshold, instead of the ordinary scale. The application window is short and it depends on the person's recent tax history and the route they arrive on. See the <a href="beckham-law-spain.html">Beckham Law guide</a>. Our tax adviser confirms eligibility before anything is filed.
+53290748	Other taxes to know about
+aba7eb7c	<b>Property tax (IBI)</b> and local charges for people who own a home.
+7f0021dd	<b>Wealth tax,</b> which applies in some regions to net assets above a threshold that differs by region.
+b952e4b8	<b>Home-country obligations.</b> US citizens, for example, keep filing in the US, and others may have exit or departure rules at home.
+56967e12	Decide before the offer whether the employer or a tax adviser will help the employee with the first return.
+39ac4a0d	Settle whether a tax equalisation or gross-up applies to the package.
+e5da1ff4	For staff on a foreign payroll or posted from abroad, review the payroll, social security and permanent establishment position, as described in the <a href="digital-nomad-visa-spain.html">digital nomad visa guide</a>.
+e2fbc826	How we work with tax advisers
+db52948c	We are a relocation company with a Spanish lawyer as co-owner, and tax advice comes from an independent tax adviser. We put the tax dates, such as the Beckham Law window, on the tracker alongside the visa dates, and we introduce the adviser. See the <a href="employee-relocation-cost-spain.html">published fees</a>.
+2ecf6066	Moving someone to Spain this year?
+fc813f12	Tell us who is moving and when. We come back with a plan that includes the tax deadlines for the first year.
+01d278d9	This guide is general information and not tax or legal advice. Tax rules, forms and deadlines change every year and depend on the person. A tax adviser should confirm the position for each employee.
+743dd42c	Tax for new residents in Spain: residency, income tax and deadlines | Talent Spain Relocation
+3b398dfe	How tax works for an employee who moves to Spain: when they become tax resident, payroll withholding, the annual return, foreign assets reporting and where the Beckham Law fits.
+e017ae7c	Tax for new residents in Spain: residency, income tax and deadlines
+e3f77f1d	Your first 90 days in Spain: a checklist for employees and families
+9937c3e9	The first three months bring dozens of small deadlines, and many of them depend on each other. This checklist puts them in the usual order, with a link to the guide for each. The exact order and dates depend on the route, the region and the family.
+24c8bde3	Before you land
+ea306538	Choose the route and confirm the permit, using the <a href="work-permits-spain.html">work permits guide</a> or, for remote staff, the <a href="digital-nomad-visa-spain.html">digital nomad visa guide</a>.
+79803818	Collect police certificates, apostilles and sworn translations for each family member.
+e508889d	Book temporary housing for the first weeks, and start the <a href="renting-a-home-in-spain.html">home search</a>.
+e0d8f190	Choose schools and check the enrolment dates in the <a href="schools-in-spain-for-expat-families.html">schools guide</a>.
+3376387b	Agree health cover for the first weeks, and read the <a href="healthcare-in-spain-for-employees.html">healthcare guide</a>.
+e57fa3f9	Ask the tax adviser whether the <a href="beckham-law-spain.html">Beckham Law</a> applies, because its window is short.
+d6f637a6	Week 1
+d39f693f	Arrive and note the date. Many deadlines count from it.
+cf2b4c4d	Settle into temporary housing and keep every contract and receipt.
+0d1aa37b	Book the appointments that take longest, namely the foreigner identity appointments and the town hall registration.
+2dd60fd5	Start a Spanish phone number, which many appointments and apps need for verification.
+463ef09b	Weeks 2 to 4
+91f7052f	Register the address at the town hall (<i>empadronamiento</i>), once the lease or other proof is ready.
+c1ef6ce3	Get the NIE and apply for the residence card where the route requires one. See the <a href="settling-in-spain.html">settling-in guide</a>.
+68082af2	Open the bank account and give the IBAN to the employer for payroll. See the <a href="opening-a-bank-account-in-spain.html">bank account guide</a>.
+5ea2aa42	Confirm that the employer has registered the employee with Social Security.
+41989879	Weeks 4 to 8
+35fb02c7	Apply for the health cards at the local health centre for each family member.
+1115deac	Sign the long-term lease, check it allows address registration and put the utilities in your name.
+d9fe6b1a	Enrol the children, with the documents the school asks for.
+5b32c14b	Note the date the six-month driving deadline ends, and book the licence exchange if it applies. See the <a href="driving-licence-spain.html">driving guide</a>.
+6765127e	Weeks 8 to 13
+46a7269f	Collect the residence cards when they are ready, and check the validity date of each.
+4f24cc8b	Check the first payslips for the right tax withholding and the right Social Security deductions.
+6e8f44c3	List any foreign assets that may need to be reported, using the <a href="tax-for-new-residents-spain.html">tax guide</a>.
+9abc9898	Put the next deadlines in the diary, such as renewals, school dates and the first tax return.
+6f606f89	Keeping the order right
+46f913f2	The most common cause of delay is doing a step before its proof exists, for example going to the bank without the address certificate or to the health centre without proof of Social Security. Each person in a family also has their own documents and their own dates, so a household of four has four checklists. We run them together on one tracker. See the <a href="employee-relocation-cost-spain.html">published fees</a>.
+64bf9c46	Want this as a dated plan for your hire?
+82a55938	Tell us who is moving and when. We turn this checklist into a dated plan for the employer and each family member.
+b26436ba	This checklist is general information and not legal or tax advice. Steps, order and deadlines depend on the route, region and family, and they change. We confirm them for your case on the first call.
+48ac0525	First 90 days in Spain: a checklist for employees and families | Talent Spain Relocation
+2a80a5d6	A week-by-week checklist for the first 90 days after moving to Spain: address registration, NIE, bank, health card, schools, housing, driving licence and tax, with links to each guide.
+a821862b	First 90 days in Spain: a checklist for employees and families

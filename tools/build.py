@@ -20,13 +20,23 @@ PAGES = {
     "settling": {"src": "settling-in-spain.html", "path": {"en": "settling-in-spain.html", "fr": "fr/installation-en-espagne.html", "es": "es/instalacion-en-espana.html", "de": "de/ankommen-in-spanien.html"}},
     "beckham": {"src": "beckham-law-spain.html", "path": {"en": "beckham-law-spain.html", "fr": "fr/loi-beckham-espagne.html", "es": "es/ley-beckham-espana.html", "de": "de/beckham-gesetz-spanien.html"}},
 }
-EN_ONLY = {  # pages not yet translated: built in English only
-    "costs": "employee-relocation-cost-spain.html", "dnv": "digital-nomad-visa-spain.html", "housing": "renting-a-home-in-spain.html",
-    "barcelona": "relocate-to-barcelona.html", "madrid": "relocate-to-madrid.html", "mallorca": "relocate-to-mallorca.html", "alicante": "relocate-to-alicante.html",
-    "bank": "opening-a-bank-account-in-spain.html", "schools": "schools-in-spain-for-expat-families.html", "health": "healthcare-in-spain-for-employees.html", "driving": "driving-licence-spain.html",
-}
-for _k, _f in EN_ONLY.items():
-    PAGES[_k] = {"src": _f, "path": {"en": _f}, "langs": ["en"]}
+def _p(en, fr, es, de, src=None):
+    return {"src": src or en, "path": {"en": en, "fr": "fr/" + fr, "es": "es/" + es, "de": "de/" + de}}
+PAGES.update({
+    "costs": _p("employee-relocation-cost-spain.html", "cout-mobilite-salarie-espagne.html", "coste-traslado-empleado-espana.html", "kosten-mitarbeiter-umzug-spanien.html"),
+    "dnv": _p("digital-nomad-visa-spain.html", "visa-nomade-numerique-espagne.html", "visado-nomada-digital-espana.html", "visum-digitale-nomaden-spanien.html"),
+    "housing": _p("renting-a-home-in-spain.html", "louer-un-logement-en-espagne.html", "alquilar-vivienda-en-espana.html", "wohnung-mieten-in-spanien.html"),
+    "barcelona": _p("relocate-to-barcelona.html", "demenager-a-barcelone.html", "trasladarse-a-barcelona.html", "umzug-nach-barcelona.html"),
+    "madrid": _p("relocate-to-madrid.html", "demenager-a-madrid.html", "trasladarse-a-madrid.html", "umzug-nach-madrid.html"),
+    "mallorca": _p("relocate-to-mallorca.html", "demenager-a-majorque.html", "trasladarse-a-mallorca.html", "umzug-nach-mallorca.html"),
+    "alicante": _p("relocate-to-alicante.html", "demenager-a-alicante.html", "trasladarse-a-alicante.html", "umzug-nach-alicante.html"),
+    "bank": _p("opening-a-bank-account-in-spain.html", "ouvrir-un-compte-bancaire-espagne.html", "abrir-cuenta-bancaria-espana.html", "bankkonto-eroeffnen-spanien.html"),
+    "schools": _p("schools-in-spain-for-expat-families.html", "ecoles-en-espagne-familles-expatriees.html", "colegios-espana-familias-expatriadas.html", "schulen-in-spanien-expat-familien.html"),
+    "health": _p("healthcare-in-spain-for-employees.html", "sante-en-espagne-salaries.html", "sanidad-espana-empleados.html", "gesundheitsversorgung-spanien-arbeitnehmer.html"),
+    "driving": _p("driving-licence-spain.html", "permis-de-conduire-espagne.html", "permiso-conducir-espana.html", "fuehrerschein-spanien.html"),
+    "tax": _p("tax-for-new-residents-spain.html", "fiscalite-nouveaux-residents-espagne.html", "fiscalidad-nuevos-residentes-espana.html", "steuern-neue-einwohner-spanien.html"),
+    "first90": _p("first-90-days-in-spain.html", "90-premiers-jours-en-espagne.html", "primeros-90-dias-en-espana.html", "die-ersten-90-tage-in-spanien.html"),
+})
 SRC_TO_KEY = {p["src"]: k for k, p in PAGES.items()}
 def langs_of(page): return page.get("langs", LANGS)
 INLINE = {"a", "b", "strong", "em", "i", "span", "mark", "br", "small", "code", "abbr", "sup", "sub"}

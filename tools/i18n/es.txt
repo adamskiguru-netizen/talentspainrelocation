@@ -274,18 +274,18 @@ bf8269ef	Servicios de movilidad corporativa para empresas y para las personas qu
 85904900	Trasladarse a Barcelona, Madrid, Mallorca o Alicante
 0f59c20c	Cada ciudad tiene su mercado de alquiler, sus normas y sus trámites. Estas guías explican qué debe prever una empresa.
 550d05ab	Barcelona
-9daf7e39	Un mercado de alquiler tenso y regulado, en una ciudad bilingüe. <a href="relocate-to-barcelona.html">Relocating an employee to Barcelona</a> (en inglés)
+9daf7e39	Un mercado de alquiler tenso y regulado, en una ciudad bilingüe. <a href="relocate-to-barcelona.html">Traslado de un empleado a Barcelona</a>
 6314044c	Madrid
-85e9dac9	Sedes de empresas, colegios internacionales y un mercado de alquiler rápido y caro. <a href="relocate-to-madrid.html">Relocating an employee to Madrid</a> (en inglés)
+85e9dac9	Sedes de empresas, colegios internacionales y un mercado de alquiler rápido y caro. <a href="relocate-to-madrid.html">Traslado de un empleado a Madrid</a>
 0e077100	Mallorca
-d50038aa	Una comunidad internacional insular donde escasean las viviendas de larga duración. <a href="relocate-to-mallorca.html">Relocating an employee to Mallorca</a> (en inglés)
+d50038aa	Una comunidad internacional insular donde escasean las viviendas de larga duración. <a href="relocate-to-mallorca.html">Traslado de un empleado a Mallorca</a>
 4a7bdef1	Alicante y Elche
-a486d352	Nuestro mercado de origen, con vuelos directos a Europa. <a href="relocate-to-alicante.html">Relocating an employee to Alicante</a> (en inglés)
-49a3de57	Para el personal que sigue trabajando para una empresa fuera de España. <a href="digital-nomad-visa-spain.html">Guía del visado de nómada digital</a> (en inglés)
+a486d352	Nuestro mercado de origen, con vuelos directos a Europa. <a href="relocate-to-alicante.html">Traslado de un empleado a Alicante</a>
+49a3de57	Para el personal que sigue trabajando para una empresa fuera de España. <a href="digital-nomad-visa-spain.html">Guía del visado de nómada digital</a>
 ba0cd03b	Cuánto cuesta una reubicación
-fe9c18c5	Tarifas fijas, ejemplos con cifras y los costes que quedan fuera. <a href="employee-relocation-cost-spain.html">Coste de trasladar a un empleado</a> (en inglés)
+fe9c18c5	Tarifas fijas, ejemplos con cifras y los costes que quedan fuera. <a href="employee-relocation-cost-spain.html">Coste de trasladar a un empleado</a>
 c31dfcf4	Encontrar vivienda
-b7f8861e	Dónde buscar, qué piden los propietarios, normas sobre la fianza y estafas que evitar. <a href="renting-a-home-in-spain.html">Guía para alquilar en España</a> (en inglés)
+b7f8861e	Dónde buscar, qué piden los propietarios, normas sobre la fianza y estafas que evitar. <a href="renting-a-home-in-spain.html">Guía para alquilar en España</a>
 f517e4b0	Ciudades
 14f69f43	Guía del visado de nómada digital
 77630a6c	Coste de trasladar a un empleado
@@ -299,14 +299,428 @@ e3a9af92	Traslado de empleados a España: servicios de relocation para empresas 
 5857dce9	Las preguntas prácticas de las familias
 969a1fdf	Más allá del visado, un traslado sale bien o mal por los detalles del día a día. Estas guías los cubren.
 bf8e5c09	Banca
-d1b00468	Cuentas de residente y no residente, NIE y nómina. <a href="opening-a-bank-account-in-spain.html">Abrir una cuenta bancaria en España</a> (en inglés)
+d1b00468	Cuentas de residente y no residente, NIE y nómina. <a href="opening-a-bank-account-in-spain.html">Abrir una cuenta bancaria en España</a>
 b5fe5259	Colegios
-4d3d36fe	Colegios públicos, concertados e internacionales, matrícula y apoyo lingüístico. <a href="schools-in-spain-for-expat-families.html">Colegios en España para familias expatriadas</a> (en inglés)
+4d3d36fe	Colegios públicos, concertados e internacionales, matrícula y apoyo lingüístico. <a href="schools-in-spain-for-expat-families.html">Colegios en España para familias expatriadas</a>
 4ee2a6c7	Sanidad
-7f9234f5	Cobertura pública a través de la Seguridad Social, tarjeta sanitaria y seguro privado. <a href="healthcare-in-spain-for-employees.html">Sanidad en España para empleados</a> (en inglés)
+7f9234f5	Cobertura pública a través de la Seguridad Social, tarjeta sanitaria y seguro privado. <a href="healthcare-in-spain-for-employees.html">Sanidad en España para empleados</a>
 8060dc31	Conducción
-0ddf2c42	El plazo de seis meses y quién puede canjear el permiso sin exámenes. <a href="driving-licence-spain.html">Canje de un permiso de conducir extranjero</a> (en inglés)
+0ddf2c42	El plazo de seis meses y quién puede canjear el permiso sin exámenes. <a href="driving-licence-spain.html">Canje de un permiso de conducir extranjero</a>
 cc35b919	Abrir una cuenta bancaria
 535e4bdf	Colegios para familias expatriadas
 313cf2d8	Sanidad para empleados
 565ad597	Canje del permiso de conducir
+26dada10	¿Cuánto cuesta trasladar a un empleado a España?
+80703707	Última actualización: 13 de diciembre de 2026
+5d33bf87	Las empresas suelen necesitar una cifra antes de aprobar un traslado. El coste tiene tres partes: lo que cobra el proveedor de relocation, lo que cobran las administraciones y los traductores, y lo que la empresa decide ofrecer al empleado. Publicamos nuestras propias tarifas para que la primera parte nunca sea una sorpresa.
+8a41e620	Nuestras tarifas fijas para empresas
+c2ba7e78	Servicio
+eb7297e9	Tarifa
+eb37b12b	Qué incluye
+a81f05f9	900 €, una vez por empresa
+9203ce6b	Documentos de la empresa, firmantes y lista de control con fechas para una primera contratación en España
+625f1e2a	1.400 € por contratación (1.200 € a partir de cinco)
+79acf4c5	Coordinación de una contratación, desde la primera llamada hasta la instalación
+f6ac1188	350 € por persona
+7b6975eb	Una pareja o un hijo añadido al mismo plan y al mismo seguimiento
+24983922	6.500 €, alcance fijo
+e216032d	Para empresas que abren una entidad española y contratan a un primer equipo
+52f869b1	500 € al mes
+9c53216b	Apoyo continuo para empresas que trasladan personas a lo largo del año
+5e9627e9	El trabajo jurídico se presupuesta en el mismo plan y llega en la misma factura, de modo que la empresa paga a una sola compañía.
+f188aa96	Cuánto cuesta un traslado típico
+984de9bb	Estos ejemplos usan las tarifas anteriores y no incluyen los honorarios jurídicos, que dependen de la vía, ni los gastos que se repercuten al coste.
+e8d9fefc	Situación
+6bb49c2d	Nuestras tarifas
+11d84d58	Una contratación sin familia, primer traslado de la empresa a España
+b7ebc78e	900 € de puesta en marcha + 1.400 € = 2.300 €
+021047fd	Una contratación con pareja y dos hijos, primer traslado de la empresa
+cb319730	900 € de puesta en marcha + 1.400 € + 3 × 350 € = 3.350 €
+45a00cb0	La misma familia, con la empresa ya dada de alta
+dbf2111a	1.400 € + 3 × 350 € = 2.450 €
+ccabfd59	Cinco contrataciones sin familia en un año, primeros traslados de la empresa
+6c377d3c	900 € de puesta en marcha + 5 × 1.200 € = 6.900 €
+dae373e9	Gastos repercutidos al coste
+8a785785	Las tasas administrativas, las traducciones juradas y las apostillas se repercuten a su coste, sin margen. El importe depende de la vía, del número de familiares y de cuántos documentos vienen del extranjero, por lo que indicamos la cifra prevista en el presupuesto.
+5f509638	Los costes que decide la empresa
+631c29b0	No forman parte de ninguna tarifa de relocation, y la empresa fija el presupuesto de cada uno:
+b2594c83	Alojamiento temporal para las primeras semanas y una fianza para la vivienda definitiva
+caba08d0	Vuelos, mudanza y guardamuebles
+af2d4eff	Gastos escolares de los hijos
+b36ddb65	Clases de idiomas, ayuda de instalación o apoyo fiscal para el empleado
+8f3b720f	Le ayudamos a decidir qué ofrecer, y nuestra <a href="renting-a-home-in-spain.html">guía para alquilar vivienda en España</a> explica las normas de fianza y garantías que afectan al presupuesto de vivienda.
+79c2931a	Qué hace variar el total
+835c7297	<b>La vía.</b> El <a href="work-permits-spain.html">permiso que encaja con la contratación</a> determina el trabajo de tramitación y las tasas.
+fbcb8862	<b>El hogar.</b> Cada pareja e hijo añade documentos, citas y un seguimiento.
+54ee1557	<b>Los documentos de origen.</b> Los antecedentes penales, las apostillas y las traducciones juradas cuestan tiempo y dinero, y más de ambos cuando se piden tarde.
+02ba0799	<b>El calendario.</b> Empezar antes de firmar la oferta evita costes de urgencia y días pagados sin fecha de incorporación.
+9e82e264	<b>La planificación fiscal.</b> Los recién llegados que reúnan los requisitos pueden solicitar la <a href="beckham-law-spain.html">Ley Beckham</a>, que tiene un plazo corto.
+82bbd09f	Por contratación o con cuota mensual
+4ea54d5a	Una empresa con uno o dos traslados al año paga por contratación. Una que traslada personas durante todo el año puede comparar la tarifa por contratación, que baja a partir de cinco, con la cuota mensual. Calculamos cuál sale más barata según su plan de contratación antes de que firme.
+bdb4c221	Las tarifas indicadas son nuestras tarifas publicadas actuales y se confirman en su presupuesto. Los honorarios jurídicos, las tasas y los costes de terceros dependen del caso. Esta página es información general y no constituye asesoramiento jurídico ni fiscal.
+a40f95b1	Alquilar vivienda
+6760da13	Permiso de conducir
+e03cadb3	Fiscalidad de nuevos residentes
+0e4b07e4	Primeros 90 días
+7041ef85	Alicante
+d3876835	¿Cuánto cuesta trasladar a un empleado a España? | Talent Spain Relocation
+f3b13cc0	Lo que cuesta a una empresa trasladar a un empleado a España: nuestras tarifas fijas desde 1.400 € por contratación, familiares por persona, tasas al coste y ejemplos con cifras.
+61ac94ef	El visado de nómada digital español (DNV): lo que deben saber las empresas
+b9a5d2dc	El visado de nómada digital (DNV) permite vivir en España a quien trabaja en remoto para empresas ubicadas fuera de España. Es una vía distinta del permiso de trabajo con una empresa española, y las empresas preguntan por él cada vez que un candidato quiere mantener su nómina actual y mudarse.
+f7fb0f8d	A quién va dirigido el visado de nómada digital
+3440af1c	Está pensado para personas cuyo trabajo se hace en remoto y cuyo empleador o clientes están fuera de España: un empleado de una empresa extranjera que trabaja desde España, o un autónomo que atiende sobre todo a clientes extranjeros. No encaja con alguien contratado por una empresa española con contrato español, que normalmente usa el <a href="work-permits-spain.html">permiso de profesional altamente cualificado o la Tarjeta Azul UE</a>.
+6acd960b	Comparación con las vías patrocinadas por la empresa
+14eebf30	Quién emplea a la persona
+78ab6f0d	Nómina
+05d8eca6	Una empresa fuera de España, o los propios clientes de la persona
+ec9cf2ea	Se mantiene en el extranjero
+601387d0	Una empresa en España
+dfd84edf	Nómina española
+1d39e5fe	Una empresa del grupo en España
+a62458aa	Nómina española durante el desplazamiento
+7322c233	Los requisitos principales
+da26b933	Las normas se fijan a nivel nacional y cambian, así que estos son los puntos que revisamos en la primera llamada, no una lista completa:
+66bafb35	Trabajo en remoto para una o varias empresas fuera de España, con solo una parte limitada de trabajo para clientes españoles
+a9187f13	Un título universitario o experiencia profesional relevante
+2102f6bf	Una relación laboral con la empresa extranjera que ya dure varios meses, y una empresa que exista desde hace cierto tiempo
+fd9511c3	Unos ingresos superiores a un umbral fijado como múltiplo del salario mínimo español, que aumenta con cada familiar que viaja
+bfe47e52	Un seguro médico válido en España y antecedentes penales limpios, con documentos apostillados y traducidos
+a3fe98b9	Dónde y por cuánto tiempo
+10588372	Normalmente se solicita en un consulado de España en el país de residencia. Quienes ya están legalmente en España pueden, en algunos casos, solicitarlo desde España. El permiso se concede por un periodo inicial de varios años y puede renovarse; la pareja y los hijos pueden incluirse en la solicitud.
+eab70eba	Lo que deben decidir primero las empresas
+4599bd22	Cuando un empleado se traslada a España y sigue con nómina extranjera, la empresa asume cuestiones que no aparecen en el formulario del visado:
+aba4a10a	<b>Presencia fiscal.</b> Un empleado que trabaja desde España puede generar un establecimiento tributable para la empresa en España, según lo que haga y a quién pueda obligar.
+bfe6ff30	<b>Seguridad Social.</b> El lugar donde se cotiza depende de dónde se trabaja y de los convenios entre los países implicados.
+7fd4004b	<b>Derecho laboral.</b> Las normas españolas sobre jornada, vacaciones y despido pueden aplicarse a quien vive y trabaja en España.
+4c9a7fd4	<b>Los impuestos del propio empleado.</b> Quien pasa la mayor parte del año en España se convierte en residente fiscal. La <a href="beckham-law-spain.html">Ley Beckham</a> puede estar al alcance de algunos nómadas, con un plazo corto para solicitarla.
+58262ae6	Estos puntos deciden si el visado de nómada es la vía adecuada o si resulta más limpio un contrato de trabajo español. Nuestro abogado y un asesor fiscal revisan la estructura antes de presentar nada.
+1a21c2ae	Nuestro abogado revisa, firma y presenta la solicitud. Nosotros reunimos los documentos, reservamos las citas y seguimos los plazos de todo el hogar, y organizamos los <a href="settling-in-spain.html">trámites tras la llegada</a>. Usted recibe una sola factura. Vea las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>.
+0409b387	¿Un empleado en remoto quiere mudarse a España?
+36bdbf8c	Cuéntenos dónde trabaja la persona, desde qué país y con qué familia. Recomendamos la vía y volvemos con un plan con fechas y una tarifa fija para la empresa.
+9ae2f1df	Visado de nómada digital en España (DNV): guía para empresas y personal en remoto | Talent Spain Relocation
+89116e27	Cómo funciona el visado de nómada digital español para empleados en remoto y autónomos, cómo se compara con el permiso de profesional altamente cualificado y la Tarjeta Azul UE, y qué deben comprobar primero las empresas.
+54ec294a	Visado de nómada digital en España (DNV): guía para empresas y personal en remoto
+7838b804	Alquilar una vivienda en España: guía para empleados trasladados
+52707b9c	Encontrar vivienda es la parte del traslado que más preocupa, y es donde la empresa puede ayudar más. Esta guía explica cómo funciona el mercado de alquiler español para un recién llegado, qué puede pedir un propietario y qué conviene revisar antes de firmar.
+bf11a1b0	Cómo suele desarrollarse la búsqueda
+564aee28	<b>Primero, alojamiento temporal.</b> El empleado y su familia llegan y viven en un alquiler amueblado de corta duración durante las primeras semanas.
+ce01c615	<b>La búsqueda.</b> Visitas, en persona o por vídeo, en las zonas que encajan con el lugar de trabajo, el colegio y el presupuesto.
+273c36cc	<b>La oferta.</b> El propietario o la agencia pide documentos y una fianza, y se redacta el contrato.
+42dac762	<b>El contrato y la mudanza.</b> Se firma el contrato, se paga la fianza, los suministros se ponen a nombre del inquilino y se empadrona el domicilio en el ayuntamiento.
+52213bcc	Dónde buscan las personas
+33b84be4	<b>Los portales nacionales</b> como <a href="https://www.idealista.com" rel="noopener">Idealista</a>, <a href="https://www.fotocasa.es" rel="noopener">Fotocasa</a> y <a href="https://www.pisos.com" rel="noopener">Pisos.com</a>, además de <a href="https://www.habitaclia.com" rel="noopener">Habitaclia</a> en Cataluña. Las buenas viviendas suelen desaparecer en pocos días, así que hay que decidir rápido.
+db4af16e	<b>Las plataformas de media estancia</b> como <a href="https://www.spotahome.com" rel="noopener">Spotahome</a> y <a href="https://housinganywhere.com" rel="noopener">HousingAnywhere</a>, útiles para los primeros meses, antes de que la familia sepa dónde quiere vivir.
+bdaa2ff9	<b>Agentes locales</b>, que conocen los barrios y a los propietarios, y un servicio de búsqueda de vivienda pagado por la empresa.
+a84aac5f	Los enlaces de esta página llevan directamente a los portales.
+8999431f	Qué puede pedir un propietario
+70cc1043	Esté preparado para mostrar pasaporte o documento de identidad, el contrato de trabajo firmado o nóminas recientes y, para algunos propietarios, un aval. Un recién llegado puede firmar un contrato de alquiler antes de tener número fiscal español o tarjeta de residencia, por lo que la falta de NIE no es un motivo legal para que el propietario lo rechace.
+ced4be97	Fianza, garantías y honorarios de agencia
+6dc386bf	La fianza legal (<i>fianza</i>) de un contrato de larga duración estándar es de una mensualidad de renta.
+69323238	Cualquier garantía adicional, como un aval bancario o un fiador, está limitada a dos mensualidades más en contratos de hasta cinco años.
+2a65032c	Desde la ley de vivienda de 2023, el propietario paga los honorarios de la agencia en los alquileres de vivienda de larga duración. Si una agencia pide al inquilino que los pague, indíquelo y consúltenos antes de pagar.
+437b53d9	Un contrato de larga duración con un propietario particular tiene una duración mínima de varios años, y las subidas anuales de renta están limitadas por ley.
+44d9f700	Los topes de renta y otras normas locales varían según la región. Por ejemplo, Cataluña y el País Vasco tienen límites de renta en vigor, mientras que muchas regiones no, así que compruebe la situación del inmueble. Nuestras guías por ciudad cubren <a href="relocate-to-barcelona.html">Barcelona</a>, <a href="relocate-to-madrid.html">Madrid</a>, <a href="relocate-to-mallorca.html">Mallorca</a> y <a href="relocate-to-alicante.html">Alicante</a>.
+23b169f1	Comprobar que el contrato permitirá el empadronamiento
+0503c472	Todo nuevo residente empadrona su domicilio en el ayuntamiento (<i>empadronamiento</i>), y el contrato de alquiler es la prueba habitual. Los alquileres vacacionales y algunos contratos de temporada o de habitación pueden no valer, y algunos propietarios no permiten que el inquilino se empadrone. Pregunte antes de firmar, porque el certificado hace falta para la tarjeta de residencia, las plazas escolares y otros trámites. Vea la <a href="settling-in-spain.html">guía de instalación</a>.
+f21dfdbf	Cómo evitar estafas
+cd56831e	No pague fianza ni reserva antes de haber visto la vivienda, o un recorrido en vídeo, y un borrador de contrato.
+98379b70	Compruebe que quien ofrece la vivienda es el propietario o un agente registrado.
+07420d2e	Desconfíe de precios muy inferiores a los de la zona, de propietarios que dicen estar en el extranjero y de peticiones de pago por transferencia a una cuenta personal.
+19f55813	Cómo ayudamos
+1f1fd58f	Nuestro equipo coordina el alojamiento temporal y la búsqueda, y nuestro abogado revisa el contrato antes de la firma. El coste del apoyo en la búsqueda de vivienda se presupuesta en su plan, junto a las <a href="employee-relocation-cost-spain.html">tarifas fijas de relocation</a>.
+42d05d24	¿Traslada a una familia a España?
+1d2197d2	Indíquenos la ciudad, la fecha de inicio y la composición del hogar. Respondemos con un plan que incluye la vivienda, la revisión del contrato y los trámites que dependen de él.
+89943b49	Esta guía es información general y no asesoramiento jurídico. El derecho de arrendamientos es nacional, con normas regionales añadidas, y cambia. Comprobamos la situación vigente y el contrato en su caso.
+a6f5412e	Alquilar una vivienda en España: guía para empleados trasladados y familias | Talent Spain Relocation
+3a955d1d	Cómo funciona el alquiler en España para un empleado trasladado: dónde buscar, qué piden los propietarios, normas sobre fianza y honorarios de agencia, y por qué el contrato importa para el empadronamiento.
+7ff38166	Alquilar una vivienda en España: guía para empleados trasladados y familias
+7ecc24a6	Traslado de un empleado a Barcelona
+46646880	Barcelona atrae a profesionales internacionales de tecnología, ciencias de la vida, diseño, finanzas y movilidad. También es uno de los mercados de alquiler más tensos de España, con sus propias normas y una lengua oficial adicional. Esto es lo que una empresa debe prever.
+fbd5cc3a	Por qué contratan las empresas en Barcelona
+bd034870	La ciudad cuenta con una gran plantilla internacional, vuelos directos a toda Europa desde el aeropuerto de El Prat y una cultura empresarial donde el inglés es habitual. El catalán y el castellano son lenguas oficiales, y las familias que se instalan varios años suelen beneficiarse de aprender ambas.
+93836630	Dónde vive la gente
+f7c8f0bc	<b>El Eixample, Gràcia y el Poblenou</b> encajan con solteros y parejas que quieren ir andando al trabajo.
+283b9fc2	<b>Sarrià-Sant Gervasi y Les Corts</b> gustan a las familias que quieren estar cerca del centro y de los colegios.
+f030a639	<b>Sant Cugat del Vallès, Castelldefels y las localidades de la costa</b> encajan con familias que quieren una casa con jardín y aceptan desplazarse en tren o en coche.
+1308e61f	Alquilar en Barcelona
+f18631fa	Barcelona está declarada zona de mercado tensionado, por lo que las rentas de los nuevos contratos están limitadas por un índice oficial de referencia. La oferta es escasa y los propietarios suelen pedir un aval y varias nóminas. Las fianzas de los contratos catalanes se depositan en el organismo regional de vivienda. Los alquileres turísticos están muy controlados, así que un piso de estilo vacacional no es una base segura para una familia. Lea nuestra <a href="renting-a-home-in-spain.html">guía para alquilar vivienda en España</a> antes de firmar.
+e29c0b29	Trámites en Barcelona
+ded7519d	El empadronamiento se hace en el Ajuntament, y las citas para la tarjeta de residencia y el número fiscal pueden ser difíciles de conseguir en una gran ciudad. Reservamos con antelación y planificamos el orden de los pasos. La lista completa está en la <a href="settling-in-spain.html">guía de instalación</a>.
+4f2f3d0b	Permisos e impuestos de la contratación
+e0511516	La vía depende de la persona, del puesto y de la estructura de la empresa. Vea la <a href="work-permits-spain.html">guía de permisos de trabajo</a>, el <a href="digital-nomad-visa-spain.html">visado de nómada digital</a> para personal en remoto y la <a href="beckham-law-spain.html">Ley Beckham</a> para recién llegados que cumplan los requisitos.
+c9f0f225	Cómo trabajamos los traslados a Barcelona
+15db74a7	Apoyamos traslados en toda España desde nuestra base en Elche, con coordinación remota, nuestro abogado en cada presentación y colaboradores locales para visitas y citas. Nuestras <a href="employee-relocation-cost-spain.html">tarifas son públicas</a> y usted recibe una sola factura.
+79b1469c	¿Traslada a alguien a Barcelona?
+58d85910	Trasladarse a Barcelona: servicios de relocation de empleados para empresas | Talent Spain Relocation
+b8c6eed5	Traslado de un empleado a Barcelona: dónde vive la gente, cómo funciona el alquiler en zona de mercado tensionado, trámites en el Ajuntament y qué deben prever las empresas.
+3246053c	Trasladarse a Barcelona: servicios de relocation de empleados para empresas
+f36d8bd3	Traslado de un empleado a Madrid
+41be893d	Madrid es donde muchas empresas sitúan su sede en España, y ofrece la mayor variedad de empleos, colegios y vuelos, y un mercado de alquiler rápido y caro.
+21443a81	Por qué contratan las empresas en Madrid
+623864a2	La capital alberga sedes centrales, consultoras, empresas financieras, tecnológicas y embajadas. El aeropuerto de Barajas tiene vuelos directos a la mayor parte de Europa y Norteamérica, y el metro y Cercanías permiten vivir bien lejos del centro.
+d7168373	<b>Chamberí, Salamanca, Retiro y Chamartín</b> son zonas céntricas y peatonales que encajan con solteros y parejas.
+ed75d85b	<b>Pozuelo de Alarcón, Majadahonda, Las Rozas y Alcobendas</b> son zonas residenciales al norte y al oeste donde muchas familias eligen vivir, cerca de colegios internacionales y parques empresariales.
+4b510047	<b>Moncloa y Arganzuela</b> están entre el centro y la circunvalación, con buenas conexiones de transporte.
+c51faa0b	Alquilar en Madrid
+06b7c13d	Madrid es uno de los mercados de alquiler más caros de España y casi no hay viviendas vacías. Los buenos pisos se alquilan en pocos días, así que el empleado necesita los documentos listos antes de la visita y decidir en horas. Los propietarios pueden pedir un aval, y a veces las agencias intentan cobrar al inquilino unos honorarios que la ley atribuye al propietario. Nuestra <a href="renting-a-home-in-spain.html">guía para alquilar vivienda en España</a> expone las normas, y revisamos el contrato antes de la firma.
+657c27aa	Trámites en Madrid
+9bab7dcb	El empadronamiento se hace en el municipio donde vive la persona, lo que importa cuando una familia vive en un municipio de la periferia y no en la propia ciudad. La tarjeta de residencia y el número fiscal requieren citas que reservamos y seguimos. Vea la <a href="settling-in-spain.html">guía de instalación</a>.
+e7153bee	La <a href="work-permits-spain.html">guía de permisos de trabajo</a> compara el permiso de profesional altamente cualificado, la Tarjeta Azul UE y el traslado intraempresarial. Los recién llegados que cumplan los requisitos pueden estudiar la <a href="beckham-law-spain.html">Ley Beckham</a>, y el personal en remoto con nómina extranjera puede leer sobre el <a href="digital-nomad-visa-spain.html">visado de nómada digital</a>.
+4c8f8d36	Cómo trabajamos los traslados a Madrid
+95ef9016	Gestionamos los traslados a Madrid en remoto desde nuestra base en Elche, con nuestro abogado en cada presentación y colaboradores locales para visitas y citas. Vea las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a> para un hogar.
+c33382ed	¿Traslada a alguien a Madrid?
+ad4593a2	Trasladarse a Madrid: servicios de relocation de empleados para empresas | Talent Spain Relocation
+b5a309b1	Traslado de un empleado a Madrid: las zonas y municipios que eligen las familias, cómo funciona el mercado de alquiler, trámites en el ayuntamiento y qué deben prever las empresas.
+a878f4ba	Trasladarse a Madrid: servicios de relocation de empleados para empresas
+eb1c2a4a	Traslado de un empleado a Mallorca
+920c73cb	Mallorca atrae a profesionales de hostelería, náutica, inmobiliaria y tecnología, a trabajadores en remoto y a familias que quieren vida de isla con un aeropuerto internacional. También es un mercado donde escasean las viviendas de larga duración, por lo que la vivienda exige la mayor planificación.
+efc45e54	Por qué trasladarse a Mallorca
+ff2f6a8a	Palma tiene vuelos todo el año a toda Europa, una gran comunidad internacional y una variedad de colegios internacionales. Muchas empresas contratan aquí para puestos de turismo, hostelería, náutica e inmobiliaria, y para directivos que prefieren una base en la isla. El catalán es lengua oficial en las Islas Baleares junto con el castellano.
+192cd0f6	<b>Palma</b> (el casco antiguo, Santa Catalina, Portixol y Son Armadams) encaja con solteros, parejas y familias que quieren moverse a pie y en bici.
+bd03c97f	<b>Calvià, Santa Ponça y el suroeste</b> tienen una gran comunidad internacional y gustan a las familias.
+9c006dcb	<b>El norte y los pueblos del interior</b> ofrecen casas y tranquilidad, con trayectos más largos a colegios y trabajo.
+a99ca098	Alquilar en Mallorca: la parte que exige planificación
+1a13d8f9	Las viviendas de larga duración escasean porque los propietarios ganan más con los alquileres vacacionales, y los precios en las Islas Baleares están entre los más altos de España. La trampa principal es el contrato de temporada. Un arrendamiento de temporada no es, en derecho, un arrendamiento de vivienda: ofrece mucha menos protección que uno de larga duración y puede no permitir el empadronamiento. Exija un contrato de arrendamiento de vivienda de larga duración si la familia se queda. En el momento de redactar esto, el Gobierno balear no había declarado ninguna zona de mercado tensionado, por lo que los límites de renta que rigen en Cataluña no se aplican aquí. Comprobamos la situación vigente para cada vivienda. Lea nuestra <a href="renting-a-home-in-spain.html">guía de alquiler</a>.
+46385548	Trámites en Baleares
+3ba69f9c	El empadronamiento se hace en el ayuntamiento del municipio donde vive la persona. Las citas para la tarjeta de residencia y el número fiscal se reservan en las oficinas estatales, y las pedimos lo antes que permite el expediente. Vea la <a href="settling-in-spain.html">guía de instalación</a>.
+259af6da	Quienes trabajan en remoto y eligen Mallorca suelen mirar el <a href="digital-nomad-visa-spain.html">visado de nómada digital</a>. El personal contratado por una empresa española usa las vías de la <a href="work-permits-spain.html">guía de permisos de trabajo</a>, y los recién llegados que cumplan los requisitos pueden considerar la <a href="beckham-law-spain.html">Ley Beckham</a>.
+e36f1c8b	Cómo trabajamos los traslados a Mallorca
+f73b4d65	Coordinamos en remoto desde nuestra base en Elche, con nuestro abogado en cada presentación y colaboradores locales para las visitas. Como la búsqueda de vivienda es aquí lo que más tarda, la empezamos en cuanto se firma la oferta. Vea nuestras <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>.
+dff6e52e	¿Traslada a alguien a Mallorca?
+0a61f160	Trasladarse a Mallorca: servicios de relocation de empleados para empresas | Talent Spain Relocation
+23bb87bb	Traslado de un empleado a Mallorca: dónde vive la gente, por qué escasean los alquileres de larga duración, la trampa del contrato de temporada, trámites en Baleares y qué deben prever las empresas.
+84eaa85e	Trasladarse a Mallorca: servicios de relocation de empleados para empresas
+f498fd90	Traslado de un empleado a Alicante y Elche
+16c4a6a6	Alicante y Elche son donde está nuestro equipo. La zona cuenta con un aeropuerto internacional, una gran comunidad europea, la Oficina de Propiedad Intelectual de la UE y un coste de vida inferior al de Madrid o Barcelona, lo que la convierte en una opción práctica para las empresas.
+22f44039	Por qué contratan las empresas en Alicante
+bdc7493d	El aeropuerto de Alicante-Elche tiene vuelos directos a Reino Unido, Alemania, Francia y los países nórdicos. La Oficina de Propiedad Intelectual de la UE tiene su sede en la ciudad, y una gran comunidad europea vive en la costa desde hace años. El valenciano y el castellano son lenguas oficiales. Valencia, Murcia y el corredor mediterráneo están al alcance en tren o por carretera.
+5de6ad92	<b>El centro de Alicante y la Playa de San Juan</b> encajan con quienes quieren vida de ciudad junto al mar.
+35f8c3c6	<b>Elche</b> ofrece una ciudad española más económica, una universidad y un trayecto corto hasta el aeropuerto y las playas.
+6b926712	<b>Santa Pola, La Vila Joiosa y el norte de la Costa Blanca</b> gustan a las familias que quieren una casa cerca de la costa.
+8107c006	Alquilar en Alicante y Elche
+e4788235	Las rentas suelen ser más bajas que en Madrid, Barcelona o Baleares, pero los buenos alquileres de larga duración cerca de la costa escasean más en verano, cuando los propietarios prefieren los alquileres vacacionales. Un recién llegado puede firmar un contrato de larga duración sin NIE. Compruebe que el contrato permite el empadronamiento. Vea nuestra <a href="renting-a-home-in-spain.html">guía de alquiler</a>.
+7b327ff3	Trámites en la Comunitat Valenciana
+48fffa33	El empadronamiento se hace en el ayuntamiento, y la tarjeta de residencia y el número fiscal requieren citas que reservamos y seguimos. Como estamos en Elche, podemos encargarnos de las gestiones locales en persona. Vea la <a href="settling-in-spain.html">guía de instalación</a>.
+27f05e9e	La <a href="work-permits-spain.html">guía de permisos de trabajo</a> compara las vías para contrataciones con una empresa española. El <a href="digital-nomad-visa-spain.html">visado de nómada digital</a> encaja con el personal en remoto con nómina extranjera, y los recién llegados que cumplan los requisitos pueden estudiar la <a href="beckham-law-spain.html">Ley Beckham</a>.
+c520280e	Cómo trabajamos los traslados a Alicante
+add2cc43	Es nuestro mercado de origen, así que gestionamos visitas, citas y visitas a colegios en la zona, con nuestro abogado en cada presentación. Vea las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>. También apoyamos traslados a cualquier punto de España.
+14751e53	¿Traslada a alguien a Alicante o Elche?
+6c699220	Trasladarse a Alicante y Elche: servicios de relocation de empleados | Talent Spain Relocation
+595a000d	Traslado de un empleado a Alicante, Elche o la Costa Blanca: conexiones aéreas, dónde vive la gente, alquiler, trámites en la Comunitat Valenciana y qué deben prever las empresas.
+bc5f6d38	Trasladarse a Alicante y Elche: servicios de relocation de empleados
+ed60580d	Abrir una cuenta bancaria en España como nuevo empleado
+f0b1ec8b	Una cuenta bancaria española hace falta para la nómina, el alquiler, los suministros y casi todo lo demás, y es una de las primeras preguntas de un nuevo empleado. Esta guía explica los dos tipos de cuenta, qué piden los bancos y cómo evitar retrasos.
+cc3d9612	Cuentas de residente y de no residente
+d96063b3	Los bancos españoles ofrecen dos tipos de cuenta. La cuenta de residente es para quienes viven en España y suele ser el mejor producto. La cuenta de no residente es más fácil de abrir cuando alguien acaba de llegar o aún no ha terminado los trámites, pero suele llevar una comisión anual y menos servicios. Muchos bancos convierten la cuenta de no residente en cuenta de residente cuando la persona tiene su NIE o su tarjeta de residencia, por lo que no siempre hace falta un IBAN nuevo.
+0ffc50d8	Qué suelen pedir los bancos
+99cd98f0	Un pasaporte en vigor o, para ciudadanos de la UE, un documento nacional de identidad
+8ff2fed6	El NIE (número de identidad de extranjero). Las cuentas de residente casi siempre lo exigen. Algunos bancos abren una cuenta de no residente solo con el pasaporte y piden el NIE poco después.
+0225a824	Un justificante de domicilio, como el certificado de <i>empadronamiento</i>, un contrato de alquiler o una factura reciente de suministros
+dd237fad	Un justificante de empleo, como el contrato o nóminas recientes
+0c0df28e	Para una cuenta de no residente, algunos bancos piden además un justificante del domicilio en el extranjero o un certificado de no residencia
+e75f286b	Los requisitos varían de un banco a otro e incluso entre sucursales, por lo que los confirmamos antes de la cita.
+6a0abce2	Por qué importa el orden de los pasos
+182d17f5	Normalmente primero va el NIE, segundo el empadronamiento y tercero la cuenta, porque el banco quiere los tres. Después la nómina necesita el IBAN, y el alta de la empresa en la Seguridad Social española necesita el número de la persona. Si un paso se retrasa, la primera nómina se retrasa. Ponemos los pasos en el seguimiento con una fecha para cada uno. Vea la <a href="settling-in-spain.html">guía de instalación</a> para el orden completo.
+839dab3f	Comisiones y qué comparar
+fbffbbce	<b>Comisiones de cuenta.</b> Las cuentas de no residente suelen tener una comisión anual, mientras que las de residente con frecuencia son gratuitas, sobre todo online.
+39d9b76c	<b>Cambio de divisas.</b> Los bancos españoles suelen usar su propio tipo de cambio con un margen. Para transferencias grandes desde el país de origen, compare el tipo antes de enviar.
+d7d46d23	<b>Tarjetas y banca digital.</b> Compruebe que la tarjeta funciona en el extranjero y que la aplicación está en inglés si el empleado lo desea.
+09124959	<b>Cuentas conjuntas.</b> La pareja puede necesitar estar presente o tener su propio NIE para añadirse.
+5f93f5c9	Antes de la llegada
+4c2179a7	Mucha gente conserva su cuenta de origen y añade una cuenta multidivisa para cubrir las primeras semanas. El banco de origen también puede emitir una carta de referencia que ayude ante un propietario o un banco español. Los propietarios a veces piden una cuenta española para el alquiler, así que conviene planificar juntas la <a href="renting-a-home-in-spain.html">búsqueda de vivienda</a> y la cuenta bancaria.
+baed3e8e	Qué deben hacer las empresas
+df39f7d7	Indicar al empleado en el paquete de la oferta que la nómina necesita una cuenta española y cuándo se paga por primera vez.
+7186e34d	Acordar una alternativa para la primera nómina si la cuenta no está lista.
+7d32b3ab	Dar al empleado una carta o copia del contrato que el banco acepte como justificante de empleo.
+bb8577fd	Reservamos y acudimos a las citas bancarias, comprobamos los documentos con la lista de ese banco y mantenemos los pasos en orden en el seguimiento. Forma parte de la coordinación incluida en las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>.
+f0dc0442	¿Traslada un equipo a España?
+d02198a5	Cuéntenos quién se traslada y cuándo. Volvemos con un plan con fechas que coloca la cuenta bancaria en el lugar adecuado.
+593795de	Esta guía es información general y no asesoramiento financiero ni jurídico. Cada banco fija sus propias normas, que cambian. Confirmamos los requisitos vigentes antes de la cita.
+27c52e5f	Abrir una cuenta bancaria en España como nuevo empleado | Talent Spain Relocation
+ee49ad03	Cómo abre un empleado trasladado una cuenta bancaria española: cuentas de residente y no residente, cuándo hace falta el NIE, documentos, comisiones y lo que necesita la nómina de la empresa.
+295a37e1	Colegios en España para familias trasladadas
+fe999688	Para muchas familias, el colegio decide la ciudad, el barrio y la fecha del traslado. Esta guía explica cómo funciona la escolarización en España, en qué se diferencian las opciones y qué conviene empezar pronto.
+7f5f3815	Cómo funciona el sistema
+dc3be955	La escolarización es obligatoria de los seis a los dieciséis años, y el curso va de septiembre a junio. Los niños empiezan primaria el año en que cumplen seis, y muchos empiezan antes en educación infantil. Tras la etapa obligatoria, los adolescentes siguen con el <i>Bachillerato</i> para la universidad o con formación profesional. Cada comunidad fija su propio calendario, normas y proceso de admisión.
+7d053f71	Los cuatro tipos de colegio
+a1fa2777	Tipo
+20b4f77b	Coste
+7dadd2a4	Conviene saber
+5dce7044	Pública (<i>pública</i>)
+63cca946	Gratuita, salvo libros y actividades
+998372d0	Enseñanza en castellano y en la lengua autonómica. Las plazas dependen de dónde se viva.
+b57658c5	Concertada (<i>concertada</i>)
+e17e0e6c	Subvencionada, con cuotas moderadas
+acc406ce	A menudo gestionada por entidades religiosas o fundaciones. El mismo currículo nacional que los colegios públicos.
+cb602f3d	Privada (<i>privada</i>)
+0e677e54	Cuotas fijadas por el colegio
+2f4ba9bf	Proceso de solicitud propio; las listas de espera son habituales.
+8189ecf6	Internacional
+d1fa3ac0	Cuotas más altas
+434f2e2b	Un currículo extranjero o internacional, como el británico o el IB. Sobre todo en Madrid, Barcelona, Baleares y las costas.
+420fc215	Las cuotas varían mucho, desde unos pocos miles de euros al año hasta bastante más de diez mil en los colegios internacionales. Pregunte a cada colegio sus cuotas actuales y qué incluyen.
+898fdaa0	¿Pública o internacional?
+62852664	Las familias que piensan quedarse años, y las que tienen hijos pequeños, suelen elegir un colegio público o concertado, porque los niños aprenden pronto el idioma y se integran en la comunidad local. Las familias con un destino corto, o con adolescentes en un curso de exámenes, suelen elegir un colegio internacional por la continuidad del currículo. La empresa puede ayudar sobre todo acordando pronto si las cuotas escolares forman parte del paquete.
+009e5650	Cómo funciona la matrícula
+f781d9e7	Las plazas en colegios públicos y concertados las asigna la administración educativa autonómica, normalmente mediante una solicitud online en primavera para el septiembre siguiente.
+4fd21a74	Las plazas para familias que llegan a mitad de curso dependen de lo que esté libre, y la administración puede asignar un colegio en lugar de que la familia lo elija.
+ab36f3d8	Los colegios privados e internacionales gestionan sus propias solicitudes, a menudo con entrevista o evaluación, y los más solicitados tienen listas de espera.
+a8edcd44	El empadronamiento suele hacer falta para acreditar dónde vive la familia, por lo que la búsqueda de vivienda y la de colegio dependen la una de la otra.
+b564999c	Documentos que preparar
+0ffdd0a9	Pasaporte o documento de identidad de cada hijo y progenitor, y el NIE si ya existe
+1effd4cb	Boletines de notas anteriores y cartilla de vacunación
+92f9d0f4	El certificado de empadronamiento o el contrato de alquiler
+a632349b	Para los alumnos mayores, los certificados extranjeros pueden tener que homologarse, así que pregunte pronto al colegio qué documentos necesita y si deben apostillarse y traducirse
+8411b2b4	Un niño que no habla español
+4f73bff6	Los niños que no hablan español suelen empezar en la clase ordinaria, con apoyo lingüístico si la comunidad lo ofrece. La mayoría adquiere un español funcional en pocos meses, y la lengua autonómica añade una segunda en Cataluña, Baleares y la Comunitat Valenciana. Para los mayores, un colegio con refuerzo de idioma, o clases particulares en paralelo, facilita el primer año.
+bd0da362	Dónde buscar
+b7d40430	Nuestras guías por ciudad dan el panorama escolar de <a href="relocate-to-barcelona.html">Barcelona</a>, <a href="relocate-to-madrid.html">Madrid</a>, <a href="relocate-to-mallorca.html">Mallorca</a> y <a href="relocate-to-alicante.html">Alicante</a>. Elija el colegio antes que la vivienda, porque las zonas de influencia y los desplazamientos deciden dónde debe vivir la familia.
+245d0a42	Mapeamos las opciones según las edades y el presupuesto de la familia, reservamos visitas, preparamos los documentos y ponemos cada plazo escolar en el mismo seguimiento que los visados. La búsqueda de colegio se presupuesta en el plan, junto con las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>.
+c5d797fb	¿Se traslada con hijos?
+607a1d1f	Indíquenos las edades de los niños, la ciudad y la fecha de inicio. Volvemos con un calendario escolar que encaja con el plan de visado y vivienda.
+05e2b8ae	Esta guía es información general. Las normas de admisión, los calendarios y las cuotas varían según la comunidad y el colegio y cambian cada año. Comprobamos la situación vigente en su caso.
+b1e96ac2	Colegios en España para familias expatriadas: públicos, concertados e internacionales | Talent Spain Relocation
+46da2bd5	Cómo funciona la escolarización para una familia trasladada a España: colegios públicos, concertados e internacionales, matrícula por comunidad, apoyo lingüístico, documentos y plazos.
+b56a9841	Colegios en España para familias expatriadas: públicos, concertados e internacionales
+f7a4cef1	Sanidad en España para empleados trasladados y sus familias
+d82f815e	Un nuevo empleado y su familia necesitan saber cómo ver a un médico desde la primera semana. Esta guía explica cómo funciona la sanidad pública para los empleados, cuándo conviene un seguro privado y los pasos para registrarse.
+ee0cd1a1	Cómo funciona la sanidad pública
+7fb24bee	El sistema sanitario público español se financia con impuestos y cotizaciones a la Seguridad Social. Un empleado dado de alta en la Seguridad Social española que cotiza está cubierto, y su cónyuge e hijos a cargo lo están a través de él. Cada persona del hogar tiene luego su propia tarjeta sanitaria, la <i>tarjeta sanitaria individual</i>, emitida por el servicio de salud autonómico.
+22d236ca	Quién está cubierto y desde cuándo
+6d936f96	Cobertura pública
+3a3e520c	Empleado de una empresa española
+d234929b	Sí, una vez dado de alta en la Seguridad Social
+1b4734b5	Pareja e hijos de ese empleado
+67457cd2	Sí, como beneficiarios, con sus propias tarjetas
+ad5c098e	Empleado que sigue con nómina extranjera
+667d8ab0	Depende de la vía y de dónde se cotice a la Seguridad Social, así que conviene comprobarlo antes de llegar
+3a7527e5	Quien aún no cotiza
+617a7baf	Normalmente necesita un seguro privado hasta tener derecho
+0cc86693	Los pasos para obtener la tarjeta sanitaria
+9b31252e	<b>Número de Seguridad Social y alta.</b> Para un empleado de una empresa española, la empresa da de alta a la persona en la Seguridad Social.
+455b848a	<b>Justificante del derecho.</b> El Instituto Nacional de la Seguridad Social (INSS) reconoce el derecho a la cobertura. Los beneficiarios se vinculan al empleado.
+6a150218	<b>Empadronamiento.</b> Normalmente se exige el certificado de empadronamiento del ayuntamiento.
+dd2743c9	<b>El centro de salud.</b> Lleve el pasaporte, el NIE, el justificante del derecho y el empadronamiento al <i>centro de salud</i> local para recibir la tarjeta y un médico de familia.
+3e100446	Acudir al centro de salud antes de que exista el justificante del derecho es la causa de retraso más común, por lo que el orden importa. Los procedimientos varían según la comunidad. Vea la <a href="settling-in-spain.html">guía de instalación</a> para saber cómo encajan los trámites.
+5c87f567	Cómo se usa el sistema en el día a día
+c71f5504	El médico de familia, o el pediatra en el caso de los niños, es el primer contacto y deriva a los especialistas. Muchas familias mantienen además un seguro privado para esperas más cortas, médicos que hablen inglés, atención dental y las primeras semanas antes de que llegue la tarjeta.
+deaee69b	Cuándo hace falta un seguro privado
+475877aa	Para el periodo entre la llegada y la primera tarjeta sanitaria
+9f67b928	Para empleados en una vía donde no se aplica la cobertura pública, como un trabajador en remoto con nómina extranjera
+fc47e706	Cuando el visado o permiso exige cobertura privada, como ocurre en algunas vías
+b4d15648	Como complemento para un acceso más rápido, mayor elección de médicos y cobertura dental o de salud mental
+0b63fdb9	Las primas dependen de la edad, el plan y la aseguradora, y pueden ir desde decenas de euros hasta un par de cientos por persona al mes. Las empresas suelen incluir un seguro privado en el paquete durante el primer año.
+304f4e3d	Dar de alta pronto al empleado en la Seguridad Social, porque todos los demás pasos dependen de ello.
+166134fd	Decidir si se ofrece un seguro privado al empleado y su familia, y desde qué fecha.
+1a7fbb7d	Indicar al empleado qué documentos llevar a la cita en el centro de salud.
+0c97dd90	Comprobamos qué cobertura se aplica a la vía, ponemos los pasos en orden en el seguimiento y reservamos las primeras citas. Para el personal en remoto, vea la <a href="digital-nomad-visa-spain.html">guía del visado de nómada digital</a>, y para las tarifas, los <a href="employee-relocation-cost-spain.html">precios publicados</a>.
+ba6ba44c	Cuéntenos quién se traslada y desde dónde. Volvemos con un plan que incluye la cobertura sanitaria de todo el hogar.
+55da1895	Esta guía es información general y no asesoramiento médico, de seguros ni jurídico. Las normas y procedimientos de la sanidad pública varían según la comunidad y la vía, y cambian.
+a4f8d570	Sanidad en España para empleados trasladados y sus familias | Talent Spain Relocation
+d795f908	Cómo acceden a la sanidad en España un empleado trasladado y su familia: cobertura pública a través de la Seguridad Social, la tarjeta sanitaria, cuándo hace falta un seguro privado y qué hacer primero.
+01a0faf7	Conducir en España: canjear un permiso de conducir extranjero
+1c0d016f	Los nuevos empleados suelen llegar con coche o piensan comprarlo, y luego descubren un plazo para su permiso. Esta guía explica la regla de los seis meses, quién puede canjear su permiso sin exámenes y qué hacer antes del plazo.
+99c87e97	La versión corta
+8e7156f8	Un permiso expedido en la UE o el EEE sigue siendo válido en España mientras lo sea en el país que lo expidió.
+62e05425	Un permiso de fuera de la UE o del EEE suele poder usarse durante los seis primeros meses desde que la persona pasa a residir en España. Pasado ese plazo, hay que canjearlo por uno español u obtener el permiso español aprobando los exámenes.
+eecda092	Si el canje exige exámenes depende de si España tiene un convenio con el país que expidió el permiso.
+7204c1d3	Cuándo empiezan los seis meses
+8674e469	El plazo corre desde la fecha en que la persona pasa a residir normalmente en España, no desde la primera visita. El tiempo pasado en España como visitante antes del traslado no cuenta, así que la fecha a seguir es el inicio de la residencia. Conducir pasado el plazo sin un permiso válido puede acarrear una multa, con cifras de en torno a 500 € citadas habitualmente, y puede afectar al seguro.
+87a837e2	Según el país de expedición
+62df18ef	Permiso de
+56abc507	Qué ocurre
+99297b8d	UE o EEE
+79796da4	Válido mientras esté vigente. Las renovaciones siguen las normas españolas cuando la persona ya es residente.
+d2ef7101	España y el Reino Unido tienen un acuerdo de canje, por lo que el permiso puede canjearse sin exámenes de conducir dentro de los seis meses.
+f3f7d03c	No hay convenio de canje con los estados de EE. UU. Conduzca con el permiso estadounidense y un permiso internacional de conducir durante los seis primeros meses, y luego apruebe los exámenes teórico y práctico españoles.
+42dbc9a2	Australia, Nueva Zelanda, Canadá
+cf2988de	Depende del país y, en algunos casos, del estado o la provincia. Consulte la lista de convenios antes de dar por hecho un canje.
+0a330e4b	La Dirección General de Tráfico (DGT) mantiene la lista oficial de países con convenio, y cambia.
+013b1d17	Qué suele exigir un canje
+a9bca909	El permiso original, válido y en vigor
+49508e0e	Un justificante de identidad y residencia, con el certificado de empadronamiento
+fd88d20f	Un certificado médico de aptitud para conducir, expedido por un centro autorizado
+ab246d60	Una declaración de que el permiso no se obtuvo siendo residente en España y, en algunos casos, una traducción
+0d79dc97	Una foto de carnet y la tasa, con cita previa en la oficina de tráfico
+2f3a3b76	El permiso queda retenido durante el canje, así que pregunte en la oficina si la persona puede seguir conduciendo mientras tanto.
+a26222d3	Coches y seguro
+855bfd3e	Un vehículo traído del extranjero necesita matrícula española y cobertura si se queda, y el seguro de coche español es obligatorio. Comprar un coche es más sencillo cuando ya existen el NIE y el empadronamiento, así que vea la <a href="settling-in-spain.html">guía de instalación</a> y la <a href="opening-a-bank-account-in-spain.html">guía de la cuenta bancaria</a> para el orden.
+56f4a880	Decir a los nuevos empleados la fecha en que terminan los seis meses y añadirla al plan.
+88e6a88d	Para el personal de EE. UU. y otros países sin convenio, prever tiempo y presupuesto para los exámenes de conducir.
+15eb2330	Si un coche de empresa forma parte del paquete, comprobar el seguro y quién tiene el permiso antes del primer trayecto.
+17fd776a	¿Planea un traslado a España?
+ad313614	Cuéntenos quién se traslada y desde dónde. Ponemos el plazo del permiso en el mismo seguimiento que el visado, los trámites y las fechas escolares.
+6a4a1b82	Esta guía es información general y no asesoramiento jurídico. Las normas de canje dependen del país de expedición y cambian, así que confirme la situación vigente con la autoridad de tráfico o con nosotros antes del plazo.
+ffcd834e	Conducir en España: canjear un permiso de conducir extranjero | Talent Spain Relocation
+b9a7e271	Cuánto tiempo puede conducir un nuevo residente con un permiso extranjero en España, qué permisos se canjean sin exámenes, la situación de Reino Unido y EE. UU. y el plazo de seis meses.
+7b6ff438	Impuestos para empleados que se trasladan a España
+21119f3c	Un empleado que se traslada a España necesita saber cuándo pasa a ser residente fiscal español, qué retiene la empresa y qué modelos debe presentar. Esta guía da el esquema, para que las cuestiones fiscales se planteen antes del traslado y no después.
+e24b39ac	Cuándo se pasa a ser residente fiscal
+4ee061c2	Una persona se considera en general residente fiscal en España cuando se cumple cualquiera de estos supuestos en un año natural:
+1c5c60a1	Pasa más de 183 días en España.
+3119959a	España es la base principal de su trabajo, actividad o intereses económicos.
+e6619a12	Su cónyuge e hijos menores dependientes residen habitualmente en España. Es una presunción que puede rebatirse.
+d5ee6386	La residencia fiscal es una cuestión distinta del estatus migratorio de la tarjeta de residencia, y una persona puede ser residente fiscal sin pretenderlo. Los residentes fiscales tributan en España por su renta mundial, mientras que los no residentes tributan solo por rentas de fuente española, a tipos distintos. Quien se traslada a mitad de año necesita asesoramiento sobre el reparto entre ambos regímenes.
+44837c4f	Impuesto sobre la renta y nómina
+c3ec4799	El impuesto sobre la renta de las personas físicas se llama <i>IRPF</i>. España aplica retención en origen: la empresa retiene el impuesto en cada nómina y lo ingresa en la Agencia Tributaria. Los tipos combinan una escala estatal y otra autonómica, por lo que el mismo salario produce una factura distinta según la comunidad. La empresa necesita, antes de la primera nómina, los datos fiscales y de Seguridad Social del empleado, su situación personal y familiar y su estatus de residencia correcto, para que la retención sea la adecuada desde el primer mes.
+41bb60b4	La declaración anual
+cc094016	Los residentes presentan una declaración anual del año natural anterior, normalmente entre abril y finales de junio.
+09d9d198	Un empleado cuya única renta es el salario puede no tener que declarar por debajo de cierto nivel de ingresos, pero el primer año en España, otras rentas, rentas del extranjero y algunas circunstancias personales pueden obligar a presentarla, así que conviene suponer que hace falta hasta que un asesor fiscal diga lo contrario.
+67321985	Las rentas del extranjero, como alquileres o ingresos de inversiones, se declaran en la declaración española y pueden compensarse con el impuesto pagado en el extranjero en virtud de un convenio fiscal.
+9e67f794	Activos en el extranjero
+537e4dd3	Los residentes fiscales con activos en el extranjero por encima de 50.000 € en una categoría, como cuentas bancarias, valores e inmuebles, deben presentar una declaración informativa (Modelo 720) entre el 1 de enero y el 31 de marzo del año siguiente. La presentación no conlleva impuesto a pagar, pero es obligatoria, y las criptomonedas en el extranjero tienen su propio modelo. Un recién llegado debería listar estos activos antes del primer cierre de año.
+e64291a3	La Ley Beckham
+b2ded0f1	Los recién llegados que cumplan los requisitos pueden solicitar el régimen especial que grava las rentas del trabajo españolas a un tipo fijo hasta un límite anual, en lugar de la escala ordinaria. El plazo de solicitud es corto y depende del historial fiscal reciente de la persona y de la vía por la que llega. Vea la <a href="beckham-law-spain.html">guía de la Ley Beckham</a>. Nuestro asesor fiscal confirma la elegibilidad antes de presentar nada.
+53290748	Otros impuestos que conviene conocer
+aba7eb7c	<b>El impuesto sobre bienes inmuebles (IBI)</b> y las tasas locales para quien es propietario de una vivienda.
+7f0021dd	<b>El impuesto sobre el patrimonio,</b> que se aplica en algunas comunidades al patrimonio neto por encima de un umbral que varía según la comunidad.
+b952e4b8	<b>Obligaciones en el país de origen.</b> Los ciudadanos de EE. UU., por ejemplo, siguen declarando en EE. UU., y otros pueden estar sujetos a normas de salida en su país.
+56967e12	Decidir antes de la oferta si la empresa o un asesor fiscal ayudará al empleado con la primera declaración.
+39ac4a0d	Decidir si en el paquete se aplica una igualación fiscal o un gross-up.
+e5da1ff4	Para el personal con nómina extranjera o desplazado desde el extranjero, revisar la situación de nómina, seguridad social y establecimiento permanente, tal como se describe en la <a href="digital-nomad-visa-spain.html">guía del visado de nómada digital</a>.
+e2fbc826	Cómo trabajamos con asesores fiscales
+db52948c	Somos una empresa de relocation con un abogado español como copropietario, y el asesoramiento fiscal procede de un asesor fiscal independiente. Ponemos las fechas fiscales, como el plazo de la Ley Beckham, en el seguimiento junto a las fechas de visado, y presentamos al asesor. Vea las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>.
+2ecf6066	¿Traslada a alguien a España este año?
+fc813f12	Cuéntenos quién se traslada y cuándo. Volvemos con un plan que incluye los plazos fiscales del primer año.
+01d278d9	Esta guía es información general y no asesoramiento fiscal ni jurídico. Las normas, modelos y plazos fiscales cambian cada año y dependen de la persona. Un asesor fiscal debe confirmar la situación de cada empleado.
+743dd42c	Impuestos para nuevos residentes en España: residencia, IRPF y plazos | Talent Spain Relocation
+3b398dfe	Cómo funcionan los impuestos para un empleado que se traslada a España: cuándo pasa a ser residente fiscal, retención en nómina, declaración anual, declaración de activos en el extranjero y dónde encaja la Ley Beckham.
+e017ae7c	Impuestos para nuevos residentes en España: residencia, IRPF y plazos
+e3f77f1d	Sus primeros 90 días en España: una lista de control para empleados y familias
+9937c3e9	Los tres primeros meses traen decenas de pequeños plazos, y muchos dependen unos de otros. Esta lista los pone en el orden habitual, con un enlace a la guía de cada uno. El orden exacto y las fechas dependen de la vía, la comunidad y la familia.
+24c8bde3	Antes de aterrizar
+ea306538	Elegir la vía y confirmar el permiso, con la <a href="work-permits-spain.html">guía de permisos de trabajo</a> o, para el personal en remoto, la <a href="digital-nomad-visa-spain.html">guía del visado de nómada digital</a>.
+79803818	Reunir antecedentes penales, apostillas y traducciones juradas de cada miembro de la familia.
+e508889d	Reservar alojamiento temporal para las primeras semanas y empezar la <a href="renting-a-home-in-spain.html">búsqueda de vivienda</a>.
+e0d8f190	Elegir colegios y comprobar las fechas de matrícula en la <a href="schools-in-spain-for-expat-families.html">guía de colegios</a>.
+3376387b	Acordar la cobertura sanitaria para las primeras semanas y leer la <a href="healthcare-in-spain-for-employees.html">guía de sanidad</a>.
+e57fa3f9	Preguntar al asesor fiscal si se aplica la <a href="beckham-law-spain.html">Ley Beckham</a>, porque su plazo es corto.
+d6f637a6	Semana 1
+d39f693f	Llegar y anotar la fecha. Muchos plazos cuentan desde ella.
+cf2b4c4d	Instalarse en el alojamiento temporal y guardar todos los contratos y recibos.
+0d1aa37b	Reservar las citas que más tardan, a saber, las de identidad de extranjero y el empadronamiento en el ayuntamiento.
+2dd60fd5	Sacar un número de teléfono español, que necesitan muchas citas y aplicaciones para la verificación.
+463ef09b	Semanas 2 a 4
+91f7052f	Empadronarse en el ayuntamiento (<i>empadronamiento</i>) en cuanto estén listos el contrato de alquiler u otro justificante.
+c1ef6ce3	Obtener el NIE y solicitar la tarjeta de residencia cuando la vía lo exija. Vea la <a href="settling-in-spain.html">guía de instalación</a>.
+68082af2	Abrir la cuenta bancaria y dar el IBAN a la empresa para la nómina. Vea la <a href="opening-a-bank-account-in-spain.html">guía de la cuenta bancaria</a>.
+5ea2aa42	Confirmar que la empresa ha dado de alta al empleado en la Seguridad Social.
+41989879	Semanas 4 a 8
+35fb02c7	Solicitar las tarjetas sanitarias en el centro de salud local para cada miembro de la familia.
+1115deac	Firmar el contrato de larga duración, comprobar que permite el empadronamiento y poner los suministros a su nombre.
+d9fe6b1a	Matricular a los niños, con los documentos que pida el colegio.
+5b32c14b	Anotar la fecha en que termina el plazo de seis meses para conducir y reservar el canje del permiso si procede. Vea la <a href="driving-licence-spain.html">guía de conducción</a>.
+6765127e	Semanas 8 a 13
+46a7269f	Recoger las tarjetas de residencia cuando estén listas y comprobar la fecha de validez de cada una.
+4f24cc8b	Revisar en las primeras nóminas que la retención fiscal y las cotizaciones a la Seguridad Social son correctas.
+6e8f44c3	Listar los activos en el extranjero que puedan tener que declararse, con la <a href="tax-for-new-residents-spain.html">guía de impuestos</a>.
+9abc9898	Anotar en la agenda los próximos plazos, como renovaciones, fechas escolares y la primera declaración de impuestos.
+6f606f89	Mantener el orden correcto
+46f913f2	La causa más común de retraso es hacer un paso antes de que exista su justificante, por ejemplo ir al banco sin el certificado de domicilio o al centro de salud sin prueba de alta en la Seguridad Social. Además, cada persona de una familia tiene sus propios documentos y fechas, así que un hogar de cuatro tiene cuatro listas. Las gestionamos juntas en un único seguimiento. Vea las <a href="employee-relocation-cost-spain.html">tarifas publicadas</a>.
+64bf9c46	¿Quiere esto como un plan con fechas para su contratación?
+82a55938	Cuéntenos quién se traslada y cuándo. Convertimos esta lista en un plan con fechas para la empresa y cada miembro de la familia.
+b26436ba	Esta lista es información general y no asesoramiento jurídico ni fiscal. Los pasos, el orden y los plazos dependen de la vía, la comunidad y la familia, y cambian. Los confirmamos para su caso en la primera llamada.
+48ac0525	Sus primeros 90 días en España: lista de control para empleados y familias | Talent Spain Relocation
+2a80a5d6	Una lista de control semana a semana para los primeros 90 días tras trasladarse a España: empadronamiento, NIE, banco, tarjeta sanitaria, colegios, vivienda, permiso de conducir e impuestos, con enlaces a cada guía.
+a821862b	Sus primeros 90 días en España: lista de control para empleados y familias
+80ce0182	Lista de control de los primeros 90 días
