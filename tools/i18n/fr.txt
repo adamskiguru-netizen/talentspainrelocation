@@ -269,3 +269,30 @@ bebf2a68	Cela modifie le net d'une offre : les candidats posent souvent la quest
 e2684d91	Voir aussi <a href="work-permits-spain.html">permis de travail et visas</a> et <a href="settling-in-spain.html">installation</a>.
 f1858072	La loi Beckham : le régime fiscal spécial de l'Espagne pour les travailleurs qui arrivent | Talent Spain Relocation
 10327dfc	Comment fonctionne la loi Beckham pour les salariés qui s'installent en Espagne : le taux de 24 % sur les revenus d'activité espagnols jusqu'à 600 000 euros, six exercices fiscaux, qui peut en bénéficier et le délai de demande.
+4b36a750	Faites arriver votre recrue en Espagne avec chaque échéance déjà réservée
+bf8269ef	Services de mobilité d'entreprise pour les employeurs et les personnes qu'ils recrutent : permis de travail, visas familiaux, logement, démarches d'enregistrement et fiscalité, avec notre cofondateur, avocat espagnol, sur chaque dossier.
+85904900	S'installer à Barcelone, Madrid, Majorque ou Alicante
+0f59c20c	Chaque ville a son marché locatif, ses règles et ses formalités. Ces guides présentent ce qu'un employeur doit prévoir.
+550d05ab	Barcelone
+9daf7e39	Un marché locatif tendu et encadré, dans une ville bilingue. <a href="relocate-to-barcelona.html">Relocating an employee to Barcelona</a> (en anglais)
+6314044c	Madrid
+85e9dac9	Sièges d'entreprises, écoles internationales et un marché locatif rapide et cher. <a href="relocate-to-madrid.html">Relocating an employee to Madrid</a> (en anglais)
+0e077100	Majorque
+d50038aa	Une communauté internationale insulaire où les logements de longue durée sont rares. <a href="relocate-to-mallorca.html">Relocating an employee to Mallorca</a> (en anglais)
+4a7bdef1	Alicante et Elche
+a486d352	Notre marché d'origine, avec des vols directs vers l'Europe. <a href="relocate-to-alicante.html">Relocating an employee to Alicante</a> (en anglais)
+49a3de57	Pour les collaborateurs qui continuent de travailler pour une entreprise hors d'Espagne. <a href="digital-nomad-visa-spain.html">Guide du visa nomade numérique</a> (en anglais)
+ba0cd03b	Ce que coûte une mobilité
+fe9c18c5	Tarifs fixes, exemples chiffrés et frais qui restent en dehors. <a href="employee-relocation-cost-spain.html">Coût de la mobilité d'un salarié</a> (en anglais)
+c31dfcf4	Trouver un logement
+b7f8861e	Où chercher, ce que demandent les propriétaires, règles sur le dépôt de garantie et arnaques à éviter. <a href="renting-a-home-in-spain.html">Guide de la location en Espagne</a> (en anglais)
+f517e4b0	Villes
+14f69f43	Guide du visa nomade numérique
+77630a6c	Coût de la mobilité d'un salarié
+dd7b162d	Louer un logement en Espagne
+81d93949	S'installer à Barcelone
+4c3afb31	S'installer à Madrid
+7b46fbb7	S'installer à Majorque
+31a03069	S'installer à Alicante
+e3a9af92	Mobilité des salariés en Espagne : services de relocation pour employeurs | Talent Spain Relocation
+00dd7dec	Services de mobilité d'entreprise pour l'Espagne : permis de travail, visas familiaux, recherche de logement, enregistrements et fiscalité, avec un avocat espagnol sur chaque dossier. Tarifs fixes, une seule facture.

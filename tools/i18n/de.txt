@@ -269,3 +269,30 @@ bebf2a68	Es verändert das Nettogehalt eines Angebots, deshalb fragen Kandidaten
 e2684d91	Siehe auch <a href="work-permits-spain.html">Arbeitsgenehmigungen und Visa</a> und <a href="settling-in-spain.html">Einleben</a>.
 f1858072	Das Beckham-Gesetz: Spaniens steuerliches Sonderregime für zugezogene Arbeitnehmer | Talent Spain Relocation
 10327dfc	Wie das Beckham-Gesetz für nach Spanien ziehende Arbeitnehmer funktioniert: der Satz von 24 % auf spanische Einkünfte aus nichtselbstständiger Arbeit bis zu 600.000 Euro, sechs Steuerjahre, wer in Frage kommt und die Antragsfrist.
+4b36a750	Bringen Sie Ihre neue Fachkraft nach Spanien, mit jedem Termin bereits gebucht
+bf8269ef	Umzugs- und Relocation-Services für Arbeitgeber und die Menschen, die sie einstellen: Arbeitserlaubnisse, Familienvisa, Wohnungssuche, Anmeldungen und Steuern, mit unserem Mitgründer, einem spanischen Rechtsanwalt, bei jedem Antrag.
+85904900	Umzug nach Barcelona, Madrid, Mallorca oder Alicante
+0f59c20c	Jede Stadt hat ihren eigenen Mietmarkt, eigene Regeln und eigene Formalitäten. Diese Ratgeber zeigen, was ein Arbeitgeber einplanen sollte.
+550d05ab	Barcelona
+9daf7e39	Ein angespannter, regulierter Mietmarkt in einer zweisprachigen Stadt. <a href="relocate-to-barcelona.html">Relocating an employee to Barcelona</a> (auf Englisch)
+6314044c	Madrid
+85e9dac9	Firmenzentralen, internationale Schulen und ein schneller, teurer Mietmarkt. <a href="relocate-to-madrid.html">Relocating an employee to Madrid</a> (auf Englisch)
+0e077100	Mallorca
+d50038aa	Eine internationale Inselgemeinschaft, in der langfristige Wohnungen knapp sind. <a href="relocate-to-mallorca.html">Relocating an employee to Mallorca</a> (auf Englisch)
+4a7bdef1	Alicante und Elche
+a486d352	Unser Heimatmarkt mit Direktflügen nach Europa. <a href="relocate-to-alicante.html">Relocating an employee to Alicante</a> (auf Englisch)
+49a3de57	Für Mitarbeitende, die weiter für ein Unternehmen außerhalb Spaniens arbeiten. <a href="digital-nomad-visa-spain.html">Ratgeber zum Visum für digitale Nomaden</a> (auf Englisch)
+ba0cd03b	Was eine Relocation kostet
+fe9c18c5	Festpreise, Rechenbeispiele und die Kosten, die nicht dazugehören. <a href="employee-relocation-cost-spain.html">Kosten der Relocation eines Mitarbeiters</a> (auf Englisch)
+c31dfcf4	Eine Wohnung finden
+b7f8861e	Wo man sucht, was Vermieter verlangen, Regeln zur Kaution und Betrugsmaschen, die man meiden sollte. <a href="renting-a-home-in-spain.html">Ratgeber zur Miete in Spanien</a> (auf Englisch)
+f517e4b0	Städte
+14f69f43	Ratgeber Visum für digitale Nomaden
+77630a6c	Kosten der Relocation eines Mitarbeiters
+dd7b162d	Wohnung mieten in Spanien
+81d93949	Umzug nach Barcelona
+4c3afb31	Umzug nach Madrid
+7b46fbb7	Umzug nach Mallorca
+31a03069	Umzug nach Alicante
+e3a9af92	Relocation von Mitarbeitenden nach Spanien: Services für Arbeitgeber | Talent Spain Relocation
+00dd7dec	Relocation-Services für Unternehmen in Spanien: Arbeitserlaubnisse, Familienvisa, Wohnungssuche, Anmeldungen und Steuern, mit einem spanischen Rechtsanwalt bei jedem Antrag. Festpreise auf einer Rechnung.

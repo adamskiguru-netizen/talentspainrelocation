@@ -3,8 +3,8 @@ b58273f2	Skip to content
 45389ee9	Guides
 e16dd6e1	Prices
 f00ca819	Request a call back
-5835696b	Your hire lands in Spain with every deadline already booked
-dbfec3d1	We run the relocation for employers and for the people they hire: documents, appointments and the legal handover, with our co-founder, a Spanish lawyer, on every filing.
+4b36a750	Relocate your hire to Spain with every deadline already booked
+bf8269ef	Corporate relocation services for employers and for the people they hire: work permits, family visas, housing, registrations and tax, with our co-founder, a Spanish lawyer, on every filing.
 0de6b97f	See prices
 445341a3	The employer
 dd4ae4e9	Gets a dated checklist, so paperwork never holds up the start date.
@@ -75,6 +75,16 @@ bea92be7	US employers sending people to Spain, and US citizens hired there. Nine
 7991be5a	From France, Germany and the rest of the EU
 cdf5f05e	EU employers posting staff to Spain or hiring there. We work in English, French, Spanish and German with the HR team.
 ef022e72	Typical questions: posted worker declarations, social security certificates, resident registration after three months, family moves.
+85904900	Relocating to Barcelona, Madrid, Mallorca or Alicante
+0f59c20c	Each city has its own rental market, rules and registrations. These guides cover what an employer should plan for.
+550d05ab	Barcelona
+9daf7e39	A tight, regulated rental market and a bilingual city. <a href="relocate-to-barcelona.html">Relocating an employee to Barcelona</a>
+6314044c	Madrid
+85e9dac9	Head offices, international schools and a fast, expensive rental market. <a href="relocate-to-madrid.html">Relocating an employee to Madrid</a>
+0e077100	Mallorca
+d50038aa	An international island community where long-term homes are scarce. <a href="relocate-to-mallorca.html">Relocating an employee to Mallorca</a>
+4a7bdef1	Alicante and Elche
+a486d352	Our home market, with direct European flights. <a href="relocate-to-alicante.html">Relocating an employee to Alicante</a>
 4ad29b35	What moving a hire to Spain involves
 507c8f9f	Four areas run in parallel, and each has its own deadlines. Our short guides explain how they work.
 899475fa	Work permits and family visas
@@ -89,6 +99,12 @@ b2cdae82	See the checklist
 a9c7aeb9	Tax incentives
 b1a5e3f7	The Beckham Law can set a flat 24% rate on Spanish employment income up to 600,000 euros for six tax years. It has a short application window, so timing matters.
 6c67791b	Read the Beckham Law guide
+28815783	Digital nomad visa
+49a3de57	For staff who keep working for a company outside Spain. <a href="digital-nomad-visa-spain.html">Read the digital nomad visa guide</a>
+ba0cd03b	What relocation costs
+fe9c18c5	Fixed fees, worked examples and the costs that sit outside them. <a href="employee-relocation-cost-spain.html">See the cost of relocating an employee</a>
+c31dfcf4	Finding a home
+b7f8861e	Where to search, what landlords ask for, deposit rules and scams to avoid. <a href="renting-a-home-in-spain.html">Read the guide to renting in Spain</a>
 702626b9	Questions employers ask first
 8151c919	Do you give legal advice?
 7553944e	Yes. One of our two co-founders is a Spanish lawyer, who gives the legal advice and presents the filings. The rest of the team coordinates everything around that work.
@@ -155,10 +171,18 @@ b311a3fe	Morning
 1819001b	Explore
 da3a2518	Who does what
 deda2a56	Where you are coming from
+f517e4b0	Cities
 6ce3bdc3	Questions
 bd7500e9	Work permits guide
 dfd641fb	Settling-in guide
 de2c8467	Beckham Law guide
+14f69f43	Digital nomad visa guide
+77630a6c	Cost of relocating an employee
+dd7b162d	Renting a home in Spain
+81d93949	Relocate to Barcelona
+4c3afb31	Relocate to Madrid
+7b46fbb7	Relocate to Mallorca
+31a03069	Relocate to Alicante
 38c731cd	Talk to us
 5780ffef	Request your plan by email
 50f9b6e0	Replies within one working day
@@ -170,8 +194,8 @@ a3debabe	Cookie policy
 3a389730	© 2026 <span data-brand="name">Talent Spain Relocation</span>. All rights reserved.
 a02c83a7	Main
 ded40f2a	Footer
-05a278d8	Talent Spain Relocation | Relocation to Spain for employers and the people they hire
-72368dd6	One company, one plan and one invoice to move your hire and their family to Spain: documents, deadlines, appointments and the legal work.
+e3a9af92	Employee relocation to Spain: relocation services for employers | Talent Spain Relocation
+00dd7dec	Corporate relocation services for Spain: work permits, family visas, housing search, registrations and tax, with a Spanish lawyer on every filing. Fixed prices on one invoice.
 a748abbf	Talent Spain Relocation
 e5e017a1	All guides
 c9e36c2a	Work permits and visas for hiring non-EU staff in Spain
@@ -186,7 +210,6 @@ c2439b80	Employer in Spain needed?
 93cba074	Yes
 107a09f6	EU Blue Card
 f8e482fd	Senior specialists and managers who meet the salary and qualification rules
-28815783	Digital nomad visa
 f4232912	People who keep working remotely for a company outside Spain
 bafd7322	No
 873dfff3	Intra-company transfer

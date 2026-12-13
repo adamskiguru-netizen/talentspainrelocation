@@ -20,7 +20,14 @@ PAGES = {
     "settling": {"src": "settling-in-spain.html", "path": {"en": "settling-in-spain.html", "fr": "fr/installation-en-espagne.html", "es": "es/instalacion-en-espana.html", "de": "de/ankommen-in-spanien.html"}},
     "beckham": {"src": "beckham-law-spain.html", "path": {"en": "beckham-law-spain.html", "fr": "fr/loi-beckham-espagne.html", "es": "es/ley-beckham-espana.html", "de": "de/beckham-gesetz-spanien.html"}},
 }
+EN_ONLY = {  # pages not yet translated: built in English only
+    "costs": "employee-relocation-cost-spain.html", "dnv": "digital-nomad-visa-spain.html", "housing": "renting-a-home-in-spain.html",
+    "barcelona": "relocate-to-barcelona.html", "madrid": "relocate-to-madrid.html", "mallorca": "relocate-to-mallorca.html", "alicante": "relocate-to-alicante.html",
+}
+for _k, _f in EN_ONLY.items():
+    PAGES[_k] = {"src": _f, "path": {"en": _f}, "langs": ["en"]}
 SRC_TO_KEY = {p["src"]: k for k, p in PAGES.items()}
+def langs_of(page): return page.get("langs", LANGS)
 INLINE = {"a", "b", "strong", "em", "i", "span", "mark", "br", "small", "code", "abbr", "sup", "sub"}
 FORMY = {"input", "select", "textarea", "button"}
 SKIP = {"script", "style", "svg"}
@@ -79,7 +86,7 @@ def load_tr(lang):
 
 def extract():
     seen = {}; order = []
-    for name in [p["src"] for p in PAGES.values()]:
+    for name in [p["src"] for p in PAGES.values() if "langs" not in p]:
         for kind, node, en in collect(load_src(name)):
             k = h8(en)
             if k not in seen: seen[k] = en; order.append(k)
@@ -88,7 +95,7 @@ def extract():
     print(len(order), "units")
 
 def url(key, lang):
-    return "/" + PAGES[key]["path"][lang]
+    return "/" + PAGES[key]["path"].get(lang, PAGES[key]["path"]["en"])
 
 def rewrite_links(soup, lang):
     for el in soup.find_all(True):
@@ -106,7 +113,7 @@ def build():
     missing = {}
     sitemap = []
     for key, page in PAGES.items():
-        for lang in LANGS:
+        for lang in langs_of(page):
             soup = load_src(page["src"])
             units = collect(soup)
             if lang != "en":
@@ -130,7 +137,7 @@ def build():
             for m in head.find_all("meta", property="og:locale"): m.decompose()
             anchor = head.find("link", rel="canonical")
             frag = BeautifulSoup("", "html.parser")
-            for l in LANGS + ["x-default"]:
+            for l in langs_of(page) + ["x-default"]:
                 tag = frag.new_tag("link", rel="alternate", hreflang=l, href=SITE + url(key, "en" if l == "x-default" else l))
                 anchor.insert_after(tag); anchor = tag
             loc = frag.new_tag("meta", property="og:locale", content=LOCALE[lang]); anchor.insert_after(loc)
@@ -146,7 +153,7 @@ def build():
             if nav is not None:
                 sw = frag.new_tag("span", **{"class": "lang", "role": "group", "aria-label": GROUP_LABEL[lang]})
                 for l in LANGS:
-                    a = frag.new_tag("a", href=url(key, l), hreflang=l, lang=l, title=NATIVE[l]); a.string = l.upper()
+                    a = frag.new_tag("a", href=url(key, l) if l in langs_of(page) else url("home", l), hreflang=l, lang=l, title=NATIVE[l]); a.string = l.upper()
                     if l == lang: a["aria-current"] = "page"
                     sw.append(a)
                 nav.insert(0, sw)
@@ -161,15 +168,15 @@ def build():
     # sitemap with alternates
     lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for key in PAGES:
-        for lang in LANGS:
-            lines.append("  <url><loc>%s</loc><lastmod>%s</lastmod>" % (SITE + url(key, lang), os.environ.get("LASTMOD", "2026-12-08")))
-            for l in LANGS + ["x-default"]:
+        for lang in langs_of(PAGES[key]):
+            lines.append("  <url><loc>%s</loc><lastmod>%s</lastmod>" % (SITE + url(key, lang), os.environ.get("LASTMOD", "2026-12-13")))
+            for l in langs_of(PAGES[key]) + ["x-default"]:
                 lines.append('    <xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (l, SITE + url(key, "en" if l == "x-default" else l)))
             lines.append("  </url>")
     lines.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(lines) + "\n")
     for l, s in missing.items(): print("MISSING", l, len(s), sorted(s)[:5])
-    print("built", len(PAGES) * len(LANGS), "pages")
+    print("built", sum(len(langs_of(p)) for p in PAGES.values()), "pages")
 
 if __name__ == "__main__":
     {"extract": extract, "build": build}[sys.argv[1]]()

@@ -269,3 +269,30 @@ bebf2a68	Modifica el salario neto de una oferta, por lo que los candidatos suele
 e2684d91	Vea también <a href="work-permits-spain.html">permisos de trabajo y visados</a> e <a href="settling-in-spain.html">instalación</a>.
 f1858072	La Ley Beckham: el régimen fiscal especial de España para trabajadores desplazados | Talent Spain Relocation
 10327dfc	Cómo funciona la Ley Beckham para los empleados que se trasladan a España: el tipo del 24 % sobre los rendimientos del trabajo obtenidos en España hasta 600.000 euros, seis ejercicios fiscales, quién puede acogerse y el plazo de solicitud.
+4b36a750	Traslade a su contratación a España con cada plazo ya reservado
+bf8269ef	Servicios de movilidad corporativa para empresas y para las personas que contratan: permisos de trabajo, visados familiares, vivienda, registros e impuestos, con nuestro cofundador, abogado español, en cada trámite.
+85904900	Trasladarse a Barcelona, Madrid, Mallorca o Alicante
+0f59c20c	Cada ciudad tiene su mercado de alquiler, sus normas y sus trámites. Estas guías explican qué debe prever una empresa.
+550d05ab	Barcelona
+9daf7e39	Un mercado de alquiler tenso y regulado, en una ciudad bilingüe. <a href="relocate-to-barcelona.html">Relocating an employee to Barcelona</a> (en inglés)
+6314044c	Madrid
+85e9dac9	Sedes de empresas, colegios internacionales y un mercado de alquiler rápido y caro. <a href="relocate-to-madrid.html">Relocating an employee to Madrid</a> (en inglés)
+0e077100	Mallorca
+d50038aa	Una comunidad internacional insular donde escasean las viviendas de larga duración. <a href="relocate-to-mallorca.html">Relocating an employee to Mallorca</a> (en inglés)
+4a7bdef1	Alicante y Elche
+a486d352	Nuestro mercado de origen, con vuelos directos a Europa. <a href="relocate-to-alicante.html">Relocating an employee to Alicante</a> (en inglés)
+49a3de57	Para el personal que sigue trabajando para una empresa fuera de España. <a href="digital-nomad-visa-spain.html">Guía del visado de nómada digital</a> (en inglés)
+ba0cd03b	Cuánto cuesta una reubicación
+fe9c18c5	Tarifas fijas, ejemplos con cifras y los costes que quedan fuera. <a href="employee-relocation-cost-spain.html">Coste de trasladar a un empleado</a> (en inglés)
+c31dfcf4	Encontrar vivienda
+b7f8861e	Dónde buscar, qué piden los propietarios, normas sobre la fianza y estafas que evitar. <a href="renting-a-home-in-spain.html">Guía para alquilar en España</a> (en inglés)
+f517e4b0	Ciudades
+14f69f43	Guía del visado de nómada digital
+77630a6c	Coste de trasladar a un empleado
+dd7b162d	Alquilar vivienda en España
+81d93949	Trasladarse a Barcelona
+4c3afb31	Trasladarse a Madrid
+7b46fbb7	Trasladarse a Mallorca
+31a03069	Trasladarse a Alicante
+e3a9af92	Traslado de empleados a España: servicios de relocation para empresas | Talent Spain Relocation
+00dd7dec	Servicios de movilidad corporativa para España: permisos de trabajo, visados familiares, búsqueda de vivienda, registros e impuestos, con un abogado español en cada trámite. Precios fijos en una sola factura.
