@@ -35,6 +35,9 @@ PAGES.update({
     "health": _p("healthcare-in-spain-for-employees.html", "sante-en-espagne-salaries.html", "sanidad-espana-empleados.html", "gesundheitsversorgung-spanien-arbeitnehmer.html"),
     "driving": _p("driving-licence-spain.html", "permis-de-conduire-espagne.html", "permiso-conducir-espana.html", "fuehrerschein-spanien.html"),
     "tax": _p("tax-for-new-residents-spain.html", "fiscalite-nouveaux-residents-espagne.html", "fiscalidad-nuevos-residentes-espana.html", "steuern-neue-einwohner-spanien.html"),
+    "bluecard": _p("eu-blue-card-spain.html", "carte-bleue-europeenne-espagne.html", "tarjeta-azul-ue-espana.html", "blaue-karte-eu-spanien.html"),
+    "hqp": _p("highly-qualified-professional-permit-spain.html", "permis-professionnel-hautement-qualifie-espagne.html", "profesional-altamente-cualificado-espana.html", "hochqualifizierte-fachkraefte-spanien.html"),
+    "ict": _p("intra-company-transfer-spain.html", "mutation-intragroupe-espagne.html", "traslado-intraempresarial-espana.html", "konzerninterne-entsendung-spanien.html"),
     "first90": _p("first-90-days-in-spain.html", "90-premiers-jours-en-espagne.html", "primeros-90-dias-en-espana.html", "die-ersten-90-tage-in-spanien.html"),
 })
 SRC_TO_KEY = {p["src"]: k for k, p in PAGES.items()}

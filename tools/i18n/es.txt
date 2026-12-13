@@ -724,3 +724,85 @@ b26436ba	Esta lista es información general y no asesoramiento jurídico ni fisc
 2a80a5d6	Una lista de control semana a semana para los primeros 90 días tras trasladarse a España: empadronamiento, NIE, banco, tarjeta sanitaria, colegios, vivienda, permiso de conducir e impuestos, con enlaces a cada guía.
 a821862b	Sus primeros 90 días en España: lista de control para empleados y familias
 80ce0182	Lista de control de los primeros 90 días
+42672eb1	Tarjeta Azul UE en España: lo que deben saber las empresas
+002ad53e	La Tarjeta Azul UE es un permiso de residencia y trabajo para profesionales altamente cualificados de fuera de la UE que tienen una oferta de empleo válida en España. Es una de las dos vías rápidas para contrataciones de alto nivel, junto con el permiso nacional de profesional altamente cualificado.
+a863b7d4	A quién va dirigida
+638e154d	Encaja con una contratación de fuera de la UE que trabajará para una empresa española en un puesto acorde con su cualificación. Los candidatos típicos son titulados y especialistas con experiencia en tecnología, ingeniería, finanzas y dirección. Quien sigue con nómina extranjera y trabaja en remoto usa otra vía, descrita en la <a href="digital-nomad-visa-spain.html">guía del visado de nómada digital</a>.
+86e18269	Requisitos principales
+cac1077c	Las normas son nacionales y cambian, así que estos son los puntos que revisamos en la primera llamada, no una lista completa:
+75cff637	Una oferta de empleo o contrato de trabajo con una empresa española por un periodo de al menos seis meses.
+08a33614	Titulación superior o, en algunos casos, varios años de experiencia profesional relevante, con documentos apostillados y traducidos.
+1010ee4b	Un salario bruto anual igual o superior a un umbral fijado por orden ministerial. El Gobierno ha actualizado la cifra durante 2026, y se aplica un nivel inferior a ciertos perfiles, como ocupaciones de difícil cobertura y recién titulados, por lo que el importe vigente se confirma en su presupuesto.
+ad1838a2	Antecedentes penales limpios y un seguro médico válido.
+2513f549	Cómo se tramita la solicitud
+1b3e2cce	La empresa presenta la solicitud ante la Unidad de Grandes Empresas y Colectivos Estratégicos (UGE-CE), que gestiona las vías rápidas. El plazo de resolución previsto es de unos 20 días hábiles una vez completo el expediente.
+a367c533	Un candidato fuera de España recoge después un visado en el consulado español y viaja, y la tarjeta de residencia (TIE) llega en España.
+f369f9f2	La pareja y los hijos pueden solicitarlo con el permiso principal o después, y sus documentos van en el mismo seguimiento.
+83d34a99	¿Tarjeta Azul o permiso nacional?
+04135c1e	La Tarjeta Azul concede derechos que el permiso nacional no, sobre todo la posibilidad de trabajar en otro país de la UE pasado un tiempo, según las normas europeas. El <a href="highly-qualified-professional-permit-spain.html">permiso de profesional altamente cualificado</a> nacional suele ser más sencillo para quien se va a quedar en España. Cuál es mejor depende de la persona, el salario y los planes, así que comparamos ambos en el plan. El panorama general está en la <a href="work-permits-spain.html">guía de permisos de trabajo</a>.
+8c7f578b	Después del permiso
+98a7f4ee	Los trámites, la cuenta bancaria, la cobertura sanitaria y los colegios siguen un orden determinado. Vea la <a href="settling-in-spain.html">guía de instalación</a> y la <a href="first-90-days-in-spain.html">lista de control de los primeros 90 días</a>. Los recién llegados que cumplan los requisitos pueden además estudiar la <a href="beckham-law-spain.html">Ley Beckham</a>, que tiene un plazo corto.
+4d0de27f	Nuestro abogado revisa, firma y presenta el expediente. Nosotros reunimos los documentos, reservamos las citas y seguimos las fechas de todo el hogar. Usted recibe una sola factura, y las <a href="employee-relocation-cost-spain.html">tarifas son públicas</a>.
+d7976052	¿Contrata a un especialista de fuera de la UE para España?
+b96461df	Cuéntenos el puesto, el salario y dónde está ahora la persona. Le indicamos qué vía encaja y volvemos con un plan con fechas y una tarifa fija para la empresa.
+4627ce5a	Esta guía es información general y no asesoramiento jurídico. Los umbrales, requisitos y plazos de tramitación cambian, y cada caso depende de la persona. Nuestro abogado confirma la situación vigente para su contratación.
+c3fea2e1	Tarjeta Azul UE en España: requisitos y trámite para empresas | Talent Spain Relocation
+e3874f28	Cómo funciona la Tarjeta Azul UE en España para empresas que contratan a titulados y profesionales con experiencia de fuera de la UE: requisitos, umbral salarial, vía de presentación, familia y movilidad en la UE.
+b4e9e421	Tarjeta Azul UE en España: requisitos y trámite para empresas
+59d52e58	Permiso de profesional altamente cualificado en España: guía para empresas
+ec6a08a1	El permiso de profesional altamente cualificado es la vía rápida nacional de España para contrataciones de alto nivel de fuera de la UE. Lo tramita la misma unidad que la Tarjeta Azul UE, y las empresas suelen elegir entre ambas.
+85292dc0	Es un permiso de residencia y trabajo para un profesional de fuera de la UE que trabajará para una empresa española en un puesto que lo permita. Lo crea la ley de 2013 de apoyo a los emprendedores y su internacionalización, y abarca puestos directivos, de especialista y técnicos.
+9dad252d	Como en toda vía, las normas cambian y las confirmamos para cada contratación:
+3bd807fa	Una oferta de empleo o contrato con una empresa española para un puesto que lo permita.
+7f0e12bf	Cualificaciones o experiencia profesional acordes con el puesto, con documentos apostillados y traducidos.
+5e87612b	Un salario bruto anual igual o superior al umbral de referencia. La cifra se actualizó en 2026 y en algunos casos se aplica un nivel reducido, por lo que damos el importe vigente en el presupuesto.
+8c72a0ba	Antecedentes penales limpios y seguro médico.
+dccf635a	Una empresa que cumpla las condiciones de la unidad de vía rápida, lo que comprobamos antes de presentar.
+865c9626	Comparación con la Tarjeta Azul UE
+2a3cd594	Punto
+9a0d8e75	Permiso nacional
+bb50f970	Quién presenta la solicitud
+3a9cdfca	La empresa española
+87910f80	Unidad y rapidez
+ef9fb99e	Unidad de vía rápida, unos 20 días hábiles
+acf98735	Misma unidad y rapidez
+6beeeba8	Movilidad en la UE
+c588c174	Limitada a España
+1aa8a087	Posible pasado un tiempo, según las normas europeas
+422390fc	Ideal para
+04d3710f	Personas que piensan quedarse en España
+91d792b5	Personas que podrían mudarse a otro país de la UE más adelante
+a4cc2138	Vea la <a href="eu-blue-card-spain.html">guía de la Tarjeta Azul UE</a> para la otra vía.
+83380d31	La familia y lo que sigue
+b180f98f	La pareja y los hijos suelen poder incluirse, con sus propios documentos y fechas. Tras la aprobación, el empleado necesita los trámites de la <a href="settling-in-spain.html">guía de instalación</a>. La comparación completa de vías está en la <a href="work-permits-spain.html">guía de permisos de trabajo</a>.
+d8014a0d	Comparamos ambas vías para la persona, preparamos los documentos y seguimos cada fecha en un solo plan. Nuestro abogado presenta la solicitud. Las <a href="employee-relocation-cost-spain.html">tarifas son públicas</a>.
+fac7f69d	¿No sabe qué permiso encaja con su contratación?
+b92c1137	Cuéntenos el puesto, el salario y el país de la persona. Comparamos las vías y volvemos con un plan con fechas.
+d88b5661	Esta guía es información general y no asesoramiento jurídico. Los requisitos y umbrales cambian, y cada caso depende de la persona y de la empresa. Nuestro abogado confirma la situación vigente.
+bb991aa7	Permiso de profesional altamente cualificado en España: guía para empresas | Talent Spain Relocation
+b74d35bb	Cómo funciona el permiso nacional español de profesional altamente cualificado para las empresas, en qué se diferencia de la Tarjeta Azul UE y qué preparar antes de presentar.
+9dce889d	Permiso de profesional altamente cualificado en España: guía para empresas
+0a8c88ca	Traslado intraempresarial a España: guía del permiso ICT
+aaa3f383	Cuando una empresa traslada a uno de sus empleados desde una empresa del grupo en el extranjero a su entidad en España, el permiso de traslado intraempresarial suele ser la vía. El empleado sigue empleado por el grupo, y la empresa de acogida en España presenta la solicitud.
+28945e56	Dos versiones del permiso
+a0b5ab6b	<b>Permiso ICT de la UE.</b> Para directivos, especialistas y trabajadores en formación trasladados desde una empresa de fuera de la UE, con normas comunes en la UE y posible movilidad posterior.
+41eaca81	<b>Permiso nacional de traslado intraempresarial.</b> Para traslados dentro de una empresa o grupo cuando el permiso de la UE no encaja.
+4cf9b10f	Elegimos entre ambos en el primer plan.
+a2ce5f0e	Una relación laboral o profesional continuada de al menos tres meses con una o más empresas del grupo antes del traslado.
+9fa0888c	Cualificaciones: un título universitario o varios años de experiencia profesional relevante.
+2fc48b71	Documentos de la empresa que acrediten el vínculo del grupo y el traslado, y la actividad real de ambas empresas.
+46e47fb1	Quién presenta la solicitud y cuánto dura
+03cec58d	La empresa de acogida en España presenta la solicitud por vía electrónica ante la unidad de grandes empresas, no el empleado. Un empleado fuera de España solicita después un visado y viaja. El permiso de la UE puede durar hasta tres años para directivos y especialistas y hasta un año para trabajadores en formación. El permiso nacional puede durar hasta tres años o la duración del contrato.
+89d38e9e	Qué deben prever las empresas
+8e62dc69	<b>La nómina.</b> Decidir si la persona pasa a nómina española o sigue en un régimen de desplazamiento, y revisar la seguridad social, como en la <a href="digital-nomad-visa-spain.html">guía del visado de nómada digital</a>.
+06263876	<b>La regla de los tres meses.</b> Una persona recién contratada no puede trasladarse de inmediato, así que planifique la fecha de inicio.
+686cc469	<b>La familia.</b> La pareja y los hijos pueden incluirse, con sus propios documentos y fechas.
+5a92659a	<b>Los impuestos.</b> Los recién llegados que cumplan los requisitos pueden estudiar la <a href="beckham-law-spain.html">Ley Beckham</a>, y la <a href="tax-for-new-residents-spain.html">guía de impuestos</a> cubre la residencia y la nómina.
+862c54bf	Preparamos los documentos del grupo, coordinamos a la empresa de acogida y al empleado, seguimos las fechas del hogar y organizamos los <a href="settling-in-spain.html">trámites tras la llegada</a>. Nuestro abogado presenta la solicitud, y las <a href="employee-relocation-cost-spain.html">tarifas son públicas</a>. Para las otras vías, vea la <a href="work-permits-spain.html">guía de permisos de trabajo</a>.
+641da53d	¿Traslada a alguien dentro de su grupo?
+ad629016	Cuéntenos el empleado, las empresas del grupo implicadas y la fecha de inicio. Confirmamos la vía y volvemos con un plan con fechas y una tarifa fija para la empresa.
+784c7a62	Esta guía es información general y no asesoramiento jurídico. Los requisitos, duraciones y procedimientos cambian, y cada caso depende de la estructura del grupo y de la persona. Nuestro abogado confirma la situación vigente.
+eaed4c6b	Traslado intraempresarial a España: guía del permiso ICT para empresas | Talent Spain Relocation
+00c53707	Cómo trasladar a España a un empleado de una empresa extranjera del grupo: permisos ICT de la UE y nacional, la regla de los tres meses, duración y familia.
+2cf304a5	Traslado intraempresarial a España: guía del permiso ICT para empresas
+a3473a7b	Guías detalladas: <a href="highly-qualified-professional-permit-spain.html">permiso de profesional altamente cualificado</a>, <a href="eu-blue-card-spain.html">Tarjeta Azul UE</a>, <a href="intra-company-transfer-spain.html">traslado intraempresarial</a> y <a href="digital-nomad-visa-spain.html">visado de nómada digital</a>.

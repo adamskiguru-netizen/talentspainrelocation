@@ -724,3 +724,85 @@ b26436ba	Cette liste est une information générale et non un conseil juridique 
 2a80a5d6	Une liste de contrôle semaine par semaine pour les 90 premiers jours après l'installation en Espagne : inscription de l'adresse, NIE, banque, carte de santé, écoles, logement, permis de conduire et impôts, avec des liens vers chaque guide.
 a821862b	Vos 90 premiers jours en Espagne : liste de contrôle pour salariés et familles
 80ce0182	Liste de contrôle des 90 premiers jours
+42672eb1	Carte bleue européenne en Espagne : ce que les employeurs doivent savoir
+002ad53e	La Carte bleue européenne est un permis de séjour et de travail pour les professionnels hautement qualifiés non européens qui disposent d'une offre d'emploi éligible en Espagne. C'est l'une des deux voies rapides pour les recrutements de haut niveau, à côté du permis national de professionnel hautement qualifié.
+a863b7d4	À qui elle s'adresse
+638e154d	Elle convient à une recrue non européenne qui travaillera pour un employeur espagnol dans un poste correspondant à ses qualifications. Les candidats typiques sont des diplômés et des spécialistes expérimentés en technologie, ingénierie, finance et management. Une personne qui reste sur une paie étrangère et travaille à distance relève d'une autre voie, décrite dans le <a href="digital-nomad-visa-spain.html">guide du visa nomade numérique</a>.
+86e18269	Principales conditions
+cac1077c	Les règles sont nationales et évoluent ; voici donc les points que nous vérifions lors du premier appel, et non une liste complète :
+75cff637	Une offre d'emploi ou un contrat de travail avec un employeur espagnol pour une durée d'au moins six mois.
+08a33614	Des diplômes de l'enseignement supérieur ou, dans certains cas, plusieurs années d'expérience professionnelle pertinente, avec des documents apostillés et traduits.
+1010ee4b	Un salaire annuel brut égal ou supérieur à un seuil fixé par arrêté ministériel. Le gouvernement a modifié le montant en 2026, et un niveau inférieur s'applique à certains profils, comme les métiers en tension et les jeunes diplômés ; le montant actuel est donc confirmé dans votre devis.
+ad1838a2	Un casier judiciaire vierge et une couverture santé valable.
+2513f549	Comment se déroule la demande
+1b3e2cce	L'employeur dépose la demande auprès de l'Unité des grandes entreprises et des collectifs stratégiques (UGE-CE), qui traite les voies accélérées. Le délai de décision visé est d'environ 20 jours ouvrables une fois le dossier complet.
+a367c533	Un candidat hors d'Espagne retire ensuite un visa au consulat d'Espagne et voyage, et la carte de séjour (TIE) suit en Espagne.
+f369f9f2	Le conjoint et les enfants peuvent déposer leur demande en même temps que le permis principal ou après, et leurs documents suivent dans le même suivi.
+83d34a99	Carte bleue ou permis national ?
+04135c1e	La Carte bleue offre des droits que le permis national n'offre pas, notamment la possibilité de travailler dans un autre pays de l'UE après un certain temps, selon les règles européennes. Le <a href="highly-qualified-professional-permit-spain.html">permis de professionnel hautement qualifié</a> national est souvent plus simple pour quelqu'un qui restera en Espagne. Le meilleur choix dépend de la personne, du salaire et des projets : nous comparons donc les deux dans le plan. Le panorama complet figure dans le <a href="work-permits-spain.html">guide des permis de travail</a>.
+8c7f578b	Après le permis
+98a7f4ee	Les démarches, le compte bancaire, la couverture santé et les écoles suivent un ordre précis. Voir le <a href="settling-in-spain.html">guide d'installation</a> et la <a href="first-90-days-in-spain.html">liste de contrôle des 90 premiers jours</a>. Les nouveaux arrivants éligibles peuvent aussi examiner la <a href="beckham-law-spain.html">loi Beckham</a>, dont le délai est court.
+4d0de27f	Notre avocat examine, signe et dépose le dossier. Nous réunissons les documents, réservons les rendez-vous et suivons les dates de tout le foyer. Vous recevez une seule facture, et les <a href="employee-relocation-cost-spain.html">tarifs sont publiés</a>.
+d7976052	Vous recrutez un spécialiste non européen pour l'Espagne ?
+b96461df	Dites-nous le poste, le salaire et où se trouve la personne actuellement. Nous vous indiquons la voie adaptée et revenons avec un plan daté et un tarif fixe pour l'entreprise.
+4627ce5a	Ce guide est une information générale et non un conseil juridique. Les seuils, conditions et délais de traitement évoluent, et chaque cas dépend de la personne. Notre avocat confirme la situation actuelle pour votre recrue.
+c3fea2e1	Carte bleue européenne Espagne : conditions et procédure pour employeurs | Talent Spain Relocation
+e3874f28	Comment fonctionne la Carte bleue européenne en Espagne pour les employeurs qui recrutent des diplômés et des professionnels expérimentés non européens : conditions, seuil de salaire, voie de dépôt, famille et mobilité dans l'UE.
+b4e9e421	Carte bleue européenne Espagne : conditions et procédure pour employeurs
+59d52e58	Permis de professionnel hautement qualifié en Espagne : guide pour employeurs
+ec6a08a1	Le permis de professionnel hautement qualifié est la voie rapide nationale espagnole pour les recrutements de haut niveau hors UE. Il est traité par la même unité que la Carte bleue européenne, et les employeurs choisissent souvent entre les deux.
+85292dc0	C'est un permis de séjour et de travail pour un professionnel non européen qui travaillera pour une entreprise espagnole dans un poste éligible. Il est créé par la loi de 2013 de soutien aux entrepreneurs et à l'internationalisation, et couvre des postes de direction, de spécialiste et de technicien.
+9dad252d	Comme pour toute voie, les règles évoluent et nous les confirmons pour chaque recrue :
+3bd807fa	Une offre d'emploi ou un contrat avec un employeur espagnol pour un poste éligible.
+7f0e12bf	Des qualifications ou une expérience professionnelle correspondant au poste, avec des documents apostillés et traduits.
+5e87612b	Un salaire annuel brut égal ou supérieur au seuil de référence. Le montant a été modifié en 2026 et un niveau réduit s'applique dans certains cas ; nous indiquons donc le montant actuel dans le devis.
+8c72a0ba	Un casier judiciaire vierge et une couverture santé.
+dccf635a	Un employeur qui remplit les conditions de l'unité à voie accélérée, ce que nous vérifions avant le dépôt.
+865c9626	Comparaison avec la Carte bleue européenne
+2a3cd594	Point
+9a0d8e75	Permis national
+bb50f970	Qui dépose la demande
+3a9cdfca	L'employeur espagnol
+87910f80	Unité et rapidité
+ef9fb99e	Unité à voie accélérée, environ 20 jours ouvrables
+acf98735	Même unité, même rapidité
+6beeeba8	Mobilité dans l'UE
+c588c174	Limitée à l'Espagne
+1aa8a087	Possible après un certain temps, selon les règles européennes
+422390fc	Idéal pour
+04d3710f	Les personnes qui comptent rester en Espagne
+91d792b5	Les personnes qui pourraient s'installer ailleurs dans l'UE plus tard
+a4cc2138	Voir le <a href="eu-blue-card-spain.html">guide de la Carte bleue européenne</a> pour l'autre voie.
+83380d31	La famille et la suite
+b180f98f	Le conjoint et les enfants peuvent généralement être inclus, avec leurs propres documents et dates. Après l'approbation, le salarié doit effectuer les démarches du <a href="settling-in-spain.html">guide d'installation</a>. La comparaison complète des voies figure dans le <a href="work-permits-spain.html">guide des permis de travail</a>.
+d8014a0d	Nous comparons les deux voies pour la personne, préparons les documents et suivons chaque date dans un seul plan. Notre avocat dépose la demande. Les <a href="employee-relocation-cost-spain.html">tarifs sont publiés</a>.
+fac7f69d	Vous ne savez pas quel permis convient à votre recrue ?
+b92c1137	Dites-nous le poste, le salaire et le pays de la personne. Nous comparons les voies et revenons avec un plan daté.
+d88b5661	Ce guide est une information générale et non un conseil juridique. Les conditions et seuils évoluent, et chaque cas dépend de la personne et de l'employeur. Notre avocat confirme la situation actuelle.
+bb991aa7	Permis de professionnel hautement qualifié Espagne : guide pour employeurs | Talent Spain Relocation
+b74d35bb	Comment fonctionne le permis national espagnol de professionnel hautement qualifié pour les employeurs, en quoi il diffère de la Carte bleue européenne et ce qu'il faut préparer avant le dépôt.
+9dce889d	Permis de professionnel hautement qualifié Espagne : guide pour employeurs
+0a8c88ca	Mutation intragroupe vers l'Espagne : guide du permis ICT
+aaa3f383	Lorsqu'une entreprise envoie l'un de ses salariés d'une société du groupe à l'étranger vers son entité espagnole, le permis de mutation intragroupe est souvent la voie à suivre. Le salarié reste employé par le groupe, et c'est la société d'accueil espagnole qui dépose la demande.
+28945e56	Deux versions du permis
+a0b5ab6b	<b>Permis ICT-UE.</b> Pour les cadres, spécialistes et stagiaires mutés depuis une entreprise hors de l'UE, avec des règles communes à l'UE et une mobilité ultérieure possible.
+41eaca81	<b>Permis national de mutation intragroupe.</b> Pour les mutations au sein d'une entreprise ou d'un groupe lorsque le permis européen ne convient pas.
+4cf9b10f	Nous choisissons entre les deux dans le premier plan.
+a2ce5f0e	Une relation de travail ou professionnelle continue d'au moins trois mois avec une ou plusieurs sociétés du groupe avant la mutation.
+9fa0888c	Des qualifications : un diplôme universitaire ou plusieurs années d'expérience professionnelle pertinente.
+2fc48b71	Des documents de l'entreprise prouvant le lien de groupe et la mutation, ainsi que l'activité réelle des deux sociétés.
+46e47fb1	Qui dépose la demande et combien de temps elle dure
+03cec58d	La société d'accueil en Espagne dépose la demande par voie électronique auprès de l'unité des grandes entreprises, et non le salarié. Un salarié hors d'Espagne demande ensuite un visa et voyage. Le permis européen peut durer jusqu'à trois ans pour les cadres et spécialistes et jusqu'à un an pour les stagiaires. Le permis national peut durer jusqu'à trois ans ou la durée du contrat.
+89d38e9e	Ce que les employeurs doivent prévoir
+8e62dc69	<b>La paie.</b> Décider si la personne passe sur la paie espagnole ou reste dans un dispositif de détachement, et examiner la sécurité sociale, comme dans le <a href="digital-nomad-visa-spain.html">guide du visa nomade numérique</a>.
+06263876	<b>La règle des trois mois.</b> Une nouvelle recrue ne peut pas être mutée immédiatement : planifiez donc la date de début.
+686cc469	<b>La famille.</b> Le conjoint et les enfants peuvent être inclus, avec leurs propres documents et dates.
+5a92659a	<b>La fiscalité.</b> Les nouveaux arrivants éligibles peuvent examiner la <a href="beckham-law-spain.html">loi Beckham</a>, et le <a href="tax-for-new-residents-spain.html">guide fiscal</a> couvre la résidence et la paie.
+862c54bf	Nous préparons les documents du groupe, coordonnons la société d'accueil et le salarié, suivons les dates du foyer et organisons les <a href="settling-in-spain.html">démarches après l'arrivée</a>. Notre avocat dépose la demande, et les <a href="employee-relocation-cost-spain.html">tarifs sont publiés</a>. Pour les autres voies, voir le <a href="work-permits-spain.html">guide des permis de travail</a>.
+641da53d	Vous mutez quelqu'un au sein de votre groupe ?
+ad629016	Dites-nous le salarié, les sociétés du groupe concernées et la date de début. Nous confirmons la voie et revenons avec un plan daté et un tarif fixe pour l'entreprise.
+784c7a62	Ce guide est une information générale et non un conseil juridique. Les conditions, durées et procédures évoluent, et chaque cas dépend de la structure du groupe et de la personne. Notre avocat confirme la situation actuelle.
+eaed4c6b	Mutation intragroupe Espagne : guide du permis ICT pour employeurs | Talent Spain Relocation
+00c53707	Comment muter un salarié d'une société étrangère du groupe vers l'Espagne : permis ICT-UE et permis national de mutation intragroupe, règle des trois mois, durée et famille.
+2cf304a5	Mutation intragroupe Espagne : guide du permis ICT pour employeurs
+a3473a7b	Guides détaillés : <a href="highly-qualified-professional-permit-spain.html">permis de professionnel hautement qualifié</a>, <a href="eu-blue-card-spain.html">Carte bleue européenne</a>, <a href="intra-company-transfer-spain.html">mutation intragroupe</a> et <a href="digital-nomad-visa-spain.html">visa de nomade numérique</a>.

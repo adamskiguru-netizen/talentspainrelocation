@@ -193,6 +193,9 @@ cc35b919	Opening a bank account
 535e4bdf	Schools for expat families
 313cf2d8	Healthcare for employees
 565ad597	Driving licence exchange
+107a09f6	EU Blue Card
+494c1bc5	Highly qualified professional permit
+873dfff3	Intra-company transfer
 e03cadb3	Tax for new residents
 80ce0182	First 90 days checklist
 81d93949	Relocate to Barcelona
@@ -221,18 +224,16 @@ f074f518	Anyone who is not an EU citizen needs authorisation to live and work in
 9405c3af	Route
 3315abeb	Typically used for
 c2439b80	Employer in Spain needed?
-494c1bc5	Highly qualified professional permit
 1e64ccc7	Mid-level to senior hires on a Spanish employment contract
 93cba074	Yes
-107a09f6	EU Blue Card
 f8e482fd	Senior specialists and managers who meet the salary and qualification rules
 f4232912	People who keep working remotely for a company outside Spain
 bafd7322	No
-873dfff3	Intra-company transfer
 01939087	Staff of a group moved to its Spanish entity
 2f3fed9f	Group entity in Spain
 79f46523	Standard employee permit
 50cf8a4f	Roles that do not qualify for a fast-track route
+a3473a7b	Detailed guides: <a href="highly-qualified-professional-permit-spain.html">highly qualified professional permit</a>, <a href="eu-blue-card-spain.html">EU Blue Card</a>, <a href="intra-company-transfer-spain.html">intra-company transfer</a> and the <a href="digital-nomad-visa-spain.html">digital nomad visa</a>.
 ae70d4f0	Salary thresholds for the fast-track routes are set each year, so we confirm the current figure before an offer is made.
 037cb648	The employer's structure decides the route
 801ef0f9	A person hired by a Spanish company is treated differently from a person who stays on a foreign payroll. A group structure can remove one option and force another, which is why the first question we ask is how the employer is set up. Choosing the route before the offer letter is signed keeps the timeline and the budget under control.
@@ -683,6 +684,87 @@ fc813f12	Tell us who is moving and when. We come back with a plan that includes 
 743dd42c	Tax for new residents in Spain: residency, income tax and deadlines | Talent Spain Relocation
 3b398dfe	How tax works for an employee who moves to Spain: when they become tax resident, payroll withholding, the annual return, foreign assets reporting and where the Beckham Law fits.
 e017ae7c	Tax for new residents in Spain: residency, income tax and deadlines
+42672eb1	EU Blue Card in Spain: what employers need to know
+002ad53e	The EU Blue Card is a residence and work permit for highly qualified non-EU professionals who have a qualifying job offer in Spain. It is one of two fast routes for senior hires, next to the national highly qualified professional permit.
+a863b7d4	Who it is for
+638e154d	It suits a non-EU hire who will work for a Spanish employer in a role that matches their qualifications. Typical candidates are graduates and experienced specialists in technology, engineering, finance and management. A person who stays on a foreign payroll and works remotely uses a different route, described in the <a href="digital-nomad-visa-spain.html">digital nomad visa guide</a>.
+86e18269	Main requirements
+cac1077c	The rules are national and change, so these are the points we check on the first call, not a complete list:
+75cff637	A job offer or employment contract with a Spanish employer for a period of at least six months.
+08a33614	Higher education qualifications, or in some cases several years of relevant professional experience, with documents apostilled and translated.
+1010ee4b	A gross annual salary at or above a threshold set by ministerial order. The government has updated the figure during 2026, and a lower level applies to certain profiles such as shortage occupations and recent graduates, so the current amount is confirmed in your quote.
+ad1838a2	A clean criminal record and valid health cover.
+2513f549	How the application runs
+1b3e2cce	The employer files the application with the Large Companies and Strategic Collectives Unit (UGE-CE), which handles the fast-track routes. The target decision time is about 20 working days once the file is complete.
+a367c533	A candidate outside Spain then collects a visa at the Spanish consulate and travels, and the residence card (TIE) follows in Spain.
+f369f9f2	Partners and children can apply with or after the main permit, and their documents run on the same tracker.
+83d34a99	Blue Card or national permit?
+04135c1e	The Blue Card carries rights that the national permit does not, notably the possibility of working in another EU country after a period, under the EU rules. The national <a href="highly-qualified-professional-permit-spain.html">highly qualified professional permit</a> is often simpler for someone who will stay in Spain. Which is better depends on the person, the salary and the plans, so we compare both in the plan. The wider picture is in the <a href="work-permits-spain.html">work permits guide</a>.
+8c7f578b	After the permit
+98a7f4ee	Registrations, the bank account, health cover and schools follow in a set order. See the <a href="settling-in-spain.html">settling-in guide</a> and the <a href="first-90-days-in-spain.html">first 90 days checklist</a>. Eligible new arrivals may also look at the <a href="beckham-law-spain.html">Beckham Law</a>, which has its own short deadline.
+4d0de27f	Our lawyer reviews, signs and presents the file. We collect the documents, book the appointments and track the dates for the whole household. You receive one invoice, and the <a href="employee-relocation-cost-spain.html">fees are published</a>.
+d7976052	Hiring a non-EU specialist for Spain?
+b96461df	Tell us the role, the salary and where the person is now. We tell you which route fits and come back with a dated plan and a fixed company fee.
+4627ce5a	This guide is general information and not legal advice. Thresholds, requirements and processing times change, and each case depends on the person. Our lawyer confirms the current position for your hire.
+c3fea2e1	EU Blue Card Spain: requirements and process for employers | Talent Spain Relocation
+e3874f28	How the EU Blue Card works in Spain for employers hiring non-EU graduates and experienced professionals: requirements, salary threshold, filing route, family and EU mobility.
+b4e9e421	EU Blue Card Spain: requirements and process for employers
+59d52e58	Highly qualified professional permit in Spain: guide for employers
+ec6a08a1	The highly qualified professional permit is Spain's national fast-track route for senior hires from outside the EU. It is processed by the same unit as the EU Blue Card, and employers often choose between the two.
+85292dc0	It is a residence and work permit for a non-EU professional who will work for a Spanish company in a qualifying role. It is created by the 2013 law that supports entrepreneurs and internationalisation, and it covers people in roles such as management, specialist and technical positions.
+9dad252d	As with every route, the rules change and we confirm them for each hire:
+3bd807fa	A job offer or contract with a Spanish employer in a qualifying role.
+7f0e12bf	Qualifications or professional experience that match the role, with apostilled and translated documents.
+5e87612b	A gross annual salary at or above the reference threshold. The figure was updated in 2026 and a reduced level applies in some cases, so we give the current amount in the quote.
+8c72a0ba	A clean criminal record and health cover.
+dccf635a	An employer that meets the conditions for the fast-track unit, which we check before filing.
+865c9626	How it compares with the EU Blue Card
+2a3cd594	Point
+9a0d8e75	National permit
+bb50f970	Who files
+3a9cdfca	The Spanish employer
+87910f80	Unit and speed
+ef9fb99e	Fast-track unit, around 20 working days
+acf98735	Same unit and speed
+6beeeba8	Mobility in the EU
+c588c174	Limited to Spain
+1aa8a087	Possible after a period, under EU rules
+422390fc	Best for
+04d3710f	People who plan to stay in Spain
+91d792b5	People who may move within the EU later
+a4cc2138	See the <a href="eu-blue-card-spain.html">EU Blue Card guide</a> for the other route.
+83380d31	Family and what follows
+b180f98f	A partner and children can usually be included, with their own documents and dates. After approval, the employee needs the registrations in the <a href="settling-in-spain.html">settling-in guide</a>. The full comparison of routes is in the <a href="work-permits-spain.html">work permits guide</a>.
+d8014a0d	We compare both routes for the person, prepare the documents and track every date on one plan. Our lawyer files the application. The <a href="employee-relocation-cost-spain.html">fees are published</a>.
+fac7f69d	Not sure which permit fits your hire?
+b92c1137	Tell us the role, the salary and the person's country. We compare the routes and come back with a dated plan.
+d88b5661	This guide is general information and not legal advice. Requirements and thresholds change, and each case depends on the person and the employer. Our lawyer confirms the current position.
+bb991aa7	Highly qualified professional permit Spain: guide for employers | Talent Spain Relocation
+b74d35bb	How Spain's national highly qualified professional permit works for employers, how it differs from the EU Blue Card and what to prepare before filing.
+9dce889d	Highly qualified professional permit Spain: guide for employers
+0a8c88ca	Intra-company transfer to Spain: ICT permit guide
+aaa3f383	When a company moves one of its own employees from a group company abroad to its Spanish entity, the intra-company transfer permit is often the route. The employee stays employed by the group, and the Spanish host company applies.
+28945e56	Two versions of the permit
+a0b5ab6b	<b>EU ICT permit.</b> For managers, specialists and trainees transferred from a company outside the EU, with rules shared across the EU and possible onward mobility.
+41eaca81	<b>National intra-company permit.</b> For transfers within a company or group where the EU permit does not fit.
+4cf9b10f	We choose between them in the first plan.
+a2ce5f0e	A continuous employment or professional relationship of at least three months with one or more companies of the group before the transfer.
+9fa0888c	Qualifications, either a university degree or several years of relevant professional experience.
+2fc48b71	Company documents that prove the group link and the transfer, and the real activity of both companies.
+46e47fb1	Who applies, and how long it lasts
+03cec58d	The host company in Spain files the application electronically with the large-companies unit, not the employee. An employee outside Spain then applies for a visa and travels. The EU permit can last up to three years for managers and specialists and up to one year for trainees. The national permit can last up to three years or the length of the contract.
+89d38e9e	What employers should plan for
+8e62dc69	<b>Payroll.</b> Decide whether the person moves to Spanish payroll or stays on a posting arrangement, and review social security, as in the <a href="digital-nomad-visa-spain.html">digital nomad visa guide</a>.
+06263876	<b>The three-month rule.</b> A new hire cannot be transferred straight away, so plan the start date.
+686cc469	<b>Family.</b> Partners and children can be included, with their own documents and dates.
+5a92659a	<b>Tax.</b> Eligible arrivals may look at the <a href="beckham-law-spain.html">Beckham Law</a>, and the <a href="tax-for-new-residents-spain.html">tax guide</a> covers residence and payroll.
+862c54bf	We prepare the group documents, coordinate the host company and the employee, track the dates for the household and arrange the <a href="settling-in-spain.html">registrations after arrival</a>. Our lawyer files the application, and the <a href="employee-relocation-cost-spain.html">fees are published</a>. For the other routes, see the <a href="work-permits-spain.html">work permits guide</a>.
+641da53d	Transferring someone within your group?
+ad629016	Tell us the employee, the group companies involved and the start date. We confirm the route and come back with a dated plan and a fixed company fee.
+784c7a62	This guide is general information and not legal advice. Requirements, durations and procedures change, and each case depends on the group structure and the person. Our lawyer confirms the current position.
+eaed4c6b	Intra-company transfer Spain: ICT permit guide for employers | Talent Spain Relocation
+00c53707	How to transfer an employee of a foreign group company to Spain: the EU ICT and national intra-company permits, the three-month rule, duration and family.
+2cf304a5	Intra-company transfer Spain: ICT permit guide for employers
 e3f77f1d	Your first 90 days in Spain: a checklist for employees and families
 9937c3e9	The first three months bring dozens of small deadlines, and many of them depend on each other. This checklist puts them in the usual order, with a link to the guide for each. The exact order and dates depend on the route, the region and the family.
 24c8bde3	Before you land

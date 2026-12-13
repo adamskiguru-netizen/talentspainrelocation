@@ -724,3 +724,85 @@ b26436ba	Diese Checkliste enthält allgemeine Informationen und ist keine Rechts
 2a80a5d6	Eine Checkliste Woche für Woche für die ersten 90 Tage nach dem Umzug nach Spanien: Adressanmeldung, NIE, Bank, Gesundheitskarte, Schulen, Wohnung, Führerschein und Steuern, mit Links zu jedem Ratgeber.
 a821862b	Ihre ersten 90 Tage in Spanien: Checkliste für Mitarbeiter und Familien
 80ce0182	Checkliste für die ersten 90 Tage
+42672eb1	Blaue Karte EU in Spanien: was Arbeitgeber wissen müssen
+002ad53e	Die Blaue Karte EU ist eine Aufenthalts- und Arbeitserlaubnis für hochqualifizierte Fachkräfte aus Nicht-EU-Ländern mit einem qualifizierten Stellenangebot in Spanien. Sie ist neben der nationalen Erlaubnis für hochqualifizierte Fachkräfte einer von zwei schnellen Wegen für Spitzenkräfte.
+a863b7d4	Für wen sie gedacht ist
+638e154d	Sie passt zu einer Fachkraft aus einem Nicht-EU-Land, die für einen spanischen Arbeitgeber in einer zur Qualifikation passenden Stelle arbeiten wird. Typische Kandidaten sind Hochschulabsolventen und erfahrene Spezialisten in Technologie, Ingenieurwesen, Finanzen und Management. Wer auf einer ausländischen Gehaltsabrechnung bleibt und remote arbeitet, nutzt einen anderen Weg, beschrieben im <a href="digital-nomad-visa-spain.html">Ratgeber zum Visum für digitale Nomaden</a>.
+86e18269	Wichtigste Voraussetzungen
+cac1077c	Die Regeln sind national und ändern sich; dies sind daher die Punkte, die wir im ersten Gespräch prüfen, keine vollständige Liste:
+75cff637	Ein Stellenangebot oder Arbeitsvertrag mit einem spanischen Arbeitgeber für mindestens sechs Monate.
+08a33614	Hochschulqualifikationen oder in manchen Fällen mehrere Jahre einschlägige Berufserfahrung, mit apostillierten und übersetzten Dokumenten.
+1010ee4b	Ein Bruttojahresgehalt auf oder über einer per Ministerialerlass festgelegten Schwelle. Die Regierung hat den Betrag im Lauf des Jahres 2026 angepasst, und für bestimmte Profile wie Mangelberufe und Berufseinsteiger gilt ein niedrigerer Wert; der aktuelle Betrag wird daher in Ihrem Angebot bestätigt.
+ad1838a2	Ein sauberes Führungszeugnis und eine gültige Krankenversicherung.
+2513f549	Wie der Antrag abläuft
+1b3e2cce	Der Arbeitgeber reicht den Antrag bei der Einheit für Großunternehmen und strategische Gruppen (UGE-CE) ein, die die Schnellverfahren bearbeitet. Die angestrebte Entscheidungsfrist beträgt etwa 20 Arbeitstage, sobald die Akte vollständig ist.
+a367c533	Ein Kandidat außerhalb Spaniens holt anschließend ein Visum beim spanischen Konsulat ab und reist ein; die Aufenthaltskarte (TIE) folgt in Spanien.
+f369f9f2	Partner und Kinder können zusammen mit oder nach der Haupterlaubnis beantragen, und ihre Unterlagen laufen im selben Tracking.
+83d34a99	Blaue Karte oder nationale Erlaubnis?
+04135c1e	Die Blaue Karte bringt Rechte mit, die die nationale Erlaubnis nicht hat, vor allem die Möglichkeit, nach einer gewissen Zeit nach den EU-Regeln in einem anderen EU-Land zu arbeiten. Die nationale <a href="highly-qualified-professional-permit-spain.html">Erlaubnis für hochqualifizierte Fachkräfte</a> ist für jemanden, der in Spanien bleibt, oft einfacher. Was besser ist, hängt von der Person, dem Gehalt und den Plänen ab, daher vergleichen wir beide im Plan. Das Gesamtbild steht im <a href="work-permits-spain.html">Ratgeber zu Arbeitserlaubnissen</a>.
+8c7f578b	Nach der Erlaubnis
+98a7f4ee	Anmeldungen, Bankkonto, Gesundheitsabsicherung und Schulen folgen in einer festen Reihenfolge. Siehe den <a href="settling-in-spain.html">Ratgeber zum Ankommen</a> und die <a href="first-90-days-in-spain.html">Checkliste für die ersten 90 Tage</a>. Berechtigte Neuankömmlinge können außerdem das <a href="beckham-law-spain.html">Beckham-Gesetz</a> prüfen, dessen Frist kurz ist.
+4d0de27f	Unser Anwalt prüft, unterzeichnet und reicht die Akte ein. Wir sammeln die Unterlagen, buchen die Termine und verfolgen die Termine des ganzen Haushalts. Sie erhalten eine Rechnung, und die <a href="employee-relocation-cost-spain.html">Preise sind veröffentlicht</a>.
+d7976052	Sie stellen einen Spezialisten aus einem Nicht-EU-Land für Spanien ein?
+b96461df	Nennen Sie uns die Stelle, das Gehalt und wo sich die Person derzeit befindet. Wir sagen Ihnen, welcher Weg passt, und melden uns mit einem datierten Plan und einem Festpreis für das Unternehmen.
+4627ce5a	Dieser Ratgeber enthält allgemeine Informationen und ist keine Rechtsberatung. Schwellenwerte, Voraussetzungen und Bearbeitungszeiten ändern sich, und jeder Fall hängt von der Person ab. Unser Anwalt bestätigt die aktuelle Lage für Ihre Fachkraft.
+c3fea2e1	Blaue Karte EU Spanien: Voraussetzungen und Verfahren für Arbeitgeber | Talent Spain Relocation
+e3874f28	Wie die Blaue Karte EU in Spanien für Arbeitgeber funktioniert, die Hochschulabsolventen und erfahrene Fachkräfte aus Nicht-EU-Ländern einstellen: Voraussetzungen, Gehaltsschwelle, Antragsweg, Familie und Mobilität in der EU.
+b4e9e421	Blaue Karte EU Spanien: Voraussetzungen und Verfahren für Arbeitgeber
+59d52e58	Erlaubnis für hochqualifizierte Fachkräfte in Spanien: Ratgeber für Arbeitgeber
+ec6a08a1	Die Erlaubnis für hochqualifizierte Fachkräfte ist Spaniens nationaler Schnellweg für Spitzenkräfte von außerhalb der EU. Sie wird von derselben Einheit wie die Blaue Karte EU bearbeitet, und Arbeitgeber wählen häufig zwischen beiden.
+85292dc0	Es ist eine Aufenthalts- und Arbeitserlaubnis für eine Fachkraft aus einem Nicht-EU-Land, die für ein spanisches Unternehmen in einer qualifizierten Stelle arbeiten wird. Sie wurde durch das Gesetz von 2013 zur Förderung von Unternehmern und Internationalisierung geschaffen und deckt Stellen in Leitung, Spezialisten- und technischen Funktionen ab.
+9dad252d	Wie bei jedem Weg ändern sich die Regeln, und wir bestätigen sie für jede Einstellung:
+3bd807fa	Ein Stellenangebot oder Vertrag mit einem spanischen Arbeitgeber für eine qualifizierte Stelle.
+7f0e12bf	Qualifikationen oder Berufserfahrung, die zur Stelle passen, mit apostillierten und übersetzten Dokumenten.
+5e87612b	Ein Bruttojahresgehalt auf oder über der Referenzschwelle. Der Betrag wurde 2026 angepasst, und in manchen Fällen gilt ein reduzierter Wert; den aktuellen Betrag nennen wir daher im Angebot.
+8c72a0ba	Ein sauberes Führungszeugnis und eine Krankenversicherung.
+dccf635a	Ein Arbeitgeber, der die Bedingungen der Schnellverfahrenseinheit erfüllt, was wir vor der Einreichung prüfen.
+865c9626	Vergleich mit der Blauen Karte EU
+2a3cd594	Punkt
+9a0d8e75	Nationale Erlaubnis
+bb50f970	Wer den Antrag stellt
+3a9cdfca	Der spanische Arbeitgeber
+87910f80	Einheit und Tempo
+ef9fb99e	Schnellverfahrenseinheit, etwa 20 Arbeitstage
+acf98735	Gleiche Einheit, gleiches Tempo
+6beeeba8	Mobilität in der EU
+c588c174	Auf Spanien beschränkt
+1aa8a087	Nach einer gewissen Zeit möglich, nach den EU-Regeln
+422390fc	Am besten für
+04d3710f	Personen, die in Spanien bleiben wollen
+91d792b5	Personen, die später innerhalb der EU umziehen könnten
+a4cc2138	Siehe den <a href="eu-blue-card-spain.html">Ratgeber zur Blauen Karte EU</a> für den anderen Weg.
+83380d31	Familie und das Weitere
+b180f98f	Partner und Kinder können in der Regel einbezogen werden, mit eigenen Unterlagen und Terminen. Nach der Genehmigung braucht der Mitarbeiter die Anmeldungen aus dem <a href="settling-in-spain.html">Ratgeber zum Ankommen</a>. Der vollständige Vergleich der Wege steht im <a href="work-permits-spain.html">Ratgeber zu Arbeitserlaubnissen</a>.
+d8014a0d	Wir vergleichen beide Wege für die Person, bereiten die Unterlagen vor und verfolgen jeden Termin in einem Plan. Unser Anwalt reicht den Antrag ein. Die <a href="employee-relocation-cost-spain.html">Preise sind veröffentlicht</a>.
+fac7f69d	Sie wissen nicht, welche Erlaubnis zu Ihrer Fachkraft passt?
+b92c1137	Nennen Sie uns die Stelle, das Gehalt und das Land der Person. Wir vergleichen die Wege und melden uns mit einem datierten Plan.
+d88b5661	Dieser Ratgeber enthält allgemeine Informationen und ist keine Rechtsberatung. Voraussetzungen und Schwellenwerte ändern sich, und jeder Fall hängt von der Person und vom Arbeitgeber ab. Unser Anwalt bestätigt die aktuelle Lage.
+bb991aa7	Erlaubnis für hochqualifizierte Fachkräfte Spanien: Ratgeber für Arbeitgeber | Talent Spain Relocation
+b74d35bb	Wie die nationale spanische Erlaubnis für hochqualifizierte Fachkräfte für Arbeitgeber funktioniert, wie sie sich von der Blauen Karte EU unterscheidet und was vor der Einreichung vorzubereiten ist.
+9dce889d	Erlaubnis für hochqualifizierte Fachkräfte Spanien: Ratgeber für Arbeitgeber
+0a8c88ca	Konzerninterne Entsendung nach Spanien: Ratgeber zur ICT-Erlaubnis
+aaa3f383	Wenn ein Unternehmen einen eigenen Mitarbeiter von einer Konzerngesellschaft im Ausland zu seiner spanischen Gesellschaft versetzt, ist die Erlaubnis für konzerninterne Entsendung oft der Weg. Der Mitarbeiter bleibt beim Konzern angestellt, und die spanische aufnehmende Gesellschaft stellt den Antrag.
+28945e56	Zwei Varianten der Erlaubnis
+a0b5ab6b	<b>EU-ICT-Erlaubnis.</b> Für Führungskräfte, Spezialisten und Trainees, die von einem Unternehmen außerhalb der EU versetzt werden, mit EU-weit gemeinsamen Regeln und möglicher späterer Mobilität.
+41eaca81	<b>Nationale Erlaubnis für konzerninterne Entsendung.</b> Für Versetzungen innerhalb eines Unternehmens oder Konzerns, wenn die EU-Erlaubnis nicht passt.
+4cf9b10f	Wir entscheiden zwischen beiden im ersten Plan.
+a2ce5f0e	Ein durchgehendes Arbeits- oder Berufsverhältnis von mindestens drei Monaten mit einer oder mehreren Gesellschaften des Konzerns vor der Versetzung.
+9fa0888c	Qualifikationen: ein Hochschulabschluss oder mehrere Jahre einschlägige Berufserfahrung.
+2fc48b71	Unternehmensunterlagen, die die Konzernverbindung und die Versetzung sowie die tatsächliche Geschäftstätigkeit beider Gesellschaften nachweisen.
+46e47fb1	Wer den Antrag stellt und wie lange sie gilt
+03cec58d	Die aufnehmende Gesellschaft in Spanien stellt den Antrag elektronisch bei der Einheit für Großunternehmen, nicht der Mitarbeiter. Ein Mitarbeiter außerhalb Spaniens beantragt anschließend ein Visum und reist ein. Die EU-Erlaubnis kann für Führungskräfte und Spezialisten bis zu drei Jahre und für Trainees bis zu einem Jahr gelten. Die nationale Erlaubnis kann bis zu drei Jahre oder für die Vertragsdauer gelten.
+89d38e9e	Was Arbeitgeber einplanen sollten
+8e62dc69	<b>Die Gehaltsabrechnung.</b> Entscheiden, ob die Person auf die spanische Gehaltsabrechnung wechselt oder in einer Entsendungsregelung bleibt, und die Sozialversicherung prüfen, wie im <a href="digital-nomad-visa-spain.html">Ratgeber zum Visum für digitale Nomaden</a>.
+06263876	<b>Die Dreimonatsregel.</b> Eine neu eingestellte Person kann nicht sofort versetzt werden, planen Sie also das Startdatum.
+686cc469	<b>Die Familie.</b> Partner und Kinder können einbezogen werden, mit eigenen Unterlagen und Terminen.
+5a92659a	<b>Die Steuern.</b> Berechtigte Neuankömmlinge können das <a href="beckham-law-spain.html">Beckham-Gesetz</a> prüfen, und der <a href="tax-for-new-residents-spain.html">Steuerratgeber</a> behandelt Ansässigkeit und Gehaltsabrechnung.
+862c54bf	Wir bereiten die Konzernunterlagen vor, koordinieren die aufnehmende Gesellschaft und den Mitarbeiter, verfolgen die Termine des Haushalts und organisieren die <a href="settling-in-spain.html">Anmeldungen nach der Ankunft</a>. Unser Anwalt reicht den Antrag ein, und die <a href="employee-relocation-cost-spain.html">Preise sind veröffentlicht</a>. Für die anderen Wege siehe den <a href="work-permits-spain.html">Ratgeber zu Arbeitserlaubnissen</a>.
+641da53d	Versetzen Sie jemanden innerhalb Ihres Konzerns?
+ad629016	Nennen Sie uns den Mitarbeiter, die beteiligten Konzerngesellschaften und das Startdatum. Wir bestätigen den Weg und melden uns mit einem datierten Plan und einem Festpreis für das Unternehmen.
+784c7a62	Dieser Ratgeber enthält allgemeine Informationen und ist keine Rechtsberatung. Voraussetzungen, Laufzeiten und Verfahren ändern sich, und jeder Fall hängt von der Konzernstruktur und der Person ab. Unser Anwalt bestätigt die aktuelle Lage.
+eaed4c6b	Konzerninterne Entsendung Spanien: Ratgeber zur ICT-Erlaubnis für Arbeitgeber | Talent Spain Relocation
+00c53707	Wie ein Mitarbeiter einer ausländischen Konzerngesellschaft nach Spanien versetzt wird: EU-ICT- und nationale Erlaubnis, die Dreimonatsregel, Laufzeit und Familie.
+2cf304a5	Konzerninterne Entsendung Spanien: Ratgeber zur ICT-Erlaubnis für Arbeitgeber
+a3473a7b	Ausführliche Ratgeber: <a href="highly-qualified-professional-permit-spain.html">Erlaubnis für hochqualifizierte Fachkräfte</a>, <a href="eu-blue-card-spain.html">Blaue Karte EU</a>, <a href="intra-company-transfer-spain.html">konzerninterne Entsendung</a> und <a href="digital-nomad-visa-spain.html">Visum für digitale Nomaden</a>.
