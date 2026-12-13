@@ -85,6 +85,16 @@ ef022e72	Typical questions: posted worker declarations, social security certific
 d50038aa	An international island community where long-term homes are scarce. <a href="relocate-to-mallorca.html">Relocating an employee to Mallorca</a>
 4a7bdef1	Alicante and Elche
 a486d352	Our home market, with direct European flights. <a href="relocate-to-alicante.html">Relocating an employee to Alicante</a>
+5857dce9	Practical questions families ask
+969a1fdf	Beyond the visa, a move succeeds or fails on everyday details. These guides cover them.
+bf8e5c09	Banking
+d1b00468	Resident and non-resident accounts, the NIE and payroll. <a href="opening-a-bank-account-in-spain.html">Opening a bank account in Spain</a>
+b5fe5259	Schools
+4d3d36fe	Public, concertado and international schools, enrolment and language support. <a href="schools-in-spain-for-expat-families.html">Schools in Spain for expat families</a>
+4ee2a6c7	Healthcare
+7f9234f5	Public cover through Social Security, the health card and private insurance. <a href="healthcare-in-spain-for-employees.html">Healthcare in Spain for employees</a>
+8060dc31	Driving
+0ddf2c42	The six-month deadline and who can exchange a licence without tests. <a href="driving-licence-spain.html">Exchanging a foreign driving licence</a>
 4ad29b35	What moving a hire to Spain involves
 507c8f9f	Four areas run in parallel, and each has its own deadlines. Our short guides explain how they work.
 899475fa	Work permits and family visas
@@ -179,6 +189,10 @@ de2c8467	Beckham Law guide
 14f69f43	Digital nomad visa guide
 77630a6c	Cost of relocating an employee
 dd7b162d	Renting a home in Spain
+cc35b919	Opening a bank account
+535e4bdf	Schools for expat families
+313cf2d8	Healthcare for employees
+565ad597	Driving licence exchange
 81d93949	Relocate to Barcelona
 4c3afb31	Relocate to Madrid
 7b46fbb7	Relocate to Mallorca

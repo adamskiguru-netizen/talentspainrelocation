@@ -296,3 +296,17 @@ dd7b162d	Alquilar vivienda en España
 31a03069	Trasladarse a Alicante
 e3a9af92	Traslado de empleados a España: servicios de relocation para empresas | Talent Spain Relocation
 00dd7dec	Servicios de movilidad corporativa para España: permisos de trabajo, visados familiares, búsqueda de vivienda, registros e impuestos, con un abogado español en cada trámite. Precios fijos en una sola factura.
+5857dce9	Las preguntas prácticas de las familias
+969a1fdf	Más allá del visado, un traslado sale bien o mal por los detalles del día a día. Estas guías los cubren.
+bf8e5c09	Banca
+d1b00468	Cuentas de residente y no residente, NIE y nómina. <a href="opening-a-bank-account-in-spain.html">Abrir una cuenta bancaria en España</a> (en inglés)
+b5fe5259	Colegios
+4d3d36fe	Colegios públicos, concertados e internacionales, matrícula y apoyo lingüístico. <a href="schools-in-spain-for-expat-families.html">Colegios en España para familias expatriadas</a> (en inglés)
+4ee2a6c7	Sanidad
+7f9234f5	Cobertura pública a través de la Seguridad Social, tarjeta sanitaria y seguro privado. <a href="healthcare-in-spain-for-employees.html">Sanidad en España para empleados</a> (en inglés)
+8060dc31	Conducción
+0ddf2c42	El plazo de seis meses y quién puede canjear el permiso sin exámenes. <a href="driving-licence-spain.html">Canje de un permiso de conducir extranjero</a> (en inglés)
+cc35b919	Abrir una cuenta bancaria
+535e4bdf	Colegios para familias expatriadas
+313cf2d8	Sanidad para empleados
+565ad597	Canje del permiso de conducir

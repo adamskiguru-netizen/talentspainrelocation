@@ -296,3 +296,17 @@ dd7b162d	Wohnung mieten in Spanien
 31a03069	Umzug nach Alicante
 e3a9af92	Relocation von Mitarbeitenden nach Spanien: Services für Arbeitgeber | Talent Spain Relocation
 00dd7dec	Relocation-Services für Unternehmen in Spanien: Arbeitserlaubnisse, Familienvisa, Wohnungssuche, Anmeldungen und Steuern, mit einem spanischen Rechtsanwalt bei jedem Antrag. Festpreise auf einer Rechnung.
+5857dce9	Praktische Fragen von Familien
+969a1fdf	Über das Visum hinaus entscheiden die Alltagsdetails über das Gelingen eines Umzugs. Diese Ratgeber decken sie ab.
+bf8e5c09	Bankkonto
+d1b00468	Konten für Gebietsansässige und Nichtansässige, NIE und Gehaltsabrechnung. <a href="opening-a-bank-account-in-spain.html">Ein Bankkonto in Spanien eröffnen</a> (auf Englisch)
+b5fe5259	Schulen
+4d3d36fe	Öffentliche, konzertierte und internationale Schulen, Anmeldung und Sprachförderung. <a href="schools-in-spain-for-expat-families.html">Schulen in Spanien für Expat-Familien</a> (auf Englisch)
+4ee2a6c7	Gesundheit
+7f9234f5	Öffentliche Versorgung über die Sozialversicherung, Gesundheitskarte und private Versicherung. <a href="healthcare-in-spain-for-employees.html">Gesundheitsversorgung in Spanien für Arbeitnehmer</a> (auf Englisch)
+8060dc31	Autofahren
+0ddf2c42	Die Sechsmonatsfrist und wer seinen Führerschein ohne Prüfung umtauschen kann. <a href="driving-licence-spain.html">Ausländischen Führerschein umtauschen</a> (auf Englisch)
+cc35b919	Bankkonto eröffnen
+535e4bdf	Schulen für Expat-Familien
+313cf2d8	Gesundheit für Arbeitnehmer
+565ad597	Führerscheinumtausch

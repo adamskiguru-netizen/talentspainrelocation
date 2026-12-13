@@ -296,3 +296,17 @@ dd7b162d	Louer un logement en Espagne
 31a03069	S'installer à Alicante
 e3a9af92	Mobilité des salariés en Espagne : services de relocation pour employeurs | Talent Spain Relocation
 00dd7dec	Services de mobilité d'entreprise pour l'Espagne : permis de travail, visas familiaux, recherche de logement, enregistrements et fiscalité, avec un avocat espagnol sur chaque dossier. Tarifs fixes, une seule facture.
+5857dce9	Les questions pratiques des familles
+969a1fdf	Au-delà du visa, un déménagement réussit ou échoue sur les détails du quotidien. Ces guides les couvrent.
+bf8e5c09	Banque
+d1b00468	Comptes résidents et non-résidents, NIE et paie. <a href="opening-a-bank-account-in-spain.html">Ouvrir un compte bancaire en Espagne</a> (en anglais)
+b5fe5259	Écoles
+4d3d36fe	Écoles publiques, concertées et internationales, inscription et soutien linguistique. <a href="schools-in-spain-for-expat-families.html">Écoles en Espagne pour les familles expatriées</a> (en anglais)
+4ee2a6c7	Santé
+7f9234f5	Couverture publique via la Sécurité sociale, carte de santé et assurance privée. <a href="healthcare-in-spain-for-employees.html">La santé en Espagne pour les salariés</a> (en anglais)
+8060dc31	Conduite
+0ddf2c42	Le délai de six mois et qui peut échanger son permis sans examen. <a href="driving-licence-spain.html">Échanger un permis de conduire étranger</a> (en anglais)
+cc35b919	Ouvrir un compte bancaire
+535e4bdf	Écoles pour les familles expatriées
+313cf2d8	La santé pour les salariés
+565ad597	Échange du permis de conduire

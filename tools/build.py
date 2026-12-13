@@ -23,6 +23,7 @@ PAGES = {
 EN_ONLY = {  # pages not yet translated: built in English only
     "costs": "employee-relocation-cost-spain.html", "dnv": "digital-nomad-visa-spain.html", "housing": "renting-a-home-in-spain.html",
     "barcelona": "relocate-to-barcelona.html", "madrid": "relocate-to-madrid.html", "mallorca": "relocate-to-mallorca.html", "alicante": "relocate-to-alicante.html",
+    "bank": "opening-a-bank-account-in-spain.html", "schools": "schools-in-spain-for-expat-families.html", "health": "healthcare-in-spain-for-employees.html", "driving": "driving-licence-spain.html",
 }
 for _k, _f in EN_ONLY.items():
     PAGES[_k] = {"src": _f, "path": {"en": _f}, "langs": ["en"]}
